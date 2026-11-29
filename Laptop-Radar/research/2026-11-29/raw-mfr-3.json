@@ -1,0 +1,43 @@
+[
+ {
+  "url": "https://www.lenovo.com/se/sv/laptops/thinkbook/thinkbook-series/",
+  "checkedAt": "2026-11-29T06:48:30.977Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.lenovo.com/se/sv/thinkbook/",
+  "title": "Lenovo ThinkBook: AI-driven affärsdator för ökad produktivitet | Lenovo Sverige",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [
+    "tangentbordet eller göra bilden suddig om någon försöker se över din axel, kan smartare sen"
+   ],
+   "ram": [],
+   "os": [
+    "Windows 10 har upphört Uppgrad",
+    "Windows 11 Uppgradera nu >"
+   ],
+   "warranty": [
+    "garantirättigheter",
+    "garanti"
+   ],
+   "returns": [
+    "Ångerrätt"
+   ],
+   "battery": [
+    "batteri"
+   ],
+   "condition": [],
+   "delivery": [],
+   "charger": []
+  },
+  "text": "ThinkBook: Affärsdator\nKontrollera här dina lagstadgade garantirättigheter\n×\nSupporten för Windows 1",
+  "links": [],
+  "status": "OK"
+ }
+]

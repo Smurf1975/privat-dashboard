@@ -1,0 +1,18 @@
+[
+ {
+  "candidate_id": "D5WX2EA#UUW", "brand": "HP", "model": "HP OmniBook 3 14\" Next Gen AI Laptop (hs0072no)", "mpn": "D5WX2EA#UUW",
+  "cpu": "Intel Core Ultra 7 355", "ram_gb": 16, "ram_type": "DDR5-5600 SO-DIMM (1 x 16 GB)", "ram_soldered": "NO", "ram_max_gb": 32,
+  "ram_upgrade_note": "Konfig 1×16 GB + ledig plats. HP-datablad 'HP OmniBook 3 14-tums Nästa Gen AI PC 14-hs0000-serien specifikationer' (support.hp.com/se-sv/document/ish_13661198-13661240-16, öppnat 2026-11-29): 'Stöd för minne med dubbla kanaler'; alternativ 1×32 / 1×24 / 2×8 / 1×16 GB DDR5-5600 => två platser, 32 GB stöds. 2×16 listas inte uttryckligen. Uppgradering: köp 1×16 GB DDR5 SO-DIMM 3 749 kr (NetOnNet, pris 2026-11-28 enligt uppdraget, ej öppnat i dag) => 2×16 = 32 GB. Laddare ingår inte: HP USB-C 65 W laddare 671R2AA#ABB 499 kr, i lager (hp.com/se-sv, öppnad 2026-11-29). Total: 9 990 + 3 749 + 499 = 14 238 kr.",
+  "ssd_gb": 512, "display": "14\" 1920x1200 IPS antireflex 300 nits 62,5% sRGB", "keyboard": "UNKNOWN",
+  "os": "Windows 11 Home", "weight_kg": 1.4,
+  "retailer": "HP Store SE", "seller": "HP", "offer_id": "hp-se:D5WX2EA#UUW", "sku": "D5WX2EA#UUW",
+  "url": "https://www.hp.com/se-sv/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-14-hs0072no-d5wx2ea-uuw",
+  "price_sek": 9990, "price_orig_sek": null, "shipping_sek": null, "stock": "IN_STOCK",
+  "buyable": true, "condition": "NEW",
+  "battery": "3-cells 60 Wh", "warranty": "1 år (1/1/0) begränsad garanti", "returns": "UNKNOWN", "charger": "EXCLUDED",
+  "campaign": "Sidan: 'Spara 20% på skärmar & 30% på tillbehör & Care Packs!'",
+  "verification": "PARTIALLY VERIFIED", "qualifies": "SECONDARY",
+  "checked_at": "2026-11-29T06:49:49+00:00", "source": "FC",
+  "notes": "Ändring sedan 2026-11-28: HP:s rekommenderade laddare är nu HP USB-C 65 W (671R2AA#ABB) för 499 kr i lager, i stället för 65 W GaN för 1 499 kr (slut). Total pris + RAM + laddare = 9 990 + 3 749 + 499 = 14 238 kr (≤15 000; 762 kr marginal). Frakt ej kontrollerad (UNKNOWN). Tangentbordslayout anges inte ('Fullstort bakgrundsbelyst tangentbord'); #UUW tolkas inte som nordiskt. SECONDARY: 512 GB SSD + okänd layout + 2×16 ej uttryckligen listat i databladet (två platser + 32 GB-stöd bekräftat). Alternativ 1×32-byte: 9 990 + 5 799 + 499 = 16 288 kr (över)."
+ }
+]
