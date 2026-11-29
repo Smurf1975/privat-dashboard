@@ -42,3 +42,4 @@
 - Nytt skript scripts/autocompare.py för steg 2. Elgiganten-söksidor via Firecrawl visar pris exkl. moms.
 - 2026-11-29: Ny källa EL Green (elgreen.se) på användarens begäran. Zenbook 14 OLED 32/1 TB 15 590 kr (590 över tak), ProArt PX13 17 990. Bevakas.
 - 2026-11-29: Prisjakt-data (Alexandria) införd för blockerade butiker. Fynd: Inet ThinkPad E14 Gen 7 U7 258V 32/512 nordiskt 13 990 kr (ord. 16 990, t.o.m. 30/11). Camoufox avböjt (kringgår bot-skydd).
+- 2026-11-29 (Prisjakt-svep): HP Pavilion Plus 14 ew1091no U7 155H 32/1 TB OLED 10 999 kr (Billigteknik, verifierad på butikssidan, 1 st); EliteBook 8 G1i 32/512 nordiskt 13 999 (Billigteknik, endast Prisjakt). ThinkPad E14 Gen 7 21U20027FR 11 739 = franskt tb → NO.

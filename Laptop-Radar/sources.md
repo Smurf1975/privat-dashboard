@@ -47,6 +47,7 @@ shop.asus.com/{se,fi,dk,de,nl,fr} + estore.asus.com: alla 403 BLOCKED 2026-11-25
 ## F. Prisjakt-data för blockerade butiker (från 2026-11-29)
 Inet, Proshop, Dustin, Komplett m.fl. blockerar Playwright. I stället används Prisjakts strukturerade data via Firecrawl Alexandria (`prisjakt-nu`: `price-comparison/search_products` → `get_product`), som visar butikernas egna erbjudanden (pris, lager, frakt, kampanjslut, ordinarie pris) från butikernas produktflöden. Inget bot-skydd kringgås.
 Status: `PARTIALLY VERIFIED`, `source: "PRISJAKT"`, länk = Prisjakts produktsida. Användaren uppmanas bekräfta på butikens sida före köp.
+Butiker som hittats via Prisjakt: Billigteknik (billigteknik.se, liten butik, PW fungerar på produktsidor; sökfunktionen ger 404).
 Camoufox/anti-detect-webbläsare används INTE (beslut 2026-11-29: det vore att kringgå butikernas bot-skydd).
 
 ## Upptäckt (ej verifiering)

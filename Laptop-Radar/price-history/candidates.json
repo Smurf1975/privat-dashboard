@@ -2523,5 +2523,55 @@
   "best_price_sek": 13990.0,
   "best_price_date": "2026-11-29-pj",
   "best_price_offer": "inet:1978969"
+ },
+ "hp-pavilion-plus-14-ew1091no": {
+  "brand": "HP",
+  "model": "Pavilion Plus 14-ew1091no",
+  "mpn": "ew1091no",
+  "cpu": "Intel Core Ultra 7 155H",
+  "ram_gb": 32,
+  "ram_type": "DDR5/LPDDR (butik: DDR5)",
+  "ram_soldered": "UNKNOWN",
+  "ram_max_gb": null,
+  "ram_upgrade_note": null,
+  "ssd_gb": 1024,
+  "display": "14\" 2.8K OLED",
+  "keyboard": "UNKNOWN (HP-suffix 'no' = nordisk marknad)",
+  "os": "Windows 11 Home",
+  "weight_kg": 1.44,
+  "notes": "Hittad via Prisjakt; produktsidan öppnad i Playwright 2026-11-29: 10 999 kr, 'I lager: 1', köpknapp. Tangentbord ej angivet. Liten butik – kontrollera villkor.",
+  "first_seen": "2026-11-29-pj2",
+  "offers": [
+   "billigteknik:41314"
+  ],
+  "last_seen": "2026-11-29-pj2",
+  "best_price_sek": 10999.0,
+  "best_price_date": "2026-11-29-pj2",
+  "best_price_offer": "billigteknik:41314"
+ },
+ "ad3c1et-uuw": {
+  "brand": "HP",
+  "model": "EliteBook 8 G1i 14 (Sure View)",
+  "mpn": "AD3C1ET#UUW",
+  "cpu": "Intel Core Ultra 5 225U",
+  "ram_gb": 32,
+  "ram_type": "DDR5 SO-DIMM",
+  "ram_soldered": "NO",
+  "ram_max_gb": null,
+  "ram_upgrade_note": null,
+  "ssd_gb": 512,
+  "display": "14\" 1920x1200 IPS Sure View",
+  "keyboard": "Nordic (Prisjakt; #UUW)",
+  "os": "Windows 11 Pro",
+  "weight_kg": 1.39,
+  "notes": "Endast Prisjakt-data; butikens sökning hittade inte produkten.",
+  "first_seen": "2026-11-29-pj2",
+  "offers": [
+   "billigteknik:47623"
+  ],
+  "last_seen": "2026-11-29-pj2",
+  "best_price_sek": 13999.0,
+  "best_price_date": "2026-11-29-pj2",
+  "best_price_offer": "billigteknik:47623"
  }
 }
