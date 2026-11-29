@@ -34,3 +34,9 @@
 - Slut: Looptop T14 G4 AMD C (9 995), T14 G3 AMD C (8 695), ZBook Firefly G8 (6 995). Inrego P14s G4 såld.
 - EliteBook 840 G9 Reuseit 6 999 oförändrad – fortfarande bäst.
 - 2026-11-28 kväll (full körning, alla agenter): nya 32 GB: Latitude 7430 i7/32/1 TB SE 10 215 (Refurbed), Precision 5570 i7-12700H/32/480 SE 8 499 (Inrego), m.fl. Nya 16 GB-uppgraderbara: L14 Gen 3 RePOWER 8 789 totalt, ExpertBook P3 outlet 12 846 + laddare, E14 Gen 7 AMD 14 744, HP 15 fd2054nox ~13 238. DDR4 SO-DIMM 16 GB 1 990 kr. Reuseit Latitude 7430 32/256 slut. Inget slår 840 G9 6 999.
+
+## 2026-11-29 – daglig körning (full)
+- Prissänkningar: Refurbed T14 G2 32/1 TB 10 535→9 885; X1 Yoga G6 11 435→10 685. Looptop EliteBook 640 G9 6 595 åter i lager.
+- Nya 16 GB-uppgraderbara: MSI Modern 14 F1MG 9 379 totalt (Webhallen), HP OmniBook 3 14 14 238, ASUS ExpertBook B1 11 244–13 294. HP 15 fd2054nox nu 12 238 (HP-laddare 499 kr).
+- Sålda: Inrego Precision 5570, POWER outlet Vivobook S14 D3407GA.
+- Nytt skript scripts/autocompare.py för steg 2. Elgiganten-söksidor via Firecrawl visar pris exkl. moms.

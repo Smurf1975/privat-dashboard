@@ -1,6 +1,6 @@
 # Aktuell ranking
 
-Senast uppdaterad: 2026-11-28. Blocket/Tradera uteslutna från 2026-11-28. Poäng 0–100 enligt vikter i search-profile.md. Pris inkl. moms och frakt där känt.
+Senast uppdaterad: 2026-11-29. Blocket/Tradera uteslutna från 2026-11-28. Poäng 0–100 enligt vikter i search-profile.md. Pris inkl. moms och frakt där känt.
 Status: V = VERIFIED, P = PARTIALLY VERIFIED. Auktioner utan fast pris rankas inte.
 
 ## Fullt kvalificerade (32 GB · x86 · ≤15,6" · svenskt/nordiskt tangentbord · köpbar · ≤15 000 kr)
@@ -9,8 +9,8 @@ Status: V = VERIFIED, P = PARTIALLY VERIFIED. Auktioner utan fast pris rankas in
 | 1 | 86 | HP EliteBook 840 G9 Touch (nytt batteri) | 6 999 kr, fri frakt | Reuseit | i7-1265U · 32 GB DDR5 SO-DIMM (2 platser, max 64) · 1 TB · 14" 1920×1200 IPS touch 400 nits · Svenskt* · W11 Pro · laddare ingår | Refurb "Okej" (tydliga bruksspår) · nytt batteri · 2 år · 30 d öppet köp · i lager | V (sida 2×: Firecrawl + agent) | [länk](https://reuseit.se/sv/product/hp-elitebook-840-14-inch-g9-notebook-pc-12th-gen-intel-core-i7-1265u-32gb-1024gb-touch-win-new-battery-fair) |
 | – | – | Lenovo ThinkPad P14s Gen 4 Intel + RTX A500 | ~~12 499 kr~~ **SÅLD 28/11** | Inrego | i7-1360P · 32 GB lödd · 1 TB · 14" · Svenskt · W11 Pro | Refurb B · garanti ej angiven på sidan · begränsat lager | V | [länk](https://shop.inrego.se/barbara/lenovo-thinkpad-p14s-g4-5) |
 | 4 | 66 | Lenovo ThinkPad P15v Gen 1 | 7 995 kr | Looptop | i7-10850H (2020) · 32 GB · 1 TB · 15,6" · Quadro P620 · Nordiskt · W11 Pro · 2,07 kg | Refurb B · i lager · köpknapp | V (stickprov PW) | [länk](https://www.looptop.se/products/lenovo-thinkpad-p15v-gen-1?variant=55152720019784) |
-| 4b | 72 | Lenovo ThinkPad X1 Yoga Gen 6 (2-in-1) **NY 26/11** | 11 435 kr (↑ från 10 469) | Refurbed | i7-1185G7 · 32 GB lödd (max 32) · 1 TB · 14" · Svenskt · lätt premium | Refurb · 12 mån garanti · 30 d öppet köp (Refurbed) · i lager | V | [länk](https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439) |
-| 4c | 68 | Lenovo ThinkPad T14 Gen 2 Intel **NY 26/11** | 10 535 kr (↑ från 9 849, nästan slut) | Refurbed | i5-1135G7 · 32 GB (8 lödd + SO-DIMM) · 1 TB · 14" · Nordiskt | Refurb · begränsat lager | V | [länk](https://www.refurbed.se/p/lenovo-thinkpad-t14-g2-1135g7/585113b/?offer=21799221) |
+| 4b | 72 | Lenovo ThinkPad X1 Yoga Gen 6 (2-in-1) **NY 26/11** | 10 685 kr (29/11, ↓ från 11 435) | Refurbed | i7-1185G7 · 32 GB lödd (max 32) · 1 TB · 14" · Svenskt · lätt premium | Refurb · 12 mån garanti · 30 d öppet köp (Refurbed) · i lager | V | [länk](https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439) |
+| 4c | 68 | Lenovo ThinkPad T14 Gen 2 Intel **NY 26/11** | 9 885 kr (29/11, ↓ från 10 535) | Refurbed | i5-1135G7 · 32 GB (8 lödd + SO-DIMM) · 1 TB · 14" · Nordiskt | Refurb · begränsat lager | V | [länk](https://www.refurbed.se/p/lenovo-thinkpad-t14-g2-1135g7/585113b/?offer=21799221) |
 | 4d | 62 | HP Elite x360 830 G11 (2-in-1, 13,3") **NY 26/11** | 13 874 kr | Inrego | Core Ultra 5 125U · 32 GB · 1 TB · Svenskt | Refurb · begränsat lager | V | [länk](https://shop.inrego.se/barbara/hp-elite-x360-830-g11-8) |
 | 4e | 71 | Dell Latitude 7430 touch **NY 28/11** | 10 215 kr | Refurbed (Rnew, PL) | i7-1265U · 32 GB · 1 TB · 14" · Svenskt | Refurb · i lager | V | [länk](https://www.refurbed.se/p/dell-latitude-7430-i7-1265u/403096b/?offer=20361593) |
 | 5 | 62 | MSI Prestige 14 AI Studio C1VEG (demo) | 14 995 kr | Looptop | Core Ultra 7 · 32 GB · 1 TB · 14" · Nordiskt | Demo · i lager · konsumentklass, 5 kr under tak | V | [länk](https://www.looptop.se/products/msi-prestige-14-ai-studio-c1veg-demo?variant=54196152533320) |
@@ -42,6 +42,9 @@ RAM-pris NetOnNet 2026-11-28: [1×16 GB DDR5-4800 3 749 kr](https://www.netonnet
 | 65 | ThinkPad L14 Gen 3 RePOWER klass A (i5-1235U, 16 GB DDR4, 512 GB, Nordiskt) | 6 799 + 1 990 = **8 789 kr** (ledig plats) · 11 789 kr (2×8) | POWER | 2× DDR4 SO-DIMM | P | [länk](https://www.power.se/datorer-och-surfplattor/datorer/repower-barbar-pc/repower-lenovo-thinkpad-l14-g3-lap-l14g3-mx-a003-14-rekonditionerad-barbar-dator/p-4534136/) |
 | 62 | ASUS ExpertBook P3 outlet (Ryzen AI 5 330, 1×16 GB + ledig plats, 512 GB) | 9 097 + 3 749 = **12 846 kr** + laddare | Elgiganten Outlet | ASUS spec: SO-DIMM + plats | P | [länk](https://www.elgiganten.se/product/outlet/asus-expertbook-p3-r5-16512-14-barbar-dator/1184395) |
 | 60 | ThinkPad E14 Gen 7 AMD 21T0004VMX (Ryzen 5 220, 1×16 GB + ledig plats, 512 GB, Nordiskt) | 10 995 + 3 749 = **14 744 kr** | Elgiganten | PSREF | V | [länk](https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-thinkpad-e14-gen-7-14-laptop-21t0004vmx-svart/1047390) |
+
+| 66 | MSI Modern 14 F1MG (Core 5 120U, 1×16 GB DDR4 + plats, 512 GB) | 6 990 + 1 990 + 399 laddare = **9 379 kr** | Webhallen | MSI: 2 platser, max 64 | P (tb ej angivet) | [länk](https://www.webhallen.com/se/product/399522-MSI-Modern-14-F1MG-864NEU-14-Intel-Core-5-120U-16GB-512GB-Win-11) |
+| 64 | HP OmniBook 3 14 hs0072no (Core Ultra 7 355, 1×16 GB + plats, 512 GB) | 9 990 + 3 749 + 499 = **14 238 kr** | HP SE | HP datablad: dual-channel, upp till 32 GB | P | [länk](https://www.hp.com/se-sv/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-14-hs0072no-d5wx2ea-uuw) |
 
 Slutsats 28/11: med dagens RAM-priser är 16 GB + uppgradering sällan billigare än en färdig 32 GB-dator (t.ex. EliteBook 840 G9 32/1 TB 6 999 kr).
 

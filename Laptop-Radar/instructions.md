@@ -16,7 +16,8 @@ instructions.md · search-profile.md · verification-rules.md · history.md · c
 ## 2. Kontrollera kända erbjudanden igen (pris/lager)
 - `python3 scripts/recheck.py $D` → `research/$D/recheck-urls.txt`
 - `cd scripts && node verify.js --out ../research/$D/raw-recheck.json --file ../research/$D/recheck-urls.txt`
-- Läs resultatet. Skriv `research/$D/agent-recheck.json` (schema i verification-rules.md) med dagens pris, lager, köpbarhet, kampanj. Sida borta/404 → `stock: "GONE"`. BLOCKED/ERROR → `verification: "BLOCKED"`/`"ERROR"` (historiken ändras då inte).
+- Kör `python3 scripts/autocompare.py $D` (JSON-LD + Looptop-data jämförs automatiskt, skriver agent-recheck.json och listar avvikelser + sidor som kräver Firecrawl). Kontrollera de listade sidorna med Firecrawl och uppdatera filen.
+- (Manuellt alternativ:) Läs resultatet. Skriv `research/$D/agent-recheck.json` (schema i verification-rules.md) med dagens pris, lager, köpbarhet, kampanj. Sida borta/404 → `stock: "GONE"`. BLOCKED/ERROR → `verification: "BLOCKED"`/`"ERROR"` (historiken ändras då inte).
 
 ## 3. Upptäckt av nya kandidater
 Starta upp till 3 bakgrundsagenter (general-purpose), en per segment:
@@ -70,6 +71,7 @@ Sista meddelandet i körningen = kort sammanfattning (≤10 rader) av daily-repo
 
 ## Kända källbeteenden (se sources.md)
 - Renderas inte i Playwright (ej blockering): Reuseit (visar 404), HP Store (klientfel) → läs produktsidan med Firecrawl scrape (`maxAge: 0`, format `query`), `source: "FC"`.
+- Elgiganten: Firecrawl-läsning av söksidor visar pris EXKL. moms (×0,8) – använd produktsidans JSON-LD för pris.
 - Looptop: använd Shopify-flödet `looptop.se/collections/begagnade-laptops/products.json` för upptäckt, produktsidan för verifiering.
 - Blockerade (403/Cloudflare): Inet, Proshop, Dustin, Back Market, alla shop.asus.com/estore.asus.com. Ett försök per körning, sedan BLOCKED. Kringgå aldrig (ingen stealth-proxy).
 
