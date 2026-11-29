@@ -112,3 +112,102 @@
 [OK] 200 https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/asus-vivobook-s-s5406sa-pp140w/1063280.8906/
    ASUS Vivobook S S5406SA-PP140W | NetOnNet
    sku=1063280 price=14 999:- avail=BackOrder buyable=false oos=Bevaka|Ej i lager
+[OK] 200 https://www.refurbed.se/p/lenovo-thinkpad-t14-g2-1135g7/585113b/?offer=21799221
+   Lenovo ThinkPad T14 G2 Intel Core i5-1135G7 32.0 GB 1000 GB 14.0 " svart ND (Nordisk) – refurbed
+   sku=- price=2 080 kr avail=- buyable=true oos=
+[OK] 200 https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439
+   Lenovo ThinkPad X1 Yoga G6 Intel Core i7-1185G7 32.0 GB 1000 GB 14.0 " grå SE (Svensk) – refurbed
+   sku=- price=1 106 kr avail=- buyable=true oos=
+[OK] 200 https://www.looptop.se/products/hp-zbook-firefly-14-g8?variant=53544046592328
+   Begagnad HP ZBook Firefly 14" G8 | Looptop
+   sku=B/ZBook14FFG8/i7/32/512/T500/SWE price=6595 avail=https://schema.org/OutOfStock buyable=false oos=
+[OK] 200 https://www.looptop.se/products/hp-elitebook-640-g9?variant=51285806154056
+   Begagnad HP EliteBook 640 G9 | Looptop
+   sku=C/640G9/i5/32/512/SWE price=4495 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://nuvoo.com/sv-se/products/hp-elitebook-840-g9-i7-win-11-pro?variant=42259219251303
+   HP EliteBook 840 G9 | i7 | Win 11 Pro | Nuvoo.com
+   sku=- price=6 790,00 avail=- buyable=true oos=Slut i lager
+[OK] 200 https://nuvoo.com/sv-se/products/lenovo-x1-carbon-gen-10-i7-kosketusnaytto-win-11-pro?variant=43774688493671
+   Lenovo X1 Carbon Gen 10 | i7 | Pekskärm | Win 11 Pro | Nuvoo.com
+   sku=- price=9 711,00 avail=- buyable=true oos=
+[OK] 200 https://nuvoo.com/sv-se/products/dell-latitude-7440-i5-win-11-pro?variant=51261286613095
+   Dell Latitude 7440 | i5 | Win 11 Pro | Nuvoo.com
+   sku=- price=9 990,00 avail=- buyable=true oos=Slut i lager
+[OK] 200 https://www.refurbed.se/p/lenovo-thinkpad-t14-g2-1135g7/583095b/?offer=21532708
+   Lenovo ThinkPad T14 G2 Intel Core i5-1135G7 32.0 GB 512 GB 14.0 " svart ND (Nordisk) – refurbed
+   sku=- price=2 950 kr avail=- buyable=true oos=
+[OK] 200 https://reuseit.se/sv/product/dell-latitude-7430-12th-gen-intel-core-i7-1265u-32gb-256gb-touch-win-very-good
+   Dell Latitude 7430 - Intel Core i7-1265U / 32GB / 256GB / Svenskt | Reuseit
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://shop.inrego.se/barbara/hp-elite-x360-830-g11-8
+   HP Elite x360 830 G11 Ultra 5 1TB 32GB Touch rekonditionerad
+   sku=- price=13874 avail=- buyable=false oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-t14-gen-5?variant=54903694229832
+   Begagnad Lenovo ThinkPad T14 Gen 5 | Looptop
+   sku=B/T14G5/32/512/US price=12295 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-t14-gen-3?variant=51606734209352
+   Begagnad Lenovo ThinkPad T14 Gen 3 | Looptop
+   sku=B/T14G3/ryzen7/32/512/ND price=6295 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-t14-gen-4?variant=50454273589576
+   Begagnad Lenovo ThinkPad T14 Gen 4 | Looptop
+   sku=B/T14G4/32/512/ND price=10395 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/hp-elitebook-845-g11?variant=54315859607880
+   Begagnad HP EliteBook 845 G11 | Looptop
+   sku=B/845G11/Ryzen7/32/512/ND price=11995 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/hp-zbook-fury-15-g8-2021?variant=54426221773128
+   Begagnad HP ZBook Fury 15" G8 (Xeon) | Looptop
+   sku=B/ZbookFury15G8/W-11955M/32/1024/RTXA3000 price=11695 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://reuseit.se/sv/product/lenovo-thinkpad-p15v-gen-3-12th-gen-intel-core-i7-12800h-32gb-512gb-win-us-2
+   Lenovo ThinkPad P15v G3 (NVIDIA T1200) - Intel Core i7-12800H / 32GB / 512GB / Amerikansk | Reuseit
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-e14-gen-6-u5-demo?variant=54151144341832
+   Lenovo ThinkPad E14 Gen 6 (U5) Demo - Looptop.se
+   sku=DEMO/E14G6/u5/16/512/ND price=8495 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-e14-gen-6-u7-demo?variant=54151144374600
+   Lenovo ThinkPad E14 Gen 6 (U7) Demo - Looptop.se
+   sku=DEMO/E14G6/u7/16/512/ND price=9495 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-thinkpad-e14-gen-7-14-laptop-21t0004vmx-svart/1047390
+   Lenovo ThinkPad E14 Gen 7 14" laptop 21T0004VMX (svart) - Elgiganten
+   sku=1047390 price=10995 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.elgiganten.se/product/outlet/asus-expertbook-p3-r5-16512-14-barbar-dator/1184395
+   Asus ExpertBook P3 R5 16/512 14" bärbar dator - Elgiganten
+   sku=1184395 price=9097 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.power.se/datorer-och-surfplattor/datorer/repower-barbar-pc/repower-lenovo-thinkpad-l14-g3-lap-l14g3-mx-a003-14-rekonditionerad-barbar-dator/p-4534136/
+   RePOWER Lenovo ThinkPad L14 G3 LAP-L14G3-MX-A003 14" rekonditionerad bärbar dator - Power.se
+   sku=4534136 price=6799 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.power.se/datorer-och-surfplattor/datorer/repower-barbar-pc/repower-lenovo-thinkpad-l14-gen-2-14-rekonditionerad-barbar-dator/p-4534130/
+   RePOWER Lenovo ThinkPad L14 Gen 2 14" rekonditionerad bärbar dator - Power.se
+   sku=4534130 price=5489 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.hp.com/se-sv/shop/products/laptops/hp-laptop-ai-15-fd2054nox-d70qmea-uuw
+   
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://shop.inrego.se/barbara/dell-precision-5570-19
+   Datorer – köp begagnad PC hos Inrego – Öppet köp & garanti
+   sku=- price=3 799:- avail=- buyable=false oos=
+[OK] 200 https://www.refurbed.se/p/dell-latitude-7430-i7-1265u/403096b/?offer=20361593
+   Dell Latitude 7430 Intel Core i7-1265U 32.0 GB 1000 GB 14.0 " svart SE (Svensk) – refurbed
+   sku=- price=2 166 kr avail=- buyable=true oos=
+[OK] 200 https://www.refurbed.se/p/dell-latitude-7430-i7-1265u/402985b/?offer=20361590
+   Dell Latitude 7430 Intel Core i7-1265U 32.0 GB 512 GB 14.0 " svart SE (Svensk) – refurbed
+   sku=- price=1 630 kr avail=- buyable=true oos=
+[OK] 200 https://www.looptop.se/products/dell-latitude-7430?variant=54903693443400
+   Begagnad Dell Latitude 7430 | Looptop
+   sku=B/Latitude7430/i5/32/256/ND price=5295 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/dell-latitude-7330?variant=54241588445512
+   Begagnad Dell Latitude 7330 | Looptop
+   sku=C/Latitude7330/i5/32/256/SWE price=4595 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/hp-zbook-fury-15-g7-xeon?variant=55192039063880
+   Begagnad HP ZBook Fury 15" G7 (Xeon) | Looptop
+   sku=B/ZbookFury/W10885/32/1024/T2000 price=9995 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://reuseit.se/sv/product/dell-precision-7560-11th-gen-intel-core-i7-11850h-250ghz-32gb-512gb-win-fair
+   Dell Precision 7560 (NVIDIA T1200) - Intel Core i7-11850H / 32GB / 512GB / Svenskt | Reuseit
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://reuseit.se/sv/product/dell-latitude-7430-12th-gen-intel-core-i7-1265u-32gb-256gb-touch-win-good
+   Dell Latitude 7430 - Intel Core i7-1265U / 32GB / 256GB / Svenskt | Reuseit
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://shop.inrego.se/barbara/lenovo-thinkpad-p14s-g4-5
+   Datorer – köp begagnad PC hos Inrego – Öppet köp & garanti
+   sku=- price=3 799:- avail=- buyable=false oos=
+[OK] 200 https://www.elgiganten.se/product/1014154
+   Samsung Galaxy Book6 14" U7-355/32/1024/IPS Copilot+ PC - Elgiganten
+   sku=1014154 price=14990 avail=https://schema.org/InStock buyable=true oos=

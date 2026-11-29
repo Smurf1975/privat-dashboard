@@ -1,0 +1,1062 @@
+[
+ {
+  "url": "https://www.power.se/search/?q=laptop%2032gb",
+  "checkedAt": "2026-11-29T06:49:43.318Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Acceptera alla",
+  "finalUrl": "https://www.power.se/search/?q=laptop+32gb",
+  "title": "Sökresultat - Power.se",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Sökresultat - Power.se"
+  },
+  "buyButtons": [
+   "Lägg till i jämförelse"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [
+    "tangentbord med hög precision"
+   ],
+   "ram": [
+    "32 GB RAM, 2 TB M",
+    "32 GB RAM, 1 TB M"
+   ],
+   "os": [],
+   "warranty": [],
+   "returns": [
+    "ÖPPET KÖP"
+   ],
+   "battery": [],
+   "condition": [],
+   "delivery": [
+    "i lager online",
+    "LEVERANS"
+   ],
+   "charger": []
+  },
+  "text": "Kundservice\nHitta varuhus\nVarukorg\nMyPOWER\nÄNTLIGEN BLACK FRIDAY! SE ALLA DEALS OCH KÖP NU! 🖤\nSÖKRESULTAT: ”LAPTOP 32GB”\nPRODUKTER\nKategori\nVarumärke\nPris\nAlla filter\nMest relevant\n3 \nprodukter\n \nMest relevant\nRazer Blade 16 (32GB/2TB/RTX 5090) 16\" bärbar dator\n(0)\nIntel® Core™ Ultra 9 386H\nNVIDIA GeForce RTX 5090 24 GB\n32 GB RAM, 2 TB M.2 NVMe SSD\n16\" WQXGA-skärm (2560 x 1600), OLED-panel\nUltrasnabb uppdateringsfrekvens på 240 Hz\nUppslukande högtalarsystem med 6 högtalare och THX Spatial Audio\nRevolutionerande kylning och gamingtangentbord med hög precision\nNästa generations anslutningar: Thunderbolt 5, Wi-Fi 7 och Bluetooth 6.0\nFå i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n65990\nSEK\nRazer Blade 16 (32GB/1TB/RTX 5070 Ti) 16\" bärbar dator\n(0)\nIntel® Core™ Ultra 9 386H\nNVIDIA GeForce RTX 5070 Ti 12 GB\n32 GB RAM, 1 TB M.2 NVMe SSD\n16\" WQXGA-skärm (2560 x 1600), OLED-panel\nUltrasnabb uppdateringsfrekvens på 240 Hz\nUppslukande högtalarsystem med 6 högtalare och THX Spatial Audio\nRevolutionerande kylning och gamingtangentbord med hög precision\nNästa generations anslutningar: Thunderbolt 5, Wi-Fi 7 och Bluetooth 6.0\nFå i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n46999\nSEK\nRazer Blade 16 (32GB/1TB/RTX 5080) 16\" bärbar dator\n(0)\nIntel® Core™ Ultra 9 386H\nNVIDIA GeForce RTX 5080 16 GB\n32 GB RAM, 1 TB M.2 NVMe SSD\n16\" WQXGA-skärm (2560 x 1600), OLED-panel\nUltrasnabb uppdateringsfrekvens på 240 Hz\nUppslukande högtalarsystem med 6 högtalare och THX Spatial Audio\nRevolutionerande kylning och gamingtangentbord med hög precision\nNästa generations anslutningar: Thunderbolt 5, Wi-Fi 7 och Bluetooth 6.0\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n52999\nSEK\nSök\n60\nDAGARS ÖPPET KÖP\nSNABB\nLEVERANS\n20.000+\nPRODUKTER I SORTIMENTET\n2% BONUS\nUNIK KUNDKLUBB\nTips & inspiration\nProdukter\nKöpguider\nInformation och teknik\nInspiration\nHjälp & vägledning\nVanliga frågor\nKundservice\nVillkor\nIntegritetspolicy\nÅngra din beställning\nTipsar\nBlack Friday 2026\nKarriär hos POWER\nMyPOWER\nPOWER Företag\nSäkerhet och rapportering av sårbarheter\nVi är POWER\nOm POWER\nMyPOWER\nPress\nVisselblåsning\nVarumärken\nLadda ner dina lagstadgade reklamationsrättigheter\nCookie- och datainställningar\nSäker betalning med:\nVi levererar med:",
+  "links": [
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/razer-blade-16-32gb2tbrtx-5090-16-barbar-dator/p-4520909/?q=laptop%2032gb",
+    "text": "Razer Blade 16 (32GB/2TB/RTX 5090) 16\" bärbar dator"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/razer-blade-16-32gb1tbrtx-5070-ti-16-barbar-dator/p-4520903/?q=laptop%2032gb",
+    "text": "Razer Blade 16 (32GB/1TB/RTX 5070 Ti) 16\" bärbar dator"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/razer-blade-16-32gb1tbrtx-5080-16-barbar-dator/p-4520905/?q=laptop%2032gb",
+    "text": "Razer Blade 16 (32GB/1TB/RTX 5080) 16\" bärbar dator"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.power.se/search/?q=laptop%2016gb",
+  "checkedAt": "2026-11-29T06:49:51.505Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.power.se/search/?q=laptop+16gb",
+  "title": "Sökresultat - Power.se",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Sökresultat - Power.se"
+  },
+  "buyButtons": [
+   "Lägg till i jämförelse"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "11 000:-",
+   "35 999:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord med 24 zoner"
+   ],
+   "ram": [
+    "16 GB RAM, 1 TB M",
+    "16GB Ram, 512 GB SSD och AMD Radeon™ Rx 6600M -grafik",
+    "16GB Ram, 512GB SSD och AMD Ryzen™ 5 5600h",
+    "16GB Ram och RTX 3070 -grafik",
+    "16GB Ram,512GB SSD och GeForce RTX 3060",
+    "16 GB RAM"
+   ],
+   "os": [
+    "Windows 11"
+   ],
+   "warranty": [],
+   "returns": [
+    "ÖPPET KÖP"
+   ],
+   "battery": [],
+   "condition": [],
+   "delivery": [
+    "i lager online",
+    "i lager",
+    "LEVERANS"
+   ],
+   "charger": []
+  },
+  "text": "Kundservice\nHitta varuhus\nVarukorg\nMyPOWER\nÄNTLIGEN BLACK FRIDAY! SE ALLA DEALS OCH KÖP NU! 🖤\nSÖKRESULTAT: ”LAPTOP 16GB”\nPRODUKTER\nKategori\nVarumärke\nFinns i varuhus\nAlla filter\nMest relevant\n7 \nprodukter\n \nMest relevant\nLenovo Legion 5 15IAX10 (16GB/RTX 5070) 15,1\" bärbar dator\n(0)\nIntel® Core™ Ultra 7 255HX\nNVIDIA GeForce RTX™ 5070 8 GB\n16 GB RAM, 1 TB M.2 NVMe SSD\n15,1\" WQXGA-skärm (2560 x 1600), OLED-panel\nBlixtsnabb uppdateringsfrekvens på 165 Hz\nRGB-bakgrundsbelyst tangentbord med 24 zoner\nWi-Fi 7- och Bluetooth 5.4-anslutning\nThunderbolt 4 och fullfunktions-USB-C-portar\n20+ i lager online\nReservera nu i 19 varuhus\nSpara\nLägg till i jämförelse\nSPARA 11 000:-\n24999\nSEK\nTidigare lägsta pris: 35 999:-. Kampanjperiod: 23/11-30/11\nLenovo Legion 5 15IAX10 (16GB/RTX 5070) 15,1\" bärbar dator\nIntel® Core™ Ultra 7 255HX\nNVIDIA GeForce RTX™ 5070 8 GB\n16 GB RAM, 1 TB M.2 NVMe SSD\n15,1\" WQXGA-skärm (2560 x 1600), OLED-panel\nBlixtsnabb uppdateringsfrekvens på 165 Hz\nRGB-bakgrundsbelyst tangentbord med 24 zoner\nWi-Fi 7- och Bluetooth 5.4-anslutning\nThunderbolt 4 och fullfunktions-USB-C-portar\nFinns i lager\nReservera nu i 13 varuhus\nSpara\nLägg till i jämförelse\n28999\nSEK\nMSI Alpha 15 15.6\" bärbar gamingdator med AMD Ryzen 7 Processor, 16GB Ram, 512 GB SSD och AMD Radeon™ Rx 6600M -grafik\n(0)\nAlpha 15 har den senaste AMD Ryzen 7 5800H mobilprocessorn för en kraftfull prestanda\nUtrustad med Radeon RX 6600M mobilgrafik för en imponerande grafikupplevelse\nMSI:s exklusiva termiska lösning, Cooler Boost 5, ger optimal kylning för både CPU och GPU\n144Hz-spelskärmen ger skarpa och smidiga bilder för en förbättrad spelupplevelse\nAlpha 15 kombinerar högpresterande hårdvara och avancerad teknik för att leverera enastående prestanda och visuell kvalitet\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n9490\nSEK\nAcer Nitro 5 (AN515-45-R0J5) 15.6\" bärbar gamingdator med 16GB Ram, 512GB SSD och AMD Ryzen™ 5 5600h\n(0)\nKraftfull bärbar dator med AMD Ryzen 5600H och GeForce RTX 3050\nUpplev snabbhet och spelglädje med 144 Hz FHD-skärm på Nitro 5\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n10487\nSEK\nAcer Nitro 5 AN515-45-R78V (Nh.Qbred.00T) - 15.6\" bärbar gamingdator med Ryzen 7 5800H, 16GB Ram och RTX 3070 -grafik\n(0)\nBlixtsnabb AMD Ryzen 7 5800H processor för optimal prestanda\nKraftfull NVIDIA RTX 3070 grafik för att köra de senaste spelen\nBlixtsnabb QHD skärm med 165 Hz uppdateringsfrekvens för en perfekt visuell upplevelse\nPerfekt kombination av kraft och hastighet för att möta kraven från krävande spel\nAcer Nitro 5 ger dig all den kraft du behöver för att spela de senaste spelen utan problem\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n14487\nSEK\nHP HP 15-EN1025NO R7 5800H 15.6\"16GB 512GB RTX3070 w1\n(0)\nFå ett nytt perspektiv med Windows 11\nTopp prestanda med AMD Ryzen™ 5000 H-serien\nGeForce RTX™ 3070 för krävande spel\nAntireflexbehandlad 144 Hz FHD-skärm\nBekväm anslutning med Wi-Fi 6 och Bluetooth® 5.0\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n12987\nSEK\nAcer Nitro 5 (AN515-45-R9A1) - 15.6\" bärbar gamingdator med Ryzen 7 5800H Processor, 16GB Ram,512GB SSD och GeForce RTX 3060\n(0)\nKraftfull gamingdator med Ryzen 7 5800H och 16 GB RAM\nPerfekt för att spela de senaste PC-spelen utan problem\nInte i lager online\nClick&Collect\nSpara\nLägg till i jämförelse\n17999\nSEK\nSök\n60\nDAGARS ÖPPET KÖP\nSNABB\nLEVERANS\n20.000+\nPRODUKTER I SORTIMENTET\n2% BONUS\nUNIK KUNDKLUBB\nTips & inspiration\nProdukter\nKöpguider\nInformation och teknik\nInspiration\nHjälp & vägledning\nVanliga frågor\nKundservice\nVillkor\nIntegritetspolicy\nÅngra din beställning\nTipsar\nBlack Friday 2026\nKarriär hos POWER\nMyPOWER\nPOWER Företag\nSäkerhet och rapportering av sårbarheter\nVi är POWER\nOm POWER\nMyPOWER\nPress\nVisselblåsning\nVarumärken\nLadda ner dina lagstadgade reklamationsrättigheter\nCookie- och datainställningar\nSäker betalning med:\nVi levererar med:",
+  "links": [
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/lenovo-legion-5-15iax10-16gbrtx-5070-151-barbar-dator/p-4537907/?q=laptop%2016gb",
+    "text": "Lenovo Legion 5 15IAX10 (16GB/RTX 5070) 15,1\" bärbar dator"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/lenovo-legion-5-15iax10-16gbrtx-5070-151-barbar-dator/p-4241476/?q=laptop%2016gb",
+    "text": "Lenovo Legion 5 15IAX10 (16GB/RTX 5070) 15,1\" bärbar dator"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/msi-alpha-15-156-barbar-gamingdator-med-amd-ryzen-7-processor-16gb-ram-512-gb-ssd-och-amd-radeon-rx-6600m-grafik/p-2357692/?q=laptop%2016gb",
+    "text": "MSI Alpha 15 15.6\" bärbar gamingdator med AMD Ryzen 7 Processor, 16GB Ram, 512 GB SSD och AMD Radeon™ Rx 6600M -grafik"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/acer-nitro-5-an515-45-r0j5-156-barbar-gamingdator-med-16gb-ram-512gb-ssd-och-amd-ryzen-5-5600h/p-2350217/?q=laptop%2016gb",
+    "text": "Acer Nitro 5 (AN515-45-R0J5) 15.6\" bärbar gamingdator med 16GB Ram, 512GB SSD och AMD Ryzen™ 5 5600h"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/acer-nitro-5-an515-45-r78v-nhqbred00t-156-barbar-gamingdator-med-ryzen-7-5800h-16gb-ram-och-rtx-3070-grafik/p-2350193/?q=laptop%2016gb",
+    "text": "Acer Nitro 5 AN515-45-R78V (Nh.Qbred.00T) - 15.6\" bärbar gamingdator med Ryzen 7 5800H, 16GB Ram och RTX 3070 -grafik"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/hp-hp-15-en1025no-r7-5800h-15616gb-512gb-rtx3070-w1/p-2356782/?q=laptop%2016gb",
+    "text": "HP HP 15-EN1025NO R7 5800H 15.6\"16GB 512GB RTX3070 w1"
+   },
+   {
+    "href": "https://www.power.se/gaming/pc-och-tillbehor/gaming-laptop/acer-nitro-5-an515-45-r9a1-156-barbar-gamingdator-med-ryzen-7-5800h-processor-16gb-ram512gb-ssd-och-geforce-rtx-3060/p-2350218/?q=laptop%2016gb",
+    "text": "Acer Nitro 5 (AN515-45-R9A1) - 15.6\" bärbar gamingdator med Ryzen 7 5800H Processor, 16GB Ram,512GB SSD och GeForce RTX 3060"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.power.se/outlet/",
+  "checkedAt": "2026-11-29T06:49:58.415Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.power.se/outlet/",
+  "title": "POWER Outlet - Power.se",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "POWER Outlet - Power.se"
+  },
+  "buyButtons": [
+   "Lägg till i jämförelse"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "3 999:-",
+   "5 999:-",
+   "6 999:-",
+   "7 499:-",
+   "1 989:-",
+   "7 999:-"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "28 GB lagring, 6 GB RAM"
+   ],
+   "os": [],
+   "warranty": [],
+   "returns": [
+    "retur- och hyllexemplar till ett lägre pris",
+    "Returnerad inom 60 dagar - Produkten är i gott skick",
+    "ÖPPET KÖP"
+   ],
+   "battery": [
+    "batteriladdningsnivå",
+    "batteri med stöd för 25 W snabbladdning"
+   ],
+   "condition": [
+    "outlet",
+    "Skick: Returnerad inom 60 dagar - Produkten är i gott skick",
+    "Skick: Demo produkt",
+    "Skick: Transportskada"
+   ],
+   "delivery": [
+    "LEVERANS"
+   ],
+   "charger": []
+  },
+  "text": "Kundservice\nHitta varuhus\nVarukorg\nMyPOWER\nÄNTLIGEN BLACK FRIDAY! SE ALLA DEALS OCH KÖP NU! 🖤\nKöp retur- och hyllexemplar till ett lägre pris. Alla outlet-produkter har genomgått noggrann kvalitetskontroll och säljs via Click&Collect eller i våra varuhus.\nFÖR ATT SE VILKA PRODUKTER SOM FINNS NÄRA DIG VÄLJ ”ALLA FILTER\" OCH \"FINNS I VARUHUS\".\nPRODUKTER\nKategori\nVarumärke\nFinns i varuhus\nAlla filter\nMest relevant\nMest relevant\nSpara\n5%\nDatablad\nSamsung WW80FG3M05AWEE tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nHygiene Steam-programmet tar bort bakterier och allergener\nTvättkapacitet på 8 kg\nCentrifugeringshastighet: 1400 varv/min\nDigital inverter-motor säkerställer tyst och pålitlig prestanda\nQuick Wash-programmet tvättar små mängder tvätt på bara 15 minuter\nFördröjd sluttid upp till 24 timmar och en tydlig LED-display\nBarnlås skyddar kontrollerna från oavsiktliga ändringar\nDrum Clean-funktionen håller maskinens insida fräsch\n1 st @ POWER Malmö\nLägg till i jämförelse\nNYPRIS 3 999:-\n3799\nSEK\nSpara\n5%\nDatablad\nBosch Serie 4 SMV4HMX01S integrerad diskmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nIntegrerad lucka-på-lucka-montering\nTredje diskkorg för bestick och justerbar RackMatic®-överkorg\nExtraDry-torkning för svårtorkad disk\nProgram för halvfull maskin och tyst Silence-program\nSilentPowerDrive-motor och InfoLight reflekteras på golvet\nHome Connect – fjärrstyrning och övervakning via mobil\n1 st @ POWER Uppsala\nLägg till i jämförelse\nNYPRIS 5 999:-\n5699\nSEK\nSpara\n5%\nDatablad\nBosch Serie 4 SMV4HMX01S integrerad diskmaskin\nSkick: Demo produkt \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nIntegrerad lucka-på-lucka-montering\nTredje diskkorg för bestick och justerbar RackMatic®-överkorg\nExtraDry-torkning för svårtorkad disk\nProgram för halvfull maskin och tyst Silence-program\nSilentPowerDrive-motor och InfoLight reflekteras på golvet\nHome Connect – fjärrstyrning och övervakning via mobil\n1 st @ POWER Kalmar\nLägg till i jämförelse\nNYPRIS 5 999:-\n5699\nSEK\nSpara\n5%\nDatablad\nBosch Serie 6 WGG254FMSN tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \ni-DOS – automatisk dosering av tvättmedel\n10 kg tvättkapacitet\nCentrifugeringshastighet: 1400 rpm\nTyst borstlös SilentPowerDrive™-motor\nIron Assist, Hygiene Plus och fläckprogram\nActiveWater Plus mängdautomatik\nSkonsam VarioDrum-trumma med LED-belysning\nSpeedPerfect – reducera tvättider med upp till 65 %\n1 st @ POWER Gävle\nLägg till i jämförelse\nNYPRIS 6 999:-\n6649\nSEK\nSpara\n5%\nDatablad\nWhirlpool WRUC 3C32 diskmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nJusterbar överkorg\nDe automatiska sensorerna 6TH SENSE justerar effektivt diskeffekten\nTidsinställd och fördröjd start med fördröjningsfunktionen Start\nAutomatisk torkning med NaturalDry\n1 st @ POWER Borås\nLägg till i jämförelse\nNYPRIS 3 999:-\n3799\nSEK\nSpara\n5%\nDatablad\nElectrolux 600-serien EFI633PX4EQ tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nAutoDose tillsätter automatiskt rätt mängd tvättmedel\n10,5 kg tvättkapacitet\nCentrifugeringshastighet: 1400 varv/min\nSlitstark invertermotor för pålitlig och stabil prestanda\nSteam Hygiene-programmet tar bort 99,99 % av bakterier och virus\nSensiCare-tekniken anpassar inställningarna efter tvättmängden\nWoolmark Blue-certifierad för skonsam behandling av ylleplagg\nSoftDrum-designen säkerställer skonsam behandling av alla dina tyger\n1 st @ POWER Barkarby\nLägg till i jämförelse\nNYPRIS 5 999:-\n5699\nSEK\nSpara\n5%\nDatablad\nElectrolux 600-serien EFI633PX4EQ tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nAutoDose tillsätter automatiskt rätt mängd tvättmedel\n10,5 kg tvättkapacitet\nCentrifugeringshastighet: 1400 varv/min\nSlitstark invertermotor för pålitlig och stabil prestanda\nSteam Hygiene-programmet tar bort 99,99 % av bakterier och virus\nSensiCare-tekniken anpassar inställningarna",
+  "links": [
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/samsung-ww80fg3m05awee-tvattmaskin/p-4258865/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/samsung-ww80fg3m05awee-tvattmaskin/p-4258865/o-1352810/",
+    "text": "Samsung WW80FG3M05AWEE tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/o-1333977/",
+    "text": "Bosch Serie 4 SMV4HMX01S integrerad diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/o-1353025/",
+    "text": "Bosch Serie 4 SMV4HMX01S integrerad diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/bosch-serie-6-wgg254fmsn-tvattmaskin/p-4011279/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/bosch-serie-6-wgg254fmsn-tvattmaskin/p-4011279/o-1352981/",
+    "text": "Bosch Serie 6 WGG254FMSN tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/whirlpool-wruc-3c32-diskmaskin/p-1140137/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/whirlpool-wruc-3c32-diskmaskin/p-1140137/o-1334281/",
+    "text": "Whirlpool WRUC 3C32 diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1370105/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1370202/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1374563/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/matlagning/spishallar/induktionshallar/siemens-iq100-eh651beb6e-induktionshall/p-3217376/o-1300092/",
+    "text": "Siemens iQ100 EH651BEB6E induktionshäll"
+   },
+   {
+    "href": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/skaggtrimmer/philips-qp665261-oneblade-pro-skaggtrimmer/p-3445324/o-1336058/",
+    "text": "Philips QP6652/61 OneBlade Pro skäggtrimmer"
+   },
+   {
+    "href": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/skaggtrimmer/philips-qp665261-oneblade-pro-skaggtrimmer/p-3445324/o-1337731/",
+    "text": "Philips QP6652/61 OneBlade Pro skäggtrimmer"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1318555/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1358937/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1318710/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1318847/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1318961/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1372749/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1316914/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1372774/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1372798/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1374878/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1380303/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1378883/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/natverk-och-routers/traadlos-router/asus-rt-be50-be3600-wifi-7-router/p-4088919/o-1377149/",
+    "text": "ASUS RT-BE50 BE3600 WiFi 7-router"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299519/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299593/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1334063/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299315/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1352947/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1170203/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1380262/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1334123/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1334200/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1370354/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/matlagning/spisar/keramisk-spisar/electrolux-600-serien-lkr66050sw-keramisk-spis/p-3524145/#product-tab-energylabel",
+    "text": ""
+   },
+   {
+    "href": "https://www.power.se/vitvaror/matlagning/spisar/keramisk-spisar/electrolux-600-serien-lkr66050sw-keramisk-spis/p-3524145/o-1299756/",
+    "text": "Electrolux 600-serien LKR66050SW keramisk spis"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/frysskaap/lg-gft61mbcsz-frys/p-1207467/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/frysskaap/lg-gft61mbcsz-frys/p-1207467/o-1299638/",
+    "text": "LG GFT61MBCSZ frys"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.webhallen.com/se/search?searchString=laptop%2032gb",
+  "checkedAt": "2026-11-29T06:50:05.319Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/search?searchString=laptop%2032gb",
+  "title": "Sökresultat för laptop 32gb | Webhallen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "6 000 kr",
+   "17 990 kr",
+   "23 990 kr",
+   "2 509 kr",
+   "16 990 kr",
+   "19 499 kr",
+   "3 009 kr",
+   "19 999 kr",
+   "1 500 kr",
+   "20 990 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [],
+   "os": [
+    "Windows 11 Home",
+    "Windows 11 Pro"
+   ],
+   "warranty": [
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [
+    "Batteritid (upp till)"
+   ],
+   "condition": [
+    "FYNDVARA",
+    "Fyndvara",
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "I lager i",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": []
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nBlack Week\nMedlemsrabatt \"blackfriday\"\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nFilter\nKategorier\nLaptop / Bärbar dator\n(41)\nDatorer & Tillbehör\n(33)\nSurfplatta\n(1)\nMac\n(2)\nMobil\n(1)\nI lager i\nWebblager\n(48)\nBredden (InfraCity)\n(22)\nHötorget, Sveavägen\n(8)\nFridhemsplan\n(6)\nRingen\n(8)\nVisa fler\nPris (kr)\n-\nTillverkare\nASUS\n(38)\nLenovo\n(9)\nGigabyte\n(1)\nAcer\n(12)\nreMarkable\n(1)\nVisa fler\nSkärmstorlek\n16 tum\n(28)\n14 tum\n(17)\n15.6 tum\n(15)\n13.3 tum\n(3)\n15.1 tum\n(1)\nVisa fler\nUpplösning\n2880 x 1800\n(17)\n1920 x 1080\n(11)\n1920 x 1200\n(17)\n2560 x 1600\n(18)\n1872 x 1404\n(1)\nVisa fler\nUppdateringsfrekvens\n120 Hz\n(21)\n144 Hz\n(10)\n60 Hz\n(12)\n165 Hz\n(11)\n240 Hz\n(8)\nProcessorfamilj\nCore Ultra 7\n(11)\nRyzen 7\n(8)\nRyzen AI 7\n(6)\nRyzen AI 9\n(7)\nRyzen 9\n(8)\nVisa fler\nProcessor\nRAM storlek\nHårddiskutrymme\nGrafikkort\nOperativsystem\nVikt\nBatteritid (upp till)\nPekskärm\nBakgrundsbelysning\nNumeriskt tangentbord\nAntal USB-C-portar\nUSB-C-funktioner\nFingeravtrycksläsare\nAntal processorkärnor\nRAM Teknik\nMinneshastighet\nDedikerat grafikkort\nSökresultat för \"laptop 32gb\"\nAutoladdning av\nVisar 76 av 76 resultat\nVisar 76 av 76 resultat\nVisar 76 av 76 resultat\nFiltrera\nSortera på: Rekommenderad\nMenade du: laptop\nBlack Weeks!\n-6 000 kr\nLenovo LOQ 15AHP10\nGaming laptop / 15.6\" / 1920 x 1080 / 144 Hz / Ryzen 7 / 16 GB / 1 TB / GeForce RTX 5060 / Windows 11 Home\n17 990 kr\n23 990 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-2 509 kr\nASUS Zenbook S16 | Ryzen AI 7 | 32GB | 1TB\n16\" / 2880 x 1800 / 120 Hz / Ryzen AI 7 / 32 GB / 1 TB / AMD Radeon 840M / Windows 11 Home\n16 990 kr\n19 499 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-3 009 kr\nASUS Zenbook S 16 | Intel Arc | Core Ultra 7 | 32GB | 512GB\n16\" / 2880 x 1800 / 120 Hz / Core Ultra 7 / 258V / 32 GB / 512 GB / Intel Arc Graphics / Windows 11 Home\n16 990 kr\n19 999 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-1 500 kr\nASUS Zenbook D14 UX8406CA-QL305W\n14\" / 1920 x 1200 / 60 Hz / Core Ultra 7 / 255H / 32 GB / 1 TB / Intel Arc Graphics / Windows 11 Home\n20 990 kr\n22 490 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-5 009 kr\nASUS ProArt P16 | RTX 5070 | Ryzen AI 9 | 32GB | 1TB\n16\" / 2880 x 1800 / 120 Hz / Ryzen AI 9 / 32 GB / 1 TB / GeForce RTX 5070 / Windows 11 Pro\n36 990 kr\n41 999 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-12 000 kr\nASUS ZenBook Duo UX8407AA\n14\" / 2880 x 1800 / 144 Hz / Core Ultra X7 / 358H / 32 GB / 512 GB / Intel Arc Graphics / Windows 11 Pro\n31 990 kr\n43 990 kr\n \nWebblager\n \nButiker \nASUS TUF Gaming A16 16\" 2.5K 165 Hz\nGaming laptop / 16\" / 2560 x 1600 / 165 Hz / Ryzen 7 / 32 GB / 1 TB / GeForce RTX 5060 / Windows 11 Home\n29 990 kr\n \nWebblager\n \nButiker \nGIGABYTE AORUS ELITE 16 | RTX 5070 | Core Ultra 9 | 32GB | 2TB / 16\" / Intel Core Ultra 9 275 / Win 11 / AORUS ELITE 16 BWHC3NEC\nGaming laptop\n46 490 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-5 000 kr\nASUS ProArt P16 H7607BA-SR337X\n16\" / 2880 x 1800 / 120 Hz / RTX Spark / NX1 / 32 GB / 1 TB / NVIDIA Blackwell RTX / Windows 11 Pro\n32 990 kr\n37 990 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-3 009 kr\nASUS Zenbook S14 | Core Ultra 7 | 32GB | 512GB\n14\" / 2880 x 1800 / 120 Hz / Core Ultra 7 / 32 GB / 512 GB / Intel Graphics / Windows 11 Pro\n22 990 kr\n25 999 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-2 000 kr\nLenovo Legion 5 15AHP10 / 15,1\" / RTX 5060 / Ryzen 7 260 / 16GB / 512GB / Win 11\n15\"-15,9\" / 15.1\" / 2560 x 1600 / 165 Hz / Ryzen 7 / 16 GB / 512 GB / GeForce RTX 5060 / Windows 11 Home\n18 990 kr\n20 990 kr\n \nWebblager\n \nButiker \nASUS ProArt 13 HN7306EA-LX018W\n13.3\" / 2880 x 1800 / 60 Hz / Ryzen AI Max+ / 32 GB / 1 TB / AMD Radeon 8060S / Windows 11 Home\n25 990 kr\n \nWebblager\n \nButiker \nASUS V14 X1407CA-LY048W\n14\" / 1920 x 1200 / Core Ultra 5 / 225H / 16 GB / 512 GB / Intel Arc Graphics / Windows 11 Home\n11 990 kr\n \nWebblag",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/399446-Lenovo-LOQ-15AHP10",
+    "text": "Black Weeks! -6 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403200-ASUS-Zenbook-S16-Ryzen-AI-7-32GB-1TB-16-AMD-Ryzen-AI-7-445-Win-11-UM5606GA-SS265W",
+    "text": "Black Weeks! -2 509 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403195-ASUS-Zenbook-S-16-Intel-Arc-Core-Ultra-7-32GB-512GB-16-Intel-Core-Ultra-7-258V-Win-11-UX5606SA-RK255W",
+    "text": "Black Weeks! -3 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394549-ASUS-Zenbook-D14-UX8406CA-QL305W-14-Ultra-7-255H-32GB-1TB",
+    "text": "Black Weeks! -1 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403197-ASUS-ProArt-P16-RTX-5070-Ryzen-AI-9-32GB-1TB-16-AMD-Ryzen-AI-9-465-Win11-H7606GP-SR010X",
+    "text": "Black Weeks! -5 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/401390-ASUS-ZenBook-Duo-UX8407AA-14-Intel-Arc-Core-Ultra-X7-358H-32GB-512GB-Win-11-Pro",
+    "text": "Black Weeks! -12 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394550-ASUS-TUF-Gaming-A16-16-2-5K-165-Hz",
+    "text": "ASUS TUF Gaming A16 16\" 2.5K 165 Hz"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403419-GIGABYTE-AORUS-ELITE-16-RTX-5070-Core-Ultra-9-32GB-2TB-16-Intel-Core-Ultra-9-275-Win-11-AORUS-ELITE-16-BWHC3NEC",
+    "text": "GIGABYTE AORUS ELITE 16 | RTX 5070 | Core Ultra 9 | 32GB | 2TB / 16\" / Intel Core Ultra 9 275 / Win 11 / AORUS ELITE 16 BWHC3NEC"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402762-ASUS-ProArt-P16-H7607BA-SR337X-NVIDIA-RTX-Spark-N1X-32GB-RAM-1TB-SSD-16-OLED-Win-11-Pro",
+    "text": "Black Weeks! -5 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403198-ASUS-Zenbook-S14-Core-Ultra-7-32GB-512GB-14-Intel-Core-Ultra-7-355-Win-11-UX5406AA-SU535X",
+    "text": "Black Weeks! -3 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399444-Lenovo-Legion-5-15AHP10-15-1-RTX-5060-Ryzen-7-260-16GB-512GB-Win-11",
+    "text": "Black Weeks! -2 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394554-ASUS-ProArt-13-HN7306EA-LX018W-13-3-Ryzen-AI-MAX-388-32GB-1TB",
+    "text": "ASUS ProArt 13 HN7306EA-LX018W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394536-ASUS-V14-X1407CA-LY048W-14-Ultra-5-Processor-225H-16GB-512GB",
+    "text": "ASUS V14 X1407CA-LY048W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/381836-Lenovo-Legion-Pro-5-16-RTX-5070-Ryzen-9-9955HX-32GB-1TB-Win-11",
+    "text": "Lenovo Legion Pro 5"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus-G14-GU405AR-14",
+    "text": "Black Weeks! -12 991 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399445-Acer-Predator-Helios-Neo-16-AI-PHN16-I71",
+    "text": "Black Weeks! -13 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/400585-reMarkable-Paper-Pure-10-3-Marker-Plus-Sleeve-Folio-Mist-Green",
+    "text": "reMarkable Paper Pure 10,3\" + Marker Plus + Sleeve Folio - Mist Green"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403685-Apple-MacBook-Pro-14-M6-chip-12-core-CPU-12-core-GPU-32GB-1TB-SSD-Space-Black",
+    "text": "Apple MacBook Pro 14\" M6 chip"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/391204-ASUS-ROG-Strix-G16-WQXGA-16-GeForce-RTX-5070-Ryzen-9-9955HX-240Hz-32GB-1TB",
+    "text": "Black Weeks! -4 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403670-Apple-MacBook-Pro-14-M6-chip-12-core-CPU-12-core-GPU-32GB-1TB-SSD-Silver",
+    "text": "Apple MacBook Pro 14\" M6 chip"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394560-ASUS-ProArt-H7606WM-RJ043X-16-RTX-5060-Radeon-890M-8GB-Ryzen-AI-9-HX-370-32GB-2TB",
+    "text": "ASUS ProArt H7606WM-RJ043X"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/401389-ASUS-VivoBook-S14-S5406SA-14",
+    "text": "ASUS VivoBook S14 S5406SA 14\""
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394540-ASUS-Vivobook-S16-Ryzen-AI-7-32GB-1TB-16-AMD-Ryzen-AI-7-445-Win-11-D3607GA-SH063W",
+    "text": "ASUS Vivobook S16 D3607GA-SH063W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394569-ASUS-Zenbook-S16-UM5606GA-SS207W-16-Ryzen-AI-9-465-32GB-1TB",
+    "text": "ASUS Zenbook S16 UM5606GA-SS207W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399451-Acer-Predator-Helios-Neo-RTX-5070-Core-i9-16GB-1TB-16-Intel-Core-i9-14900X-Win-11-NH-U4QED-002",
+    "text": "-8 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399467-Acer-Predator-Helios-Neo-16-PHN16-I31",
+    "text": "-8 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399454-Lenovo-LOQ-15AHP11-15-3-WUXGA-165-Hz",
+    "text": "-6 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399456-Acer-Aspire-Go-15-AG15-42P-15-6",
+    "text": "-4 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399465-Lenovo-IdeaPad-Slim-5-14IMH",
+    "text": "-4 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394563-ASUS-ROG-Zephyrus-G16-16-Core-Ultra-9-386H-RTX-5070-240Hz-OLED",
+    "text": "ASUS ROG Zephyrus G16"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/390999-ASUS-Vivobook-S14-WUXGA-OLED-14-Radeon-860M-Ryzen-AI-7-350-32GB-512GB",
+    "text": "ASUS Vivobook S14 WUXGA OLED"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396732-Acer-Predator-Helios-18-AI-PH18-73-937V-18-RTX-5080-U9275HX-32GB-2TB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399103-ASUS-ROG-Zephyrus-G14-GU405AP-OLED-14-3K-RTX-5070-Core-Ultra-9-386H-32GB-1TB-No-OS",
+    "text": "ASUS ROG Zephyrus G14 GU405AP OLED"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394567-ASUS-Vivobook-S16-K3607AA-SH080W-16-Ultra-7-355-16GB-1TB",
+    "text": "-5 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394546-ASUS-ROG-Zephyrus-G14-Intel-Core-Ultra-9-386H-NVIDIA-GeForce-RTX-5070-14-3K-OLED-120-Hz-Windows-11",
+    "text": "-13 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402836-HP-OmniBook-Ultra-16-bk0093nox-RTX-16-3K-OLED-Wi-Fi-7",
+    "text": "HP OmniBook Ultra 16-bk0093nox"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum?page=2",
+  "checkedAt": "2026-11-29T06:50:12.659Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum?page=2",
+  "title": "Smidiga laptops och bärbara datorer 12-14 tum | NetOnNet",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Smidiga laptops och bärbara datorer 12-14 tum | NetOnNet"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "2 690:-",
+   "3 990:-",
+   "4 490:-",
+   "5 990:-",
+   "9 990:-",
+   "14 990:-",
+   "16 990:-",
+   "6 490:-",
+   "2 999:-",
+   "7 490:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [
+    "28 GB lagring & 4 GB DDR5 RAM",
+    "8GB RAM/256GB - Refurbished",
+    "56 GB SSD & 8 GB RAM",
+    "12 GB SSD & 8 GB LPDDR5X",
+    "16GB RAM, 512GB SSD - Midnight",
+    "12 GB SSD + 16 GB RAM",
+    "12 GB SSD & 16 GB DDR5 RAM",
+    "4 GB LPDDR5X-minne",
+    "12 GB SSD & 16 GB RAM",
+    "8GB RAM, 256GB SSD - Indigo",
+    "8 GB RAM + 256 GB lagring",
+    "12 GB SSD & 8 GB RAM"
+   ],
+   "os": [],
+   "warranty": [],
+   "returns": [],
+   "battery": [
+    "batteritid",
+    "batteri",
+    "Batteritid och anslutningsmöjligheter",
+    "batteritiden"
+   ],
+   "condition": [
+    "Refurbished",
+    "refurbished",
+    "skick"
+   ],
+   "delivery": [
+    "leverans eller hämta i din närmaste Lagershop",
+    "i lager"
+   ],
+   "charger": []
+  },
+  "text": "Hoppa till huvudinnehåll\nÄntligen Black Friday! Se alla erbjudanden här.\nKundservice\nHitta Lagershop & Öppettider\nHandla som företag\nTill startsidan\nLogga in\nKundvagn\nMeny\nSök\nDator & Surfplatta\nLaptop\nLaptop 12 - 14 tum\nHoppa över filter till sökresultat\nLaptop 12 - 14 tum\nLaptop\nVi har hittat 64 produkter i kategorin.\nSortera efter\nRekommenderat\nVisa mer\nAtt hitta rätt balans mellan smidighet och kraft är ofta avgörande vid valet av en ny bärbar dator. I vårt sortiment av laptops mellan 12 och 14 tum finns modeller som kombinerar en kompakt formfaktor med tillräcklig prestanda för både arbete, studier och underhållning. Dessa mindre skärmstorlekar gör enheten lätt att bära med sig i väskan, vilket är idealiskt för dig som ofta arbetar på tåg, kaféer eller reser mellan olika möten. Vi erbjuder ett brett urval från välkända varumärken så att du kan hitta en dator som matchar dina specifika behov. Utforska utbudet till förmånliga priser och välj mellan att beställa online med snabb leverans eller hämta i din närmaste Lagershop.\nPris\nFrån\nTill\nVarumärke\nApple\n(34)\nASUS\n(12)\nAcer\n(9)\nHP\n(3)\nCenturion\n(2)\nVisa mer\nVarumärke\nProcessor - Familj\nM5\n(12)\nA18 Pro\n(8)\nM5 Pro\n(6)\nIntel Core Ultra 7\n(5)\nM6\n(4)\nVisa mer\nProcessor - Familj\nHårddisk - Kapacitet\n512.0 GB\n(23)\n1.0 TB\n(20)\n256.0 GB\n(6)\n2.0 TB\n(3)\n128.0 GB\n(2)\nVisa mer\nHårddisk - Kapacitet\nBakgrundsbelyst tangentbord\nJa\n(36)\nJa (vit)\n(4)\nJa (RGB)\n(1)\nRAM-minne - Installerad storlek (GB)\nFrån\nTill\nGrafikkort - Modell\nIntel Graphics\n(9)\nApple A18 Pro 5-core\n(8)\nApple M5 10-core\n(8)\nApple M5 8-core\n(4)\nApple M6 12-core\n(4)\nVisa mer\nGrafikkort - Modell\nFinns i lager\nWebblager\n(54)\nBorås Viared\n(22)\nFalun\n(13)\nGöteborg Hisings Backa\n(16)\nGöteborg Järnbrott\n(15)\nHalmstad\n(14)\nVisa mer\nFinns i lager\nKundbetyg\nBetyg\n(8)\nBetyg\neller mer\n(27)\nBetyg\neller mer\n(2)\nBetyg\neller mer\n(1)\nBetyg\neller mer\n(26)\nBlack Friday\nBetyg\n(7)\nASUS Chromebook CX1405CTA-S60966\n14\" Chromebook med Full HD-skärm & 128 GB SSD-lagring\n•\nIntel processor N50\n•\n128 GB lagring & 4 GB DDR5 RAM\n•\n14\" Full HD-skärm\nPris att betala:\n2 690:-\nTidigare lägsta pris:\n3 990:-\nWebblager\nLagershop\nLägg i kundvagn\nRefurbished\nBetyg\n(3)\nHP EliteBook 840 G7 /i5/8GB RAM/256GB - Refurbished\n14\" refurbished arbetslaptop med 256 GB SSD\n•\nUtmärkt skick\n•\nIntel Core i5-processor\n•\n256 GB SSD & 8 GB RAM\nPris att betala:\n4 490:-\nWebblager\nLagershop\nLägg i kundvagn\nBlack Friday\nBetyg\n(28)\nHP OmniBook 3 NG AI PC 14-hz0004nox\n14\" laptop med Snapdragon X och lång batteritid\n•\nSnapdragon X-processor\n•\n512 GB SSD & 8 GB LPDDR5X\n•\n14\" 2K-skärm (1920 x 1200)\nPris att betala:\n5 990:-\nTidigare lägsta pris:\n9 990:-\nWebblager\nLagershop\nLägg i kundvagn\nBlack Friday\nBetyg\n(24)\nApple 13-inch MacBook Air - M5 chip 10‑core CPU 8‑core GPU, 16GB RAM, 512GB SSD - Midnight\n13\" MacBook Air. Med superkrafter från M5.\n•\nM5-chip med 10-kärnig processor\n•\n512 GB SSD + 16 GB RAM\n•\n8-kärnig grafik\nPris att betala:\n14 990:-\nTidigare lägsta pris:\n16 990:-\nWebblager\nLagershop\nLägg i kundvagn\nBetyg\n(3)\nCenturion Edge E1\nTunn 14\" laptop i aluminium med Intel Core Ultra 5\n•\nIntel Core Ultra 5 115U processor\n•\n512 GB SSD & 16 GB DDR5 RAM\n•\nMycket tunn & lätt design\nPris att betala:\n6 490:-\nWebblager\nLagershop\nLägg i kundvagn\nBetyg\n(2)\nASUS Chromebook CM1405CM4A-S60016\n14\" Chromebook med MediaTek och ChromeOS\n•\n14\" FHD-skärm\n•\nMediaTek Kompanio 540-processor\n•\n4 GB LPDDR5X-minne\nPris att betala:\n2 999:-\nWebblager\nLagershop\nLägg i kundvagn\nBetyg\n(0)\nASUS Vivobook F1404VA-EB141W\n14\" Full HD-laptop med Intel Core 7 och 512 GB SSD\n•\nIntel Core 7 processor\n•\n512 GB SSD & 16 GB RAM\n•\n14\" Full HD-skärm\nPris att betala:\n7 490:-\nWebblager\nLägg i kundvagn\nBlack Friday\nBetyg\n(16)\nApple 13-inch MacBook Neo - A18 Pro chip 6‑core CPU 5‑core GPU, 8GB RAM, 256GB SSD - Indigo\nMacBook Neo. Fantastisk Mac. Överraskande pris.\n•\nA18 Pro-chip m. 6-kärnig processor\n•\n8 GB RAM + 256 GB lagring\n•\n5-kärnig grafik\nPris att betala:\n8 490:-\nTidigare lägsta pris:\n9 490:-\nWebblager\nLagershop\nLägg i kundva",
+  "links": [
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/asus-chromebook-cx1405cta-s60966/1062709.8906/",
+    "text": "ASUS Chromebook CX1405CTA-S60966 14\" Chromebook med Full HD-skärm & 128 GB SSD-lagring"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/hp-elitebook-840-g7-i58gb-ram256gb-refurbished/1065356.8906/",
+    "text": "HP EliteBook 840 G7 /i5/8GB RAM/256GB - Refurbished 14\" refurbished arbetslaptop med 256 GB SSD"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/hp-hp-omnibook-3-ng-ai-pc-14-hz0004nox/1067512.8906/",
+    "text": "HP OmniBook 3 NG AI PC 14-hz0004nox 14\" laptop med Snapdragon X och lång batteritid"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-air-m5-chip-10core-cpu-8core-gpu-16gb-ram-512gb-ssd-midnight/1064530.8906/",
+    "text": "Apple 13-inch MacBook Air - M5 chip 10‑core CPU 8‑core GPU, 16GB RAM, 512GB SSD - Midnight 13\" MacBook Air. Med superkrafter från M5."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/centurion-edge-e1/1061444.8906/",
+    "text": "Centurion Edge E1 Tunn 14\" laptop i aluminium med Intel Core Ultra 5"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/asus-asus-chromebook-cm1405cm4a-s60016/1062710.8906/",
+    "text": "ASUS Chromebook CM1405CM4A-S60016 14\" Chromebook med MediaTek och ChromeOS"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/asus-vivobook-f1404va-eb141w/1063675.8906/",
+    "text": "ASUS Vivobook F1404VA-EB141W 14\" Full HD-laptop med Intel Core 7 och 512 GB SSD"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-neo-a18-pro-chip-6core-cpu-5core-gpu-8gb-ram-256gb-ssd-indigo/1064606.8906/",
+    "text": "Apple 13-inch MacBook Neo - A18 Pro chip 6‑core CPU 5‑core GPU, 8GB RAM, 256GB SSD - Indigo MacBook Neo. Fantastisk Mac. Överraskande pris."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/hp-omnibook-3-ng-ai-pc-14-hz0015nox/1067514.8906/",
+    "text": "HP OmniBook 3 NG AI PC 14-hz0015nox 14\" laptop med Snapdragon X, 2K OLED & AI-prestanda"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-neo-a18-pro-chip-6core-cpu-5core-gpu-8gb-ram-256gb-ssd-blush/1064607.8906/",
+    "text": "Apple 13-inch MacBook Neo - A18 Pro chip 6‑core CPU 5‑core GPU, 8GB RAM, 256GB SSD - Blush MacBook Neo. Fantastisk Mac. Överraskande pris."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/lenovo-thinkpad-t14-g1i516gb-ram256gb-refurbished/1065355.8906/",
+    "text": "Lenovo ThinkPad T14 G1/i5/16GB RAM/256GB - Refurbished Refurbished arbetslaptop med i5-processor & 16 GB RAM"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-air-m5-chip-10core-cpu-8core-gpu-16gb-ram-512gb-ssd-silver/1064525.8906/",
+    "text": "Apple 13-inch MacBook Air - M5 chip 10‑core CPU 8‑core GPU, 16GB RAM, 512GB SSD - Silver 13\" MacBook Air. Med superkrafter från M5."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/msi-modern-14s-ai-g3mg-002neu/1063064.8906/",
+    "text": "MSI Modern 14S AI+ G3MG-002NEU 14\" laptop med AI-processor och ultrasmal design"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-air-m5-chip-10core-cpu-8core-gpu-16gb-ram-512gb-ssd-sky-blue/1064527.8906/",
+    "text": "Apple 13-inch MacBook Air - M5 chip 10‑core CPU 8‑core GPU, 16GB RAM, 512GB SSD - Sky Blue 13\" MacBook Air. Med superkrafter från M5."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/acer-aspire-14-ai-a14-kompreur/1065391.8906/",
+    "text": "Acer Aspire 14 AI A14 (KOMP)(REUR) 14\" laptop med AMD Ryzen 5 och AI-funktioner"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/acer-acer-swift-air-14-sfa14-i31-52pd/1067590.8906/",
+    "text": "Acer Swift Air 14 - SFA14-I31-52PD 14\" rosa laptop med Intel Core 5 och 120Hz-skärm"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-air-m5-chip-10core-cpu-8core-gpu-16gb-ram-512gb-ssd-starlight/1064536.8906/",
+    "text": "Apple 13-inch MacBook Air - M5 chip 10‑core CPU 8‑core GPU, 16GB RAM, 512GB SSD - Starlight 13\" MacBook Air. Med superkrafter från M5."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/lenovo-lenovo-ideapad-slim-5-14imh-komprdkk/1065379.8906/",
+    "text": "Lenovo LENOVO IdeaPad Slim 5 14IMH (KOMP)(RDKK) 14\" laptop med Intel Core Ultra 9"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/acer-chromebook-314/1061252.8906/",
+    "text": "Acer Chromebook 314 14\" FHD-Chromebook med snabba anslutningar"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-air-m5-chip-10core-cpu-10core-gpu-24gb-ram-1tb-ssd-silver/1064553.8906/",
+    "text": "Apple 13-inch MacBook Air - M5 chip 10‑core CPU 10‑core GPU, 24GB RAM, 1TB SSD - Silver 13\" MacBook Air. Med superkrafter från M5."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-neo-a18-pro-chip-6core-cpu-5core-gpu-8gb-ram-512gb-ssd-touch-id-silver/1064613.8906/",
+    "text": "Apple 13-inch MacBook Neo - A18 Pro chip 6‑core CPU 5‑core GPU, 8GB RAM, 512GB SSD, Touch ID - Silver MacBook Neo. Fantastisk Mac. Överraskande pris."
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/msi-modern-14-f1mg-864neu/1064936.8906/",
+    "text": "MSI Modern 14 F1MG-864NEU 14\" laptop med Intel Core 5 och lång batteritid"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-14-inch-macbook-pro-apple-m6-chip-with-12core-cpu-12core-gpu-24gb-1tb-ssd-silver/1069314.8906/",
+    "text": "Apple 14-inch MacBook Pro: Apple M6 chip with 12‑core CPU 12‑core GPU, 24GB, 1TB SSD - Silver Macbook Pro 14 M6 (2026) 1TB (silver)"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/apple-13-inch-macbook-neo-a18-pro-chip-6core-cpu-5core-gpu-8gb-ram-256gb-ssd-silver/1064604.8906/",
+    "text": "Apple 13-inch MacBook Neo - A18 Pro chip 6‑core CPU 5‑core GPU, 8GB RAM, 256GB SSD - Silver MacBook Neo. Fantastisk Mac. Överraskande pris."
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.netonnet.se/art/outlet",
+  "checkedAt": "2026-11-29T06:50:20.585Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.netonnet.se/art/outlet",
+  "title": "Outlet – Fynda till låga priser",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Outlet – Fynda till låga priser"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "4 990:-",
+   "9 990:-",
+   "10 990:-",
+   "3 790:-",
+   "6 990:-",
+   "7 990:-"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "12 GB RAM + 256 GB lagring"
+   ],
+   "os": [],
+   "warranty": [
+    "garanti – men de finns endast kvar i begränsat antal och under en begränsad tid",
+    "garanti som alltid, men till ett lägre pris"
+   ],
+   "returns": [],
+   "battery": [
+    "Batteridriven: 2 x AA (ingår ej)",
+    "batteritid",
+    "batteri, upp till 10 dagar"
+   ],
+   "condition": [
+    "Outlet",
+    "outlet",
+    "Skicka din GPS-position via SMS"
+   ],
+   "delivery": [
+    "i lager"
+   ],
+   "charger": [
+    "laddare för iPhone, Watch & AirPods"
+   ]
+  },
+  "text": "Hoppa till huvudinnehåll\nÄntligen Black Friday! Se alla erbjudanden här.\nKundservice\nHitta Lagershop & Öppettider\nHandla som företag\nTill startsidan\nLogga in\nKundvagn\nMeny\nSök\nOutlet – Fynda till låga priser\nHem & Fritid\nDator & Surfplatta\nMobil & Smartwatch\nDatorkomponenter\nLjud\nGaming\nGrill\nPersonvård\nTV\nHoppa över filter till sökresultat\nVi har hittat 326 produkter i kategorin.\nSortera efter\nRekommenderat\nVisa mer\nVälkommen till NetOnNet Outlet, här hittar du elektronik och prylar till hemmet till riktigt bra priser! Om du letar efter ett prisvärt fynd eller bara vill uppdatera din hemelektronik till ett lägre pris, är vår outlet rätt ställe att leta på.\nVi uppdaterar vårt utbud regelbundet, så besök oss ofta för att inte missa chansen att göra ett riktigt kap. Välkommen till NetOnNet!\nKategori\nHem & Fritid\n(179)\nGrill\n(37)\nGaming\n(27)\nMobil & Smartwatch\n(20)\nPersonvård\n(17)\nVisa mer\nKategori\nVarumärke\nAVA\n(19)\nGoPro\n(19)\nAndersson\n(16)\nPhilips\n(16)\nMova\n(13)\nVisa mer\nVarumärke\nPris\nFrån\nTill\nKundbetyg\nBetyg\n(53)\nBetyg\neller mer\n(102)\nBetyg\neller mer\n(49)\nBetyg\neller mer\n(12)\nBetyg\neller mer\n(2)\nFinns i lager\nWebblager\n(174)\nBorås Viared\n(118)\nFalun\n(74)\nGöteborg Hisings Backa\n(108)\nGöteborg Järnbrott\n(74)\nHalmstad\n(119)\nVisa mer\nFinns i lager\nOutlet\nBetyg\n(113)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ55Q6FAAUXXC\nSamsung 55\" Q6F 4K QLED Smart TV\n•\nStreama gratis med Samsung TV Plus\n•\nÄkta QLED-panel med Quantum Dot\n•\nAutomatisk 4K-uppskalning\nPris att betala:\n4 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(12)\nON LRE 100\nSkonsam noppborttagare för alla slags textilier\n•\nKnivblad i rostfritt stål\n•\nTvå hastighetslägen\n•\nBatteridriven: 2 x AA (ingår ej)\nPris att betala:\n29:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(7)\nSamsung VG-SCFA55TKBXC\nAlternativ ram till Samsung The Frame 55\" (2021–2025)\n•\nEnkel montering med magnetiska fästen\n•\nSnygg, stilren design\n•\nFinns i tre olika färger\nPris att betala:\n199:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(1)\nLEGO Botanicals Flower Bouquet 10280\nLEGO Botanicals Blombukett 10280\n•\nÅldrar: 18+\n•\nAntal bitar: 756\n•\nLego Botanicals\nPris att betala:\n399:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(9)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nGovee Christmas String Lights 2S - 20M\nGovee Smart RGBW LED-julslinga, 20 meter\n•\nRGBW-lampor med varmt vitt sken\n•\nRöststyrning via Google och Alexa\n•\nVattentät IP65 för utomhusbruk\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(1)\nWendros Swann ActiveResponse Personal Safety Ala\nPersonlarm med GPS och 120 dB siren\n•\nSkicka din GPS-position via SMS\n•\nKompakt och diskret\n•\nLång batteritid\nPris att betala:\n99:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(23)\nEnergimärkning\nF\nA\n↑\nG\nProduktinformationsblad\nLG 86QNED7EA6B.AEU\nLG 86\" 7E 4K AI QNED Smart TV\n•\nDynamiska QNED-färger\n•\n60 Hz uppdateringsfrekvens\n•\nAI Magic Remote med AI-knapp\nPris att betala:\n9 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(1)\nBabyliss Smooth Ceramic 230\nPlattång med snabb uppvärmning & lång sladd\n•\nKeramisk satinbeläggning\n•\n2 värmeinställningar 200 °C–230 °C\n•\nSnabb uppvärmning\nPris att betala:\n249:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(2)\nLEGO Technic Lamborghini Huracán Tecnica 42161\nLEGO Technic Lamborghini Huracán Tecnica 42161\n•\nÅldrar: 9+\n•\nAntal bitar: 809\n•\nLego Technic\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(0)\nSatechi USB-C till USB-A 3.0 adapterkabel\nUSB-C till USB-A 3.0 adapterkabel\n•\nAnslut USB-A-enheter i USB-C-portar\n•\n5 Gbps dataöverföring\n•\nFlätad textilkabel\nPris att betala:\n49:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(23)\nON CPR 100\nKompakt Full HD-projektor med smidig fjärrkontroll\n•\nFör skärmar upp till 150\"\n•\nInbyggd högtalare\n•\nLjusstyrka på 200 ANSI Lumen\nPris att betala:\n799:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(171)\nEnergimärkning\nD\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ75Q8FAAUXXC\nSam",
+  "links": [
+   {
+    "href": "https://www.netonnet.se/art/tv/46-55tum/samsung-tq55q6faauxxc/1058119.9116/",
+    "text": "Samsung TQ55Q6FAAUXXC Samsung 55\" Q6F 4K QLED Smart TV"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/kladvard/on-lre-100/1039620.9242/",
+    "text": "ON LRE 100 Skonsam noppborttagare för alla slags textilier"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/tv-tillbehor/samsung-vg-scfa55tkbxc/1035991.9091/",
+    "text": "Samsung VG-SCFA55TKBXC Alternativ ram till Samsung The Frame 55\" (2021–2025)"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/tv-tillbehor/samsung-vg-scfa55wtbxc/1035736.9091/",
+    "text": "Vit"
+   },
+   {
+    "href": "https://www.netonnet.se/art/lego/lego-blommor/lego-botanicals-flower-bouquet-10280/1041800.21734/",
+    "text": "LEGO Botanicals Flower Bouquet 10280 LEGO Botanicals Blombukett 10280"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/lampor-belysning/julbelysning/govee-christmas-string-lights-2s-20m/1055427.13504/",
+    "text": "Govee Christmas String Lights 2S - 20M Govee Smart RGBW LED-julslinga, 20 meter"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/smarta-hem/overvakningskamera/tillbehortillovervakningskamera/wendros-swann-activeresponse-personal-safety-ala/1063447.16556/",
+    "text": "Wendros Swann ActiveResponse Personal Safety Ala Personlarm med GPS och 120 dB siren"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/smarta-hem/overvakningskamera/tillbehortillovervakningskamera/wendros-swann-activeresponse-personal-safety-ala/1063446.16556/",
+    "text": "Svart"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/75tumochstorre/lg-86qned7ea6b-aeu/1064737.16252/",
+    "text": "LG 86QNED7EA6B.AEU LG 86\" 7E 4K AI QNED Smart TV"
+   },
+   {
+    "href": "https://www.netonnet.se/art/personvard/harvard-styling/plattang/babyliss-smooth-ceramic-230/1054713.9152/",
+    "text": "Babyliss Smooth Ceramic 230 Plattång med snabb uppvärmning & lång sladd"
+   },
+   {
+    "href": "https://www.netonnet.se/art/lego/lego-technic/lego-technic-lamborghini-huracan-tecnica-42161/1043656.21732/",
+    "text": "LEGO Technic Lamborghini Huracán Tecnica 42161 LEGO Technic Lamborghini Huracán Tecnica 42161"
+   },
+   {
+    "href": "https://www.netonnet.se/art/outlet/satechi-usb-c-till-usb-a-3-0-adapterkabel/1016768.21654/",
+    "text": "Satechi USB-C till USB-A 3.0 adapterkabel USB-C till USB-A 3.0 adapterkabel"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/projektor/on-cpr-100/1030391.9082/",
+    "text": "ON CPR 100 Kompakt Full HD-projektor med smidig fjärrkontroll"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/75tumochstorre/samsung-tq75q8faauxxc/1054650.16252/",
+    "text": "Samsung TQ75Q8FAAUXXC Samsung 75\" Q8FA 4K QLED Smart TV"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/dammsugare-rengoring/angtvatt/tillbehorangtvatt/on-stp-100-mopping-pad/1034390.15216/",
+    "text": "ON STP 100 Mopping Pad Extra moppdyna till STP 100"
+   },
+   {
+    "href": "https://www.netonnet.se/art/personvard/harborttagning-rakning/skaggtrimmer/babyliss-babyliss-x-blade-black/1055277.9139/",
+    "text": "Babyliss X Blade - Black Vattentät skäggtrimmer med exakt precision"
+   },
+   {
+    "href": "https://www.netonnet.se/art/personvard/harvard-styling/varmluftsborste/babyliss-air-power-volume/1054714.9154/",
+    "text": "Babyliss Air Power Volume Varmluftsborste med antifriss-teknik"
+   },
+   {
+    "href": "https://www.netonnet.se/art/outlet/philips-philips-27-27m2n6501l00/1063256.0/",
+    "text": "Philips 27\" 27M2N6501L/00 27\" gamingskärm med QD-OLED & 240 Hz"
+   },
+   {
+    "href": "https://www.netonnet.se/art/ljud/radio-och-stereo/vackarklocka/philips-tar460012/1062350.12170/",
+    "text": "Philips TAR4600/12 Digital klockradio med inbyggd väckarklocka"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefontillbehor/mobilladdare/belkin-3-in-1-qi2-15w-charging-stand-apple-watch-fast-charge-white/1054393.9066/",
+    "text": "Belkin 3-in-1 Qi2 15W charging stand Apple Watch fast charge - White Trådlös 3-i-1-laddare för iPhone, Watch & AirPods"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/bil-gps/elbilstillbehor/freev-ev-charge-3000-3-phase-type-2-to-type-2-22kw32a5m/1028246.17376/",
+    "text": "Freev EV-Charge 3000 3 Phase Type 2 to Type 2 22kW/32A/5M 5 m laddkabel för elbil med Typ 2-uttag"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/46-55tum/lg-55qned7ea6b/1061437.9116/",
+    "text": "LG 55QNED7EA6B LG 55\" 7E 4K AI QNED Smart TV (2025)"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/xiaomi/xiaomi-15-black-12256-gb/1053402.14647/",
+    "text": "Xiaomi 15 Black 12/256 GB Elegant telefon med proffskamera & kraftfull prestanda"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/xiaomi/xiaomi-15-white-12256-gb/1053405.14647/",
+    "text": "Vit"
+   },
+   {
+    "href": "https://www.netonnet.se/art/tv/46-55tum/samsung-tq50qn80fauxxc/1067279.9116/",
+    "text": "Samsung TQ50QN80FAUXXC Samsung 50\" QN80F Neo QLED 4K Mini LED Smart TV"
+   },
+   {
+    "href": "https://www.netonnet.se/art/personvard/harvard-styling/sminkspegel/ec-by-wilfa-sminkspegel-shine/1059637.17647/",
+    "text": "EC by Wilfa Sminkspegel Shine Sminkspegel med LED-ljus & mobilhållare"
+   },
+   {
+    "href": "https://www.netonnet.se/art/grill/kamadogrill/austin-and-barbeque-aabq-kamado-13/1014236.15982/",
+    "text": "Austin and Barbeque AABQ Kamado 13\" Liten kamadogrill för grillentusiasten"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.netonnet.se/art/fyndvaror",
+  "checkedAt": "2026-11-29T06:50:27.956Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.netonnet.se/art/fyndvaror",
+  "title": "Fyndvaror – Fynda TV, datorer och mer till lagerpris.",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Fyndvaror – Fynda TV, datorer och mer till lagerpris."
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "3 790:-",
+   "5 290:-",
+   "4 290:-",
+   "3 590:-",
+   "2 590:-",
+   "2 490:-",
+   "8 990:-",
+   "17 590:-",
+   "9 390:-",
+   "3 390:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "Keyboard for iPad Air 11-inch (M3)",
+    "Keyboard till iPad Air 11 tum (M3)",
+    "Svensk tangentbordslayout"
+   ],
+   "ram": [
+    "16GB DDR4 3200MHz DIMM RGB - CL16, Kit of 2",
+    "8 GB DDR4",
+    "16GB RAM, 512GB SSD - Silver",
+    "16 GB RAM + 512 GB lagring"
+   ],
+   "os": [],
+   "warranty": [
+    "garanti och levereras med samma höga service som nya produkter",
+    "garanti"
+   ],
+   "returns": [
+    "retur",
+    "returnerats inom ångerrättsperioden eller att produkten är ett re",
+    "returvaror inom ångerrättsperioden eller reparationsexemplar som",
+    "retur- eller reparationsprodukter bidrar du till ett mer hållbart"
+   ],
+   "battery": [
+    "batteri",
+    "batteritid",
+    "Batteritid: Upp till 50 minuter"
+   ],
+   "condition": [
+    "Fyndvara",
+    "öppnad förpackning"
+   ],
+   "delivery": [
+    "i lager",
+    "leverans & trygg garanti",
+    "leverans och full garanti"
+   ],
+   "charger": []
+  },
+  "text": "Hoppa till huvudinnehåll\nÄntligen Black Friday! Se alla erbjudanden här.\nKundservice\nHitta Lagershop & Öppettider\nHandla som företag\nTill startsidan\nLogga in\nKundvagn\nMeny\nSök\nFyndvaror\nDator & Surfplatta\nDatorkomponenter\nGaming\nGrill\nHem & Fritid\nPersonvård\nTV\nLjud\nMobil & Smartwatch\nVitvaror\nHoppa över filter till sökresultat\nVi har hittat 1283 produkter i kategorin.\nSortera efter\nRekommenderat\nVisa mer\nVälkommen till NetOnNet Fyndvaror! Under rubriken Fyndvaror samlar vi produkter som är nedsatta på grund av att de har öppnade förpackningar eller produkter som vi fått tillbaka i retur. Det kan bero på att produkten har returnerats inom ångerrättsperioden eller att produkten är ett reparationsexemplar.\nDu kan fynda allt från TV-apparater, datorer, mobiltelefoner, köksmaskiner och mycket mer – alltid till priser som är svåra att slå. Om du letar efter ett prisvärt fynd eller bara vill uppdatera din hemelektronik till ett lägre pris så är Fyndvaror rätt ställe att leta på.\nKategori\nFyndvaror\n(1283)\nVarumärke\nAndersson\n(155)\nSamsung\n(102)\nApple\n(70)\nPhilips\n(36)\nTP-Link\n(35)\nVisa mer\nVarumärke\nPris\nFrån\nTill\nKundbetyg\nBetyg\n(119)\nBetyg\neller mer\n(714)\nBetyg\neller mer\n(209)\nBetyg\neller mer\n(27)\nBetyg\neller mer\n(16)\nFinns i lager\nWebblager\n(438)\nBorås Viared\n(108)\nFalun\n(31)\nGöteborg Hisings Backa\n(83)\nGöteborg Järnbrott\n(72)\nHalmstad\n(77)\nVisa mer\nFinns i lager\nFyndvara\nBetyg\n(5)\nFreev HPW-150\nHögtryckstvätt med slangvinda och skumflaska\n•\nEffekt: 2200 W\n•\n150 bar maxtryck\n•\n6 meter slang\nPris att betala:\n889:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(2)\nNinja Scoop Spin NC701BU\nGlassmaskin med 13 program och Creamify-teknik\n•\nSkapa mjukglass, glass och mer\n•\n13 program\n•\nCreamify för krämig konsistens\nPris att betala:\n3 790:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(3)\nApple AirPods Max 2 - Midnight\nAirPods Max 2 – Hifi-ljud och aktiv brusreducering\n+2 till\n•\nFörbättrad brusreducering\n•\nHifi-ljud med H2-chip\n•\nPersonanpassat rumsligt ljud\nPris att betala:\n5 290:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(9)\nApple Watch Series 12 GPS 42mm Space Grey Aluminium Case with Navy Blue Sport Band - S/M\nApple Watch Series 12 GPS 42mm - S/M\n•\n46 mm aluminiumboett\n•\nUpp till 24 h batteri\n•\nTa samtal direkt på klockan\nPris att betala:\n4 290:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(28)\nLoeffen LFFM1000\nHelautomatisk kaffemaskin med inbyggd kaffekvarn\n•\n10 olika dryckesalternativ\n•\nMjölksystem med behållare\n•\nKallbryggningsfunktion\nPris att betala:\n3 590:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(4)\nApple Magic Keyboard for iPad Air 11-inch (M3)\nMagic Keyboard till iPad Air 11 tum (M3)\n•\nPassar flera iPad Air 11\"\n•\nSvensk tangentbordslayout\n•\nKan vikas ihop till ett fodral\nPris att betala:\n2 590:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(14)\nKingston FURY Beast 16GB DDR4 3200MHz DIMM RGB - CL16, Kit of 2\nKingston Fury Beast DDR4 RGB 3200MHz 16GB\n•\n2 x 8 GB DDR4\n•\n3200 MHz\n•\nCL17\nPris att betala:\n2 490:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(77)\nEnergimärkning\nB\nA\n↑\nG\nProduktinformationsblad\nApple iPhone 16 128GB White\niPhone 16 – 128GB\n+2 till\n•\nFull kontroll med kamerareglage\n•\n128 GB lagring\n•\nUpp till 22 timmars videospelning\nPris att betala:\n8 990:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(23)\nApple 15-inch MacBook Air - M5 chip 10‑core CPU 10‑core GPU, 16GB RAM, 512GB SSD - Silver\nMacBook Air 15\". Med Superkrafter från M5.\n•\nM5-chip med 10-kärnig processor\n•\n16 GB RAM + 512 GB lagring\n•\n10-kärnig grafik\nPris att betala:\n17 590:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(5)\nGarmin Fenix 8 Pro - 47mm AMOLED Sapphire - Titanium with Graphite/Black Silicone Band\nAvancerad sportklocka med LTE- & satellitanslutning\n•\n1,4\" AMOLED-skärm med safirglas\n•\nUpp till 15 dagars batteritid\n•\nRöstsamtal utan telefon med LTE\nPris att betala:\n9 390:-\nWebblager\nLagershop\nLägg i kundvagn\nFyndvara\nBetyg\n(5)\nSiemens EU611BEB5E\nInduktionshäll med touchControl ",
+  "links": [
+   {
+    "href": "https://www.netonnet.se/art/ljud/horlurar/over-ear/apple-airpods-max2-orange/1064874.9293/",
+    "text": "Orange"
+   },
+   {
+    "href": "https://www.netonnet.se/art/ljud/horlurar/over-ear/apple-airpods-max2-starlight/1064876.9293/",
+    "text": "Starlight"
+   },
+   {
+    "href": "https://www.netonnet.se/art/ljud/horlurar/over-ear/apple-airpods-max2-blue/1064873.9293/",
+    "text": "Blue"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/smartwatch/apple-watch/apple-apple-watch-series-12-gps-42mm-light-gold-aluminium-case-with-sand-sport-band-sm/1068007.13980/",
+    "text": "Sand"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/smartwatch/apple-watch/apple-apple-watch-series-12-gps-42mm-black-aluminium-case-with-black-sport-band-sm/1068030.13980/",
+    "text": "Black"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/smartwatch/apple-watch/apple-apple-watch-series-12-gps-42mm-space-grey-aluminium-case-with-navy-blue-sport-band-sm/1067999.13980/",
+    "text": "Navy Blue"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/smartwatch/apple-watch/apple-apple-watch-series-12-gps-42mm-dark-bronze-aluminium-case-with-olive-sport-band-sm/1068013.13980/",
+    "text": "Olive"
+   },
+   {
+    "href": "https://www.netonnet.se/art/dator-surfplatta/surfplattor/tillbehor-till-surfplattor/tangentbord-surfplatta/apple-magic-keyboard-for-ipadair-11-inch-m3/1060421.8951/",
+    "text": "Svart"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-16-128gb-pink/1035525.9044/",
+    "text": "Pink"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-16-128gb-black/1035528.9044/",
+    "text": "Black"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-16-128gb-ultramarine/1035552.9044/",
+    "text": "Ultramarine"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/smartwatch/huawei-smartwatch/huawei-huawei-fit-4-pro-black/1059980.17662/",
+    "text": "Svart"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-18-pro-max-256gb-glacier/1067938.9044/",
+    "text": "Glacier"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-18-pro-max-256gb-black/1067924.9044/",
+    "text": "Black"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-18-pro-max-256gb-silver/1067927.9044/",
+    "text": "Silver"
+   },
+   {
+    "href": "https://www.netonnet.se/art/mobil-smartwatch/mobiltelefoner/iphone/apple-iphone-18-pro-max-256gb-burgundy/1067936.9044/",
+    "text": "Burgundy"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/smarta-hem/smarta-las/nimly-code-black/1059685.16531/",
+    "text": "Svart"
+   },
+   {
+    "href": "https://www.netonnet.se/art/hem-fritid/smarta-hem/smarta-las/nimly-code-white/1059686.16531/",
+    "text": "Vit"
+   }
+  ],
+  "status": "OK"
+ }
+]

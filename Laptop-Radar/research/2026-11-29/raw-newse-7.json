@@ -1,0 +1,415 @@
+[
+ {
+  "url": "https://www.webhallen.com/se/search?searchString=fyndvara%20laptop",
+  "checkedAt": "2026-11-29T06:53:59.436Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/search?searchString=fyndvara%20laptop",
+  "title": "Sökresultat för fyndvara laptop | Webhallen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "23 390 kr",
+   "4 090 kr",
+   "13 690 kr",
+   "7 590 kr",
+   "5 190 kr",
+   "16 090 kr",
+   "24 690 kr",
+   "12 790 kr",
+   "6 190 kr",
+   "4 690 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [],
+   "os": [
+    "Windows 10 Home",
+    "Windows 11 Home",
+    "Windows 11 Pro",
+    "Windows 11 Home in S mode",
+    "Windows 11 Home Plus",
+    "Windows 10"
+   ],
+   "warranty": [
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [
+    "Batteritid (upp till)"
+   ],
+   "condition": [
+    "fyndvara",
+    "FYNDVARA",
+    "Fyndvara",
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "I lager i",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": []
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nBlack Week\nMedlemsrabatt \"blackfriday\"\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nFilter\nKategorier\nDatorer & Tillbehör\n(158)\nApple\n(5)\nMobil\n(9)\nLaptop / Bärbar dator\n(1)\nI lager i\nWebblager\n(165)\nBredden (InfraCity)\n(62)\nHötorget, Sveavägen\n(35)\nFridhemsplan\n(14)\nRingen\n(22)\nVisa fler\nPris (kr)\n-\nTillverkare\nAcer\n(42)\nASUS\n(32)\nMSI\n(32)\nLenovo\n(31)\nHP\n(10)\nVisa fler\nSkärmstorlek\n15.6 tum\n(51)\n14 tum\n(50)\n16 tum\n(22)\n17.3 tum\n(8)\n13.3 tum\n(7)\nVisa fler\nUpplösning\n1920 x 1080\n(79)\n1920 x 1200\n(35)\n2560 x 1600\n(17)\n2560 x 1440\n(6)\n1366 x 768\n(5)\nVisa fler\nUppdateringsfrekvens\n60 Hz\n(41)\n144 Hz\n(28)\n165 Hz\n(14)\n120 Hz\n(11)\n240 Hz\n(5)\nVisa fler\nProcessorfamilj\nCore i5\n(24)\nCore i7\n(22)\nCeleron\n(18)\nRyzen 7\n(14)\nRyzen 5\n(11)\nVisa fler\nProcessor\nRAM storlek\nHårddiskutrymme\nGrafikkort\nOperativsystem\nVikt\nBatteritid (upp till)\nPekskärm\nBakgrundsbelysning\nNumeriskt tangentbord\nAntal USB-C-portar\nUSB-C-funktioner\nFingeravtrycksläsare\nAntal processorkärnor\nRAM Teknik\nMinneshastighet\nDedikerat grafikkort\nSökresultat för \"fyndvara laptop\"\nAutoladdning av\nVisar 169 av 169 resultat\nVisar 169 av 169 resultat\nVisar 169 av 169 resultat\nFiltrera\nSortera på: Rekommenderad\nMenade du: fyndvara laptoptillbehörlaptop\nFYNDVARA KLASS 1\nApple MacBook Pro 14\" M5 chip (Fyndvara klass 1)\nM5 / 14.2\" / 3024 x 1964 / 1 TB / 10-kärnor / 16 GB / Apple M5 10-core / Space black\n(7)\n23 390 kr\n \nWebblager\n \nButiker \nFYNDVARA KLASS 1\nAcer Chromebook CB314-1H (Fyndvara klass 1)\nChromebook / 14\" / 1920 x 1080 / 60 Hz / Celeron / N4020 / 8 GB / 64 GB / Intel UHD Graphics 600 / Google Chrome OS\n(2)\n4 090 kr\n \nWebblager\n \nButiker \nFYNDVARA KLASS 2\nLenovo Yoga Slim 7 Carbon 13ITL5 (Fyndvara klass 2)\n13.3\" / 2560 x 1600 / Core i7 / I7-1165G7 / 16 GB ",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/399369-Apple-MacBook-Pro-14-M5-chip-10-core-CPU-10-core-GPU-16GB-1TB-Space-Black-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/362845-Acer-Chromebook-CB314-1H-14-FHD-Celeron-N4020-8GB-64GB-Chrome-OS-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/352913-Lenovo-Yoga-Slim-7-Carbon-13ITL5-13-QHD-i7-1165G7-16GB-512GB-Win-10-Fyndvara-klass-2",
+    "text": "FYNDVARA KLASS 2"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/387171-Asus-Vivobook-Go-14-L1404FA-EB595W-14-Radeon-Graphics-R5-7520U-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/383448-Acer-AL15-32P-C4T0-15-6-UHD-Graphics-N4500-8GB-256GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/390803-Lenovo-LOQ-15-15-6-Nvidia-Geforce-RTX-5050-24-GB-1-TB-Win-11-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/385089-MSI-Summit-E16-AI-Studio-A1VETG-006NEU-16-RTX4050-U7-155H-32GB-1TB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/377829-HP-Victus-15-fa0016no-15-6-RTX3050-i5-12450H-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/388255-Acer-Aspire-Lite-WUXGA-14-Intel-Core-3-N355-8GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/382549-Acer-A114-33-C77R-14-Intel-N4500-8GB-128GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/381472-MSI-Cyborg-14-A13VE-006NEU-14-RTX4050-i7-13620H-16GB-1TB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/349593-Lenovo-Yoga-Slim-7-Carbon-13ITL5-13-QHD-i7-1165G7-16GB-512GB-Win-10-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/376904-MSI-Thin-15-B13UC-15-6-RTX3050-i5-13420H-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/367194-Lenovo-IdeaPad-3-Chromebook-14-UHD-Graphics-N200-8GB-128GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/388246-Lenovo-IdeaPad-Slim-3-15-6-Radeon-Graphics-R7-5825U-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/389891-MSI-Thin-A15-B7VF-411NEU-15-6-RTX-4060-AMD-Ryzen-7-7735HS-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/383689-ASUS-Vivobook-S14-Flip-TN3402-14-Ryzen-5-7530U-16GB-512GB-Fyndvara-klass-3",
+    "text": "FYNDVARA KLASS 3"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/336896-Apple-CTO-Macbook-Pro-13-i7-2-8GHz-16GB-512GB-SSD-Intel-Iris-Space-Grey-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/337101-ASUS-ROG-Flow-X13-GV301QH-XG-Mobile-13-4-WUXGA-120Hz-R9-5980HS-32GB-1TB-GTX-1650-Ma-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/339999-Acer-Chromebook-CP514-1H-14-FHD-IPS-Ryzen-3-3250C-4GB-64GB-AMD-Radeon-Graphics-Chro-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/340301-ASUS-Chromebook-14-14-FHD-Touch-i5-10210U-8GB-256GB-Intel-UHD-620-Chrome-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344425-Lenovo-IdeaPad-Flex-3-11M836-11-6-1366x768-IPS-MT8183-4GB-64Gb-Mali-G72-Chrome-OS-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344712-Acer-Chromebook-CB314-1H-14-HD-Intel-N4020-4GB-64GB-Intel-UHD-600-Chrome-OS-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.webhallen.com/se/search?searchString=laptop%2016gb%2014",
+  "checkedAt": "2026-11-29T06:54:06.891Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/search?searchString=laptop%2016gb%2014",
+  "title": "Sökresultat för laptop 16gb 14 | Webhallen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "6 990 kr",
+   "7 777 kr",
+   "7 990 kr",
+   "7 000 kr",
+   "9 990 kr",
+   "16 990 kr",
+   "2 009 kr",
+   "7 490 kr",
+   "9 499 kr",
+   "6 500 kr"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [
+    "Windows 11 Home",
+    "Windows 10 Home"
+   ],
+   "warranty": [
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [
+    "Batteritid (upp till)"
+   ],
+   "condition": [
+    "FYNDVARA",
+    "Fyndvara",
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "I lager i",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": []
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nBlack Week\nMedlemsrabatt \"blackfriday\"\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nFilter\nKategorier\nLaptop / Bärbar dator\n(19)\nDatorer & Tillbehör\n(17)\nI lager i\nWebblager\n(30)\nBredden (InfraCity)\n(11)\nHötorget, Sveavägen\n(10)\nFridhemsplan\n(10)\nRingen\n(8)\nVisa fler\nPris (kr)\n-\nTillverkare\nMSI\n(7)\nASUS\n(16)\nAcer\n(5)\nCenturion\n(2)\nLenovo\n(5)\nVisa fler\nSkärmstorlek\n14 tum\n(36)\nUpplösning\n1920 x 1200\n(24)\n1920 x 1080\n(5)\n2880 x 1800\n(5)\n2240 x 1400\n(1)\n2560 x 1440\n(1)\nUppdateringsfrekvens\n60 Hz\n(19)\n120 Hz\n(4)\n90 Hz\n(1)\nProcessorfamilj\nCore Ultra 5\n(4)\nCore Ultra 7\n(3)\nCore 5\n(1)\nRyzen AI 5\n(7)\nCore 7\n(2)\nVisa fler\nProcessor\nRAM storlek\nHårddiskutrymme\nGrafikkort\nOperativsystem\nVikt\nBatteritid (upp till)\nPekskärm\nBakgrundsbelysning\nAntal USB-C-portar\nUSB-C-funktioner\nFingeravtrycksläsare\nAntal processorkärnor\nRAM Teknik\nMinneshastighet\nDedikerat grafikkort\nSökresultat för \"laptop 16gb 14\"\nVisar 36 av 36 resultat\nVisar 36 av 36 resultat\nVisar 36 av 36 resultat\nFiltrera\nSortera på: Rekommenderad\nMenade du: laptop\nBlack Weeks!\n-787 kr\nMSI Modern 14 F1MG-864NEU\n14\" / 1920 x 1080 / 60 Hz / Core 5 / 120U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n(3)\n6 990 kr\n7 777 kr\n \nWebblager\n \nButiker \nCenturion Edge E1\n14\" / 1920 x 1200 / Core Ultra 5 / 115U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n(4)\n7 990 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-7 000 kr\nMSI Modern 14S AI+ G3M\n14\" / 1920 x 1200 / 60 Hz / Core Ultra 7 / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n9 990 kr\n16 990 kr\n \nWebblager\n \nButiker \nBlack Weeks!\n-2 009 kr\nASUS Vivobook 14 F1404VA\n14\" / 1920 x 1080 / 60 Hz / Core 7 / 150U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n(4)\n7 490 kr\n9 499 kr\n \nWebblager\n \nButiker \nBlack Weeks",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/399522-MSI-Modern-14-F1MG-864NEU-14-Intel-Core-5-120U-16GB-512GB-Win-11",
+    "text": "Black Weeks! -787 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398214-Centurion-Edge-E1-14-Core-Ultra-5-115U-16GB-512GB-Win-11",
+    "text": "Centurion Edge E1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/401219-MSI-Modern-14S-AI-G3M-14-WUXGA-OLED-Core-Ultra-7-355-16GB-512GB-Win-11",
+    "text": "Black Weeks! -7 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396344-ASUS-Vivobook-14-F1404VA",
+    "text": "Black Weeks! -2 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399466-Acer-Swift-Edge-14-AI-14-WQXGA-OLED-Core-Ultra-7-355-16GB-1TB-Win-11",
+    "text": "Black Weeks! -6 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W",
+    "text": "ASUS VivoBook S14 S5406SAL-SF312W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399464-Acer-Aspire-14-AI-A14-A71M",
+    "text": "Black Weeks! -5 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399465-Lenovo-IdeaPad-Slim-5-14IMH",
+    "text": "Black Weeks! -4 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399452-Acer-Aspire-14-AI-A14-A71M-14-WUXGA-OLED",
+    "text": "Black Weeks! -5 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403194-ASUS-Zenbook-14-Ryzen-AI-5-16GB-256GB-14-AMD-Ryzen-AI-5-330-Win-11-UX3480KA-U1009W",
+    "text": "ASUS Zenbook 14 | Ryzen AI 5 | 16GB | 256GB"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399468-Acer-Swift-Go-14-AI-SFG14-I71",
+    "text": "Acer Swift Go 14 AI SFG14-I71"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394536-ASUS-V14-X1407CA-LY048W-14-Ultra-5-Processor-225H-16GB-512GB",
+    "text": "ASUS V14 X1407CA-LY048W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/384961-MSI-Venture-A14-AI-A3HMG-001NEU-14-AMD-Ryzen-AI-7-350-16GB-1TB",
+    "text": "MSI Venture A14 AI+ A3HMG-001NEU"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402309-ASUS-Vivobook-S14-Core-7-16GB-256GB-14-Intel-Core-7-350-Win-11-K5452MA-TM172W",
+    "text": "ASUS Vivobook S14 | Core 7 | 16GB | 256GB"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402310-ASUS-Vivobook-S14-Snapdragon-16GB-256GB-14-Snapdragon-X-Win-11-S5408QA-U1110W",
+    "text": "ASUS Vivobook S14 | Snapdragon | 16GB | 256GB"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402317-ASUS-Vivobook-S14-Snapdragon-16GB-256GB-14-Snapdragon-X-Win-11-K5408QA-TM237W",
+    "text": "ASUS Vivobook S14 | Snapdragon | 16GB | 256GB / 14\" / Snapdragon X / Win 11 / K5408QA-TM237W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/387171-Asus-Vivobook-Go-14-L1404FA-EB595W-14-Radeon-Graphics-R5-7520U-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/383689-ASUS-Vivobook-S14-Flip-TN3402-14-Ryzen-5-7530U-16GB-512GB-Fyndvara-klass-3",
+    "text": "FYNDVARA KLASS 3"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/350569-ASUS-ROG-Zephyrus-G14-GA401QE-14-WQHD-IPS-R7-5800HS-16GB-1TB-RTX-3050Ti-Win-10-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/368011-Lenovo-Yoga-Slim-6-14-WUXGA-OLED-i5-1240P-16GB-512GB-Win-11-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/368940-Acer-Swift-3-SF314-71-5488-14-2-8K-OLED-Intel-Core-i5-12450H-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/369548-MSI-Modern-14-C11M-052NEU-14-FHD-IPS-i3-1115G4-16GB-512GB-Win-11-Fyndvara-klass-3",
+    "text": "FYNDVARA KLASS 3"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/371715-MSI-Prestige-14Evo-B13M-497NEU-14-FHD-IPS-i7-13700H-16GB-1TB-Win-11-Fyndvara-klass-2",
+    "text": "FYNDVARA KLASS 2"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/372115-MSI-Prestige-14Evo-B13M-497NEU-14-FHD-IPS-i7-13700H-16GB-1TB-Win-11-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/377960-HP-OmniBook-Ultra-14-fd0021no-14-Radeon-Graphics-R7-AI-365-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/381466-Lenovo-Yoga-Slim-6-14-Iris-Xe-Graphics-i5-13500H-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/385587-Lenovo-IdeaPad-5-14-FHD-Ryzen-5-5625U-16GB-512GB-Win-11-Fyndvara-klass-2",
+    "text": "FYNDVARA KLASS 2"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/389799-ASUS-Vivobook-S14-D3407KA-SF024W-OLED-14-AI-7-350-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/390689-ASUS-Zenbook-14-UM3406KA-14-Radeon-840M-Ryzen-AI-5-340-16GB-512GB",
+    "text": "ASUS Zenbook 14 UM3406KA"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/390853-ASUS-Vivobook-D1407KA-LY048W-14-Radeon-Graphics-R5-AI-340-16GB-512GB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/392234-Lenovo-IdeaPad-Slim-5-14-R7-7735HS-16GB-1TB-AMD-Radeon-680M-Win-11-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/393014-MSI-Venture-A14-AI-A3HMG-001NEU-14-AMD-Ryzen-AI-7-350-16GB-1TB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394553-ASUS-V14-M1407KA-LY054W-14-Ryzen-AI-7-350-16GB-512GB",
+    "text": "ASUS V14 M1407KA-LY054W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399102-ASUS-Vivobook-S14-D3407KA-OLED-14-WUXGA-Radeon-Graphics-Ryzen-AI-5-330-16GB-512GB-No-OS",
+    "text": "ASUS Vivobook S14 D3407KA OLED"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399583-Centurion-Pro-P1-14-Core-Ultra-5-125U-16GB-512GB-Win-11-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399893-ASUS-Vivobook-S14-D3407KA-SF105W-14-Ryzen-AI-5-330-AMD-Radeon-Graphics-16GB-1TB-Fyndvara-klass-1",
+    "text": "FYNDVARA KLASS 1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398217-Centurion-Pro-P1-14-Core-Ultra-5-125U-16GB-512GB-Win-11",
+    "text": "Centurion Pro P1 OLED"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396548-Apple-MacBook-Air-13-M5-chip-10-core-CPU-8-core-GPU-16GB-512GB-SSD-Midnight",
+    "text": "-2 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396543-Apple-MacBook-Air-13-M5-chip-10-core-CPU-8-core-GPU-16GB-512GB-SSD-Silver",
+    "text": "-2 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396552-Apple-MacBook-Air-13-M5-chip-10-core-CPU-8-core-GPU-16GB-512GB-SSD-Starlight",
+    "text": "-2 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399446-Lenovo-LOQ-15AHP10",
+    "text": "-6 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399451-Acer-Predator-Helios-Neo-RTX-5070-Core-i9-16GB-1TB-16-Intel-Core-i9-14900X-Win-11-NH-U4QED-002",
+    "text": "-8 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396545-Apple-MacBook-Air-13-M5-chip-10-core-CPU-8-core-GPU-16GB-512GB-SSD-Sky-Blue",
+    "text": "-2 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403669-Apple-MacBook-Pro-14-M6-chip-12-core-CPU-12-core-GPU-16GB-1TB-SSD-Space-Black",
+    "text": "Apple MacBook Pro 14\" M6 chip"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399467-Acer-Predator-Helios-Neo-16-PHN16-I31",
+    "text": "-8 500 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396346-ASUS-Vivobook-16-D1607GA-MB044W-16-Ryzen-AI-7-445-AMD-Radeon-Graphics-16GB-512GB",
+    "text": "-1 509 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399462-Lenovo-IdeaPad-Slim-3-15ABR-15-6-Ryzen-7-5825U-16GB-512GB-Win-11",
+    "text": "-4 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399456-Acer-Aspire-Go-15-AG15-42P-15-6",
+    "text": "-4 000 kr"
+   }
+  ],
+  "status": "OK"
+ }
+]
