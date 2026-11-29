@@ -40,3 +40,4 @@
 - Nya 16 GB-uppgraderbara: MSI Modern 14 F1MG 9 379 totalt (Webhallen), HP OmniBook 3 14 14 238, ASUS ExpertBook B1 11 244–13 294. HP 15 fd2054nox nu 12 238 (HP-laddare 499 kr).
 - Sålda: Inrego Precision 5570, POWER outlet Vivobook S14 D3407GA.
 - Nytt skript scripts/autocompare.py för steg 2. Elgiganten-söksidor via Firecrawl visar pris exkl. moms.
+- 2026-11-29: Ny källa EL Green (elgreen.se) på användarens begäran. Zenbook 14 OLED 32/1 TB 15 590 kr (590 över tak), ProArt PX13 17 990. Bevakas.

@@ -27,6 +27,7 @@ Elgiganten Outlet, NetOnNet Outlet/Fyndhörna, Webhallen Fyndvaror, POWER Outlet
 |---|---|---|---|
 | Looptop | looptop.se/collections/begagnade-laptops/products.json (Shopify-flöde: layout + lager per variant) | PW | OK 2026-11-25 – bästa startpunkt |
 | Reuseit | reuseit.se/sv/product/... | FC | OK via Firecrawl; PW visar 404 (renderingsfel, ej blockering) |
+| EL Green | elgreen.se/sv/rekonditionerade-asus/ (rekond. ASUS/Toshiba; produktsidor har JSON-LD pris+lager) | PW | OK 2026-11-29 – ASUS-prio. Tillagd på användarens begäran. |
 | Inrego | shop.inrego.se (inte inrego.se) | PW | OK 2026-11-25 |
 | Refurbed | refurbed.se | PW | OK 2026-11-25 |
 | Back Market | backmarket.se | PW | BLOCKED 2026-11-25 |

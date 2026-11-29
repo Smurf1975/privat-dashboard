@@ -23,7 +23,7 @@ instructions.md · search-profile.md · verification-rules.md · history.md · c
 Starta upp till 3 bakgrundsagenter (general-purpose), en per segment:
 1. `new-se` – nya + outlet/demo/B-vara: Elgiganten, POWER, NetOnNet, Webhallen, Dustin, Komplett (+ logga Inet/Proshop-status).
 2. `mfr` – Lenovo/HP/Dell SE + ASUS SE + ASUS EU-butiker (fi, dk, de, nl, fr; verifiera leverans till SE).
-3. `refurb` – Inrego, Refurbed, Reuseit, Looptop, Nuovo, Backmarket, Begagnad.se, NetOnNet/Dustin refurb.
+3. `refurb` – EL Green (elgreen.se, rekond. ASUS), Inrego, Refurbed, Reuseit, Looptop, Nuovo, Backmarket, Begagnad.se, NetOnNet/Dustin refurb.
 Blocket/Tradera ingår INTE (uteslutet från 2026-11-28).
 Alla agenter: ta även med laptops med **16 GB som går att bygga ut till 32 GB** enligt search-profile.md ("16 GB uppgraderbar"): verifiera platser/max i databladet, öppna en svensk butikssida för rätt RAM-modul samma dag och ange `pris + RAM = total`.
 Varje agent: läs search-profile/verification-rules/sources + `price-history/candidates.json` (för att inte lägga tid på redan kända kandidater annat än nya erbjudanden), verifiera med `scripts/verify.js`, skriv **endast** `research/$D/agent-<segment>.json` + `agent-<segment>-notes.md`. Agenter får **inte** committa, schemalägga eller ändra andra filer.
