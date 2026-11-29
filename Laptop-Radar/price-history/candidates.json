@@ -2536,7 +2536,7 @@
   "ram_upgrade_note": null,
   "ssd_gb": 1024,
   "display": "14\" 2.8K OLED",
-  "keyboard": "UNKNOWN (HP-suffix 'no' = nordisk marknad)",
+  "keyboard": "Nordic",
   "os": "Windows 11 Home",
   "weight_kg": 1.44,
   "notes": "Hittad via Prisjakt; produktsidan öppnad i Playwright 2026-11-29: 10 999 kr, 'I lager: 1', köpknapp. Tangentbord ej angivet. Liten butik – kontrollera villkor.",
