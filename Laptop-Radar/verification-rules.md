@@ -6,6 +6,7 @@
    - **PARTIALLY VERIFIED** – sidan öppnad, men något nyckelfält (t.ex. tangentbord, RAM-max) saknas eller kommer från annan källa.
    - **UNKNOWN** – fält ej angivet någonstans.
    - **NOT VERIFIED** – bara sett i sökresultat/prisjämförare.
+   - **PRISJAKT-källa** – butikens sida blockerar, men pris/lager kommer från Prisjakts butiksflöde (Alexandria prisjakt-nu) samma dag → högst PARTIALLY VERIFIED, `source: "PRISJAKT"`.
    - **BLOCKED** – källan stoppade åtkomst (CAPTCHA/Cloudflare/403). Kringgå aldrig.
 3. RAM-uppgradering: ange lödd / SO-DIMM / delvis lödd + max enligt tillverkarens datablad (PSREF för Lenovo, QuickSpecs för HP, Dell-manual, ASUS spec-sida). Källa skrivs i `ram_upgrade_note`.
 4. Lager: bara det sidan visar. "I lager"/JSON-LD InStock = IN_STOCK. Annars OUT_OF_STOCK / LIMITED / UNKNOWN.

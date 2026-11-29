@@ -41,3 +41,4 @@
 - Sålda: Inrego Precision 5570, POWER outlet Vivobook S14 D3407GA.
 - Nytt skript scripts/autocompare.py för steg 2. Elgiganten-söksidor via Firecrawl visar pris exkl. moms.
 - 2026-11-29: Ny källa EL Green (elgreen.se) på användarens begäran. Zenbook 14 OLED 32/1 TB 15 590 kr (590 över tak), ProArt PX13 17 990. Bevakas.
+- 2026-11-29: Prisjakt-data (Alexandria) införd för blockerade butiker. Fynd: Inet ThinkPad E14 Gen 7 U7 258V 32/512 nordiskt 13 990 kr (ord. 16 990, t.o.m. 30/11). Camoufox avböjt (kringgår bot-skydd).

@@ -44,5 +44,10 @@ Blocket och Tradera tas inte med (användarens beslut 2026-11-27). Facebook Mark
 ## E. ASUS officiella EU-butiker
 shop.asus.com/{se,fi,dk,de,nl,fr} + estore.asus.com: alla 403 BLOCKED 2026-11-25. asus.com/se (info-sidor, specar) OK. Verifiera leverans till Sverige, layout, moms, frakt, garanti, retur. Anta aldrig leverans till SE.
 
+## F. Prisjakt-data för blockerade butiker (från 2026-11-29)
+Inet, Proshop, Dustin, Komplett m.fl. blockerar Playwright. I stället används Prisjakts strukturerade data via Firecrawl Alexandria (`prisjakt-nu`: `price-comparison/search_products` → `get_product`), som visar butikernas egna erbjudanden (pris, lager, frakt, kampanjslut, ordinarie pris) från butikernas produktflöden. Inget bot-skydd kringgås.
+Status: `PARTIALLY VERIFIED`, `source: "PRISJAKT"`, länk = Prisjakts produktsida. Användaren uppmanas bekräfta på butikens sida före köp.
+Camoufox/anti-detect-webbläsare används INTE (beslut 2026-11-29: det vore att kringgå butikernas bot-skydd).
+
 ## Upptäckt (ej verifiering)
 WebSearch, Tavily search, Firecrawl search, Prisjakt/PriceRunner (Prisjakt sök = Cloudflare 2026-11-25), pricespy-historik där åtkomligt.

@@ -29,6 +29,9 @@ Alla agenter: ta även med laptops med **16 GB som går att bygga ut till 32 GB*
 Varje agent: läs search-profile/verification-rules/sources + `price-history/candidates.json` (för att inte lägga tid på redan kända kandidater annat än nya erbjudanden), verifiera med `scripts/verify.js`, skriv **endast** `research/$D/agent-<segment>.json` + `agent-<segment>-notes.md`. Agenter får **inte** committa, schemalägga eller ändra andra filer.
 Fokus dag för dag: nya kandidater, nya kampanjer, bättre alternativ. Inte att lista samma saker igen.
 
+## 3b. Prisjakt för blockerade butiker (görs av huvudsessionen)
+Kör Alexandria `prisjakt-nu` `price-comparison/search_products` med frågor som "thinkpad 32gb", "zenbook 14 32gb", "elitebook 32gb", "latitude 32gb", "expertbook", "omnibook 32gb", "e14 gen 7 32gb" (sort price_asc), öppna lovande med `get_product` och spara erbjudanden från **Inet, Proshop, Dustin, Komplett** (och andra butiker som inte redan täcks) i `research/$D/agent-prisjakt.json` med `source: "PRISJAKT"`, `verification: "PARTIALLY VERIFIED"`, `url` = Prisjakts produktsida. Prisjakt-länken räknas som bekräftad om get_product svarat samma dag. Läs `price_end_date` (kampanjslut) och `original_price`. Tangentbord: Prisjakts "Tangentbordsspråk" + MX/SE-suffix i artikelnummer.
+
 ## 4. Konsolidera
 - `python3 scripts/merge.py $D` → `research/$D/offers.json` (dubbletter bort). Åtgärda varningar.
 - Kontrollera stickprov: varje VERIFIED ska ha öppnad produktsida i `raw-*.json`.

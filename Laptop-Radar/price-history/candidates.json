@@ -2498,5 +2498,30 @@
   "best_price_sek": 7495.0,
   "best_price_date": "2026-11-29",
   "best_price_offer": "elgiganten:1055059"
+ },
+ "21u2004vmx": {
+  "brand": "Lenovo",
+  "model": "ThinkPad E14 Gen 7 Intel (21U2)",
+  "mpn": "21U2004VMX",
+  "cpu": "Intel Core Ultra 7 258V (8 kärnor)",
+  "ram_gb": 32,
+  "ram_type": "LPDDR5x-8533",
+  "ram_soldered": "YES",
+  "ram_max_gb": 32,
+  "ram_upgrade_note": "Prisjakt-spec: Onboard LPDDR5x, max 32 GB (32 GB redan installerat).",
+  "ssd_gb": 512,
+  "display": "14\" 1920x1200 IPS 60 Hz 300 nits matt",
+  "keyboard": "Nordic (Prisjakt: Norsk/Dansk; MX-suffix)",
+  "os": "Windows 11 Pro",
+  "weight_kg": 1.32,
+  "notes": "Inet blockerar automatiska besök (403). Data från Prisjakts butiksflöde via Firecrawl/Alexandria (prisjakt-nu get_product 16065443), ej Inets egen sida. Bekräfta tangentbord och köp på inet.se manuellt.",
+  "first_seen": "2026-11-29-pj",
+  "offers": [
+   "inet:1978969"
+  ],
+  "last_seen": "2026-11-29-pj",
+  "best_price_sek": 13990.0,
+  "best_price_date": "2026-11-29-pj",
+  "best_price_offer": "inet:1978969"
  }
 }
