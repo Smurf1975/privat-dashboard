@@ -9,13 +9,13 @@
   "os": "Windows 11 Home", "weight_kg": 1.8,
   "retailer": "Webhallen", "seller": "Webhallen", "offer_id": "webhallen:399456", "sku": "399456",
   "url": "https://www.webhallen.com/se/product/399456-Acer-Aspire-Go-15-AG15-42P-15-6",
-  "price_sek": 7990, "price_orig_sek": 11990, "shipping_sek": 0, "stock": "IN_STOCK",
+  "price_sek": 7990, "price_orig_sek": 11990, "shipping_sek": null, "stock": "IN_STOCK",
   "buyable": true, "condition": "NEW",
   "battery": "UNKNOWN", "warranty": "1 års garanti (Webhallen-specen)", "returns": "Ångerrätt och öppet köp (Webhallen)",
   "charger": "EXCLUDED", "campaign": "Black Weeks! -4 000 kr",
   "total_with_ram_sek": 10379,
   "verification": "VERIFIED", "qualifies": "YES",
   "checked_at": "2026-11-30T06:47:24Z", "source": "PW",
-  "notes": "Ny i dag i segmentet (finns inte i offers-latest; skild från AG15-72P webhallen:390877). JSON-LD: 7990.00 SEK, InStock. Webblager: fler än 50 st. Specen säger 'Tangentbordslokalisering: Nordisk' och 'Landsspecifika satser: Nordiska länderna'. Webhallen svarar i Q&A att datorn har svenskt/nordiskt tangentbord. Fraktpris visades inte (shipping 0 = okänt/ej angivet). Svag punkt: Zen 3-processor (7430U), 512 GB QLC-SSD och FHD 60 Hz med 'ComfyView' (Acer US anger TN för R917, och Webhallen anger inte paneltyp). Billig väg till 32 GB med nordiskt tangentbord. Skärmen är 15,6\", alltså inte den önskade 14\"."
+  "notes": "Ny i dag i segmentet (finns inte i offers-latest; skild från AG15-72P webhallen:390877). JSON-LD: 7990.00 SEK, InStock. Webblager: fler än 50 st. Specen säger 'Tangentbordslokalisering: Nordisk' och 'Landsspecifika satser: Nordiska länderna'. Webhallen svarar i Q&A att datorn har svenskt/nordiskt tangentbord. Fraktpris visades inte på sidan (shipping_sek = null, UNKNOWN). Svag punkt: Zen 3-processor (7430U), 512 GB QLC-SSD och FHD 60 Hz med 'ComfyView' (Acer US anger TN för R917, och Webhallen anger inte paneltyp). Billig väg till 32 GB med nordiskt tangentbord. Skärmen är 15,6\", alltså inte den önskade 14\"."
  }
 ]

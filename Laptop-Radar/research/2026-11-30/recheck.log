@@ -157,3 +157,21 @@
 [OK] 200 https://www.looptop.se/products/hp-zbook-fury-15-g8-2021?variant=54426221773128
    Begagnad HP ZBook Fury 15" G8 (Xeon) | Looptop
    sku=B/ZbookFury15G8/W-11955M/32/1024/RTXA3000 price=11695 avail=https://schema.org/OutOfStock buyable=true oos=
+[OK] 200 https://reuseit.se/sv/product/lenovo-thinkpad-p15v-gen-3-12th-gen-intel-core-i7-12800h-32gb-512gb-win-us-2
+   Lenovo ThinkPad P15v G3 (NVIDIA T1200) - Intel Core i7-12800H / 32GB / 512GB / Amerikansk | Reuseit
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-e14-gen-6-u5-demo?variant=54151144341832
+   Lenovo ThinkPad E14 Gen 6 (U5) Demo - Looptop.se
+   sku=DEMO/E14G6/u5/16/512/ND price=8495 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.looptop.se/products/lenovo-thinkpad-e14-gen-6-u7-demo?variant=54151144374600
+   Lenovo ThinkPad E14 Gen 6 (U7) Demo - Looptop.se
+   sku=DEMO/E14G6/u7/16/512/ND price=9495 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-thinkpad-e14-gen-7-14-laptop-21t0004vmx-svart/1047390
+   Lenovo ThinkPad E14 Gen 7 14" laptop 21T0004VMX (svart) - Elgiganten
+   sku=1047390 price=10995 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.elgiganten.se/product/outlet/asus-expertbook-p3-r5-16512-14-barbar-dator/1184395
+   Asus ExpertBook P3 R5 16/512 14" bärbar dator - Elgiganten
+   sku=1184395 price=9097 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.power.se/datorer-och-surfplattor/datorer/repower-barbar-pc/repower-lenovo-thinkpad-l14-g3-lap-l14g3-mx-a003-14-rekonditionerad-barbar-dator/p-4534136/
+   RePOWER Lenovo ThinkPad L14 G3 LAP-L14G3-MX-A003 14" rekonditionerad bärbar dator - Power.se
+   sku=4534136 price=6799 avail=https://schema.org/InStock buyable=true oos=
