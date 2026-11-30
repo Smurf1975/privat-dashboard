@@ -1,0 +1,15 @@
+[OK] 200 https://www.lenovo.com/se/sv/p/laptops/thinkpad/thinkpade/lenovo-thinkpad-e14-gen-7-14-inch-intel/len101t0124
+   ThinkPad E14 Gen 7 (14 tum Intel) | Elegant, kraftfull bärbar företagsdator | Lenovo Sverige
+   sku=LEN101T0124 price=15 000 kr avail=http://schema.org/InStock buyable=false oos=
+[OK] 200 https://www.hp.com/se-sv/shop/products/laptops/hp-omnibook-7-laptop-ai-14-fr0074nox-d70bwea-uuw
+   
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://www.hp.com/se-sv/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kc0023no-d44pyea-uuw
+   
+   sku=- price=- avail=- buyable=false oos=
+[OK] 200 https://www.dell.com/sv-se/shop/laptop-computers/spd/dell14laptopdc14255
+   Dell 14 tum bärbar dator med AMD Ryzen-processorer | Dell Sverige
+   sku=dc14255_reg_01 price=12324.39 avail=https://schema.org/InStock buyable=true oos=
+[OK] 200 https://www.dell.com/sv-se/shop/laptop-computers/spd/dellproessential14laptoppv14250/pv14250_fixed_01?view=configurations
+   Dell Pro 14 Essential bärbar dator från Dell med Intel Core processorer | Dell Sverige
+   sku=pv14250_fixed_01 price=13580 avail=https://schema.org/InStock buyable=true oos=
