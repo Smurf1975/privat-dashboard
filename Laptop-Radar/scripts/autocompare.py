@@ -91,6 +91,9 @@ for oid, o in lat.items():
                     else:
                         n["stock"] = "OUT_OF_STOCK"; n["price_sek"] = o.get("price_sek")
                 n["source"] = "PW/JSON-LD"
+            elif r.get("oosText"):
+                n["stock"], n["buyable"], n["source"] = "OUT_OF_STOCK", False, "PW"
+                notes.append(f"SLUT enligt sidtext ({r['oosText'][0]}): {oid}")
             else:
                 n["source"] = "PW"; notes.append(f"ingen JSON-LD – pris oförändrat antaget, kontrollera: {oid}")
     if o.get("price_sek") != n.get("price_sek") or o.get("stock") != n.get("stock"):

@@ -44,3 +44,9 @@
 - 2026-11-29: Prisjakt-data (Alexandria) införd för blockerade butiker. Fynd: Inet ThinkPad E14 Gen 7 U7 258V 32/512 nordiskt 13 990 kr (ord. 16 990, t.o.m. 30/11). Camoufox avböjt (kringgår bot-skydd).
 - 2026-11-29 (Prisjakt-svep): HP Pavilion Plus 14 ew1091no U7 155H 32/1 TB OLED 10 999 kr (Billigteknik, verifierad på butikssidan, 1 st); EliteBook 8 G1i 32/512 nordiskt 13 999 (Billigteknik, endast Prisjakt). ThinkPad E14 Gen 7 21U20027FR 11 739 = franskt tb → NO.
 - 2026-11-29: Pavilion Plus 14 ew1091no (Billigteknik): butikssidan anger språklayout Svenska/Danska/Finska/Norska → nordiskt tangentbord bekräftat. Status VERIFIED.
+
+## 2026-11-30 – Cyber Monday
+- Pavilion Plus 14 (Billigteknik) slutsåld. Looptop T14 G4 AMD B slut. Nuvoo 840 G9 och Latitude 7440 slut.
+- Inet E14 Gen 7 U7 32/512 13 990 – kampanjen slutar i kväll.
+- Nya 16 GB-uppgraderbara: Acer Aspire Go 15 AG15-42P 10 379 totalt (Webhallen, nordiskt), ThinkBook 14 G9 AMD 11 248 + OS (Lenovo, 'endast idag').
+- Små prisändringar Refurbed (T14 G2 9 845, X1 Yoga 10 659). autocompare.py känner nu av 'slut i lager'-text. Nytt skript prisjakt_parse.py.

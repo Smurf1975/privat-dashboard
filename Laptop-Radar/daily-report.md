@@ -1,46 +1,37 @@
-# Laptop Radar – dagsrapport 2026-11-29
+# Laptop Radar – dagsrapport 2026-11-30 (Cyber Monday)
 
-Bästa köp oförändrat: **HP EliteBook 840 G9 i7/32 GB/1 TB, Reuseit 6 999 kr**, i lager, svenskt tangentbord.
+Bästa köp oförändrat: **HP EliteBook 840 G9 i7/32 GB/1 TB, Reuseit 6 999 kr**, i lager.
 https://reuseit.se/sv/product/hp-elitebook-840-14-inch-g9-notebook-pc-12th-gen-intel-core-i7-1265u-32gb-1024gb-touch-win-new-battery-fair
 
-## Prissänkningar
-- **ThinkPad T14 G2 32/1 TB nordiskt** (Refurbed): 10 535 → **9 885 kr**, nästan slut.
-  https://www.refurbed.se/p/lenovo-thinkpad-t14-g2-1135g7/585113b/?offer=21799221
-- **ThinkPad X1 Yoga G6 32/1 TB svenskt** (Refurbed): 11 435 → **10 685 kr**.
-  https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439
+## Sista dagen
+- **ThinkPad E14 Gen 7** (Core Ultra 7 258V, 32 GB, 512 GB, nordiskt) – **13 990 kr hos Inet, kampanjen slutar i kväll 23:59** (sedan 16 990). I lager, fri frakt. Källa: Prisjakt (Inet blockerar automatiska besök).
+  https://www.prisjakt.nu/produkt.php?p=16065443
 
-## Tillbaka i lager
-- **HP EliteBook 640 G9 32/512 svenskt** (Looptop): **6 595 kr** igen.
-  https://www.looptop.se/products/hp-elitebook-640-g9?variant=51285806121288
+## Slut
+- **HP Pavilion Plus 14 (Billigteknik, 10 999 kr)** – SLUTSÅLD ("Slut i lager").
+- ThinkPad T14 Gen 4 AMD 32/512 (Looptop, 10 195 kr) – slut.
+- Nuvoo EliteBook 840 G9 (7 790) och Latitude 7440 (11 190) – slut.
 
 ## Nya: 16 GB som kan byggas ut (pris + RAM [+ laddare] = total)
 RAM i dag (NetOnNet): DDR4 1×16 GB 1 990 kr · DDR5 1×16 GB 3 749 kr.
-1. **MSI Modern 14 F1MG** – Core 5 120U · 1×16 GB DDR4 + ledig plats (MSI-datablad: 2 platser, max 64) · 512 GB · W11 Home. Laddare ingår ej.
-   Webhallen: 6 990 + 1 990 + 399 = **9 379 kr** · NetOnNet: 6 990 + 1 990 + 990 = 9 970 kr. PARTIALLY VERIFIED: tangentbord ej angivet ("NEU" i artikelnr tyder på nordiskt).
-   https://www.webhallen.com/se/product/399522-MSI-Modern-14-F1MG-864NEU-14-Intel-Core-5-120U-16GB-512GB-Win-11
-   https://www.netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum/msi-modern-14-f1mg-864neu/1064936.8906/
-2. **HP OmniBook 3 14 hs0072no** – Core Ultra 7 355 · 1×16 GB DDR5 + ledig plats · 512 GB · 14" WUXGA. Laddare ingår ej.
-   9 990 + 3 749 + 499 (HP USB-C 65 W) = **14 238 kr**. PARTIALLY VERIFIED (tangentbord ej angivet). Snabbast processor av 16 GB-fynden.
-   https://www.hp.com/se-sv/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-14-hs0072no-d5wx2ea-uuw
-3. **ASUS ExpertBook B1 B1403CVA** – Core 5 120U · 16 GB DDR5 (2 platser, max 64) · **256 GB** · W11 Pro. Elgiganten.
-   7 495 + 3 749 = **11 244 kr** (om 1×16) eller 13 294 kr (om 2×8). PARTIALLY VERIFIED.
-   https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-b1-core-5-16256-14-barbar-dator/1055059
+1. **Acer Aspire Go 15 AG15-42P** – Ryzen 5 7430U · 16 GB DDR4 (1 ledig plats, max 32) · 512 GB · 15,6" · **Nordiskt** · W11 Home. Webhallen, i lager (50+).
+   7 990 + 1 990 + 399 (laddare) = **10 379 kr**. VERIFIED. Svagare/äldre processor, 1,8 kg.
+   https://www.webhallen.com/se/product/399456-Acer-Aspire-Go-15-AG15-42P-15-6
+2. **Lenovo ThinkBook 14 Gen 9 AMD 21V0002BMX** – Ryzen 5 220 · 16 GB DDR5 (PSREF: 2 platser, max 64) · 512 GB · 14" WUXGA 400 nits · Nordiskt · laddare ingår. **Inget operativsystem.** Lenovo SE, i lager.
+   7 499 (ord. 21 449, "endast idag") + 3 749 = **11 248 kr** + Windows-licens. PARTIALLY VERIFIED (om 2×8: 15 498 kr).
+   https://www.lenovo.com/se/sv/p/laptops/thinkbook/thinkbook-series/lenovo-thinkbook-14-gen-9-14-inch-amd/21v0002bmx
 
-Uppdaterat: HP 15 fd2054nox blir billigare med HPs nya laddare för 499 kr: 7 990 + 3 749 + 499 = **12 238 kr**.
-https://www.hp.com/se-sv/shop/products/laptops/hp-laptop-ai-15-fd2054nox-d70qmea-uuw
+## Pris
+- Refurbed T14 G2 32/1 TB: 9 845 kr (−40). X1 Yoga G6 32/1 TB: 10 659 kr (−26). Små ändringar.
 
-Bedömning: inget 16 GB-alternativ slår EliteBook 840 G9 (6 999 kr, redan 32 GB + 1 TB).
-
-## Försvunnet / slut
-- Dell Precision 5570 (Inrego, 8 499 kr) – såld (ny i går).
-- ASUS Vivobook S14 D3407GA outlet (POWER, 11 391 kr) – såld.
-- ASUS Vivobook S14 S5406SA (Webhallen) – slut online.
+## Oförändrat (urval)
+EL Green Zenbook 14 32/1 TB 15 590 kr (590 över tak). HP OmniBook 3 14 9 990 kr (+ RAM + laddare = 14 238). Latitude 7430 32/1 TB 10 215 kr (Refurbed).
 
 ## Blockerat / ej verifierat
-Dustin, Inet, Proshop, Back Market, ASUS-butiker blockerade. Komplett 502, Begagnad.se 520. 11 mindre bevakade erbjudanden (HP/Reuseit/Refurbed) omkontrollerades inte i dag.
+Inet, Proshop, Dustin, Komplett täcks via Prisjakt. Back Market och ASUS-butiker blockerade. 13 mindre bevakade erbjudanden (HP/Reuseit/Refurbed) omkontrollerades inte.
 
 ## Länkkontroll
-9/9 länkar öppnade och bekräftade 2026-11-29 07:57 (Playwright; Reuseit/Refurbed/HP även via Firecrawl).
+4/4 länkar öppnade och bekräftade 2026-11-30 07:56 (Playwright; Reuseit även via Firecrawl, Prisjakt via Alexandria).
 
 ## Körstatus
-OK – omkontroll + alla tre segment genomförda.
+OK – omkontroll, Prisjakt, två agenter (nya butiker; tillverkare + refurb).
