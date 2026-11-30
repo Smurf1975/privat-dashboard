@@ -1,0 +1,403 @@
+[
+ {
+  "url": "https://www.lenovo.com/se/sv/d/deals/laptops/",
+  "checkedAt": "2026-11-30T06:48:40.431Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.lenovo.com/se/sv/laptops/?cid=flash_redirect_2p3o1i",
+  "title": "Utforska högpresterande bärbara datorer och 2-i-1-datorer | Lenovo Sverige",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "ThinkPad P1 Gen 8",
+    "brand": "thinkpad",
+    "sku": "21Q8004BMX",
+    "mpn": "LEN101T0149",
+    "offers": [
+     {
+      "price": "57199.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 2-in-1 Gen 10",
+    "brand": "thinkpad",
+    "sku": "21NUCTO1WWSE1",
+    "mpn": "LEN101T0112",
+    "offers": [
+     {
+      "price": "20630.86",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (16\" AMD)",
+    "brand": "yoga",
+    "sku": "83TFCTO1WWSE1",
+    "mpn": "LEN101Y0070",
+    "offers": [
+     {
+      "price": "16999.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (16\" AMD)",
+    "brand": "yoga",
+    "sku": "83TFCTO1WWSE2",
+    "mpn": "LEN101Y0070",
+    "offers": [
+     {
+      "price": "25089.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (14\" AMD)",
+    "brand": "yoga",
+    "sku": "83TDCTO1WWSE1",
+    "mpn": "LEN101Y0067",
+    "offers": [
+     {
+      "price": "17775.20",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (14\" AMD)",
+    "brand": "yoga",
+    "sku": "83TDCTO1WWSE2",
+    "mpn": "LEN101Y0067",
+    "offers": [
+     {
+      "price": "26019.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5i Gen 11 (16\" Intel)",
+    "brand": "ideapad",
+    "sku": "83S6CTO1WWSE1",
+    "mpn": "LEN101I0132",
+    "offers": [
+     {
+      "price": "11567.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5i Gen 11 (16\" Intel)",
+    "brand": "ideapad",
+    "sku": "83S6CTO1WWSE2",
+    "mpn": "LEN101I0132",
+    "offers": [
+     {
+      "price": "16069.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)",
+    "brand": "yoga",
+    "sku": "83TCCTO1WWSE1",
+    "mpn": "LEN101Y0071",
+    "offers": [
+     {
+      "price": "14520.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)",
+    "brand": "yoga",
+    "sku": "83TCCTO1WWSE2",
+    "mpn": "LEN101Y0071",
+    "offers": [
+     {
+      "price": "28840.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "LOQ 15i Gen 11 (15\" Intel)",
+    "brand": "loq-laptops",
+    "sku": "83SLCTO1WWSE1",
+    "mpn": "LEN101Q0017",
+    "offers": [
+     {
+      "price": "21784.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "LOQ 15i Gen 11 (15\" Intel)",
+    "brand": "loq-laptops",
+    "sku": "83SLCTO1WWSE2",
+    "mpn": "LEN101Q0017",
+    "offers": [
+     {
+      "price": "25201.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 10 (16\" Intel)",
+    "brand": "yoga",
+    "sku": "83JTCTO1WWSE6",
+    "mpn": "LEN101Y0057",
+    "offers": [
+     {
+      "price": "14313.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 10 (16\" Intel)",
+    "brand": "yoga",
+    "sku": "83JTCTO1WWSE5",
+    "mpn": "LEN101Y0057",
+    "offers": [
+     {
+      "price": "14719.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo LOQ 15 Gen 11 (15\" AMD)",
+    "brand": "loq-laptops",
+    "sku": "83TNCTO1WWSE1",
+    "mpn": "LEN101Q0016",
+    "offers": [
+     {
+      "price": "17109.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo LOQ 15 Gen 11 (15\" AMD)",
+    "brand": "loq-laptops",
+    "sku": "83TNCTO1WWSE2",
+    "mpn": "LEN101Q0016",
+    "offers": [
+     {
+      "price": "22541.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 5i Gen 11 (15″ Intel)",
+    "brand": "legion-laptops",
+    "sku": "83VKCTO1WWSE1",
+    "mpn": "LEN101G0053",
+    "offers": [
+     {
+      "price": "25745.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 5i Gen 11 (15″ Intel)",
+    "brand": "legion-laptops",
+    "sku": "83VKCTO1WWSE2",
+    "mpn": "LEN101G0053",
+    "offers": [
+     {
+      "price": "27318.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5a Gen 11 (16\" AMD)",
+    "brand": "ideapad",
+    "sku": "83S2CTO1WWSE1",
+    "mpn": "LEN101I0140",
+    "offers": [
+     {
+      "price": "11686.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5a Gen 11 (16\" AMD)",
+    "brand": "ideapad",
+    "sku": "83S2CTO1WWSE2",
+    "mpn": "LEN101I0140",
+    "offers": [
+     {
+      "price": "16642.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   }
+  ],
+  "meta": {},
+  "buyButtons": [
+   "Lägg till i kundvagn",
+   "Kan jag anpassa konfigurationen av min bärbara Lenovo-dator innan jag köper den?"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "15 000 kr",
+   "30 000 kr",
+   "23 000 kr",
+   "29 999 kr",
+   "17 000 kr",
+   "22 999 kr",
+   "57 199,00 kr",
+   "27 479,00 kr",
+   "20 630,86 kr",
+   "19 999,00 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord, avancerade säkerhetsfunktioner och varaktiga batteritid är dessa bärbara dator",
+    "tangentbords- och pekskärmslägen, vilket ger en flexibel användarupplevelse",
+    "tangentbord för frekvent skrivande och är byggda för att vara hållbara för resor",
+    "tangentbord och styrplatta göra stor skillnad när du navigerar i nya världar eller står i k",
+    "tangentbordet",
+    "tangentbord och möss samt skyddsfodral – är utformade med precision och kompletterar din te"
+   ],
+   "ram": [
+    "8GB GDDR7",
+    "64 GB LPDDR5X - 8 533MT/s (CAMM2)",
+    "16 GB LPDDR5X - 8 533MT/s (Memory On-paket)",
+    "16 GB LPDDR5X - 8 000MT/s (lött)",
+    "32 GB LPDDR5X - 8 00MT/s (lött)",
+    "16 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 8 GB)",
+    "16 GB LPDDR5X - 7 467MT/s (lött)",
+    "32 GB LPDDR5X - 7 467MT/s (lött)",
+    "8 GB RAM stöder de flesta applikationer, program och moderna spel för att fungera smidigt"
+   ],
+   "os": [
+    "Windows 10 har upphört Uppgrad",
+    "Windows 11 Uppgradera nu >",
+    "Windows 11 Pro 64",
+    "Windows 11 Home",
+    "Windows 11 Pro för företag",
+    "Windows 10, Windows 8, Windows"
+   ],
+   "warranty": [
+    "garantirättigheter",
+    "garanti",
+    "garantierbjudanden, allt en del av vårt pålitliga skyddsnät för din nya tekniska följes",
+    "garantier och mer på lenovo",
+    "garantier för fel eller skador som uppstår på grund av att de används",
+    "garantier för produkter eller tjänster från tredje part"
+   ],
+   "returns": [
+    "Ångerrätt"
+   ],
+   "battery": [
+    "batteritid",
+    "batteritiden för Lenovos bärbara datorer?",
+    "batteritiden på min bärbara Lenovo-dator?",
+    "batteritid och bärbarhet, vilket gör dem lämpliga för en bred demografi av användare",
+    "batteritid är dessa bärbara datorer en motståndskraftig och pålitlig partner under hela",
+    "batteritiden gör också Ultrabooks mycket portabla",
+    "batteritid för att undvika strömpanik mitt i föreläsningen",
+    "batteritid och bärbarhet till två av de mest kritiska faktorerna när du väljer en ny bä",
+    "batteritid som kan ta dig igenom en hel dags arbete eller en lång pendling så att du in",
+    "batteritid med snabbladdningsmöjligheter",
+    "batteritid kompletterad med Rapid Charge-teknik – att koppla in den i bara några minute",
+    "Batteri: Dessa system har inte stöd för batterier som inte är äkta Lenovo-tillverkade e"
+   ],
+   "condition": [
+    "Skickas",
+    "demo"
+   ],
+   "delivery": [
+    "Leveransklara Datorer (78)",
+    "leverans mellan 18/12 och 22/12Leveransalternativ för 164+28",
+    "leverans mellan 14/12 och 16/12Leveransalternativ för 164+28",
+    "LEVERANS",
+    "leverans mellan 09/12 och 11/12Leveransalternativ för 164+28",
+    "Frakt"
+   ],
+   "charger": [
+    "laddare"
+   ]
+  },
+  "text": "Handla bärbara datorer, 2-i-1-datorer och mycket mer\nKontrollera här dina lagstadgade garantirättigheter\n×\nSupporten för Windows 10 har upphört Uppgradera till Windows 11 Uppgradera nu >\nLenovo Pro Business Store\nLenovo Education Store\nhoppa vidare till huvudinnehållet\nLogga in/skapa konto\nPRODUKTER\nLÖSNINGAR\nTJÄNSTER\nSUPPORT\nOM LENOVO\nERBJUDANDEN\nFöretag\nEducation\nGaming\nKreatör\nCyber Monday\nBärbara datorer\nStationära datorer\nWorkstations\nBildskärmar\nSurfplattor\nTillbehör\nProgramvara\nMobiltelefoner\nServrar och lagring\nAI (Artificiell intelligens)\nCyber Monday | Spara 1500 kr extra vid köp över 15 000 kr. Använd koden SAVEMORE. Endast idag\nCurrently displaying item 1 of 1\n    \nBärbara datorer\nThinkPad\nPålitlig kvalitet för företag. Förbättrad säkerhet och beprövad hållbarhet.\nThinkBook\nKraftfulla, mångsidiga och portabla för alla arbetsstilar.\nYoga\nFlera lägen. Anpassad för arbete, spel och avkoppling.\nIdeaPad\nDesign, stil och funktion med prestanda du kan lita på.\nLegion\nEn trimmad dataspelsupplevelse som med lätthet hanterar de senaste spelen.\nLOQ\nBärbara speldatorer som överträffar alla förväntningar – nu till budgetpris.\nLenovo\nFrån lätta bärbara datorer till Chromebooks för arbete, hem och skola.\nGooglebook\nKraftfull prestanda. Gemini Intelligence. Sömlös Android™-synkronisering.\nskip to product list\nFilter\nVisa färre\nRea\nrea (241)\nMärke\nThinkPad (152)\nThinkBook (19)\nYoga (74)\nIdeaPad (114)\nLegion (60)\nVisa mer\nProdukt typ\nBygg Din Egen Dator (370)\nLeveransklara Datorer (78)\nAI (artificiell intelligens)\nCopilot+ PC (248)\nVisa mer\nProcessor\nAlla Intel®-processorer (239)\nAlla AMD-processorer (177)\nAlla Snapdragon®-processorer (28)\nAlla NVIDIA-processorer (4)\nNVIDIA RTX Spark™ (4)\nVisa mer\nMinne (GB)\n64 GB (17)\n96 GB (1)\n32 GB (187)\nVisa mer\nSkärmstorlek\n13\" - 13.9\" (27)\n14\" - 14.9\" (182)\n15\" - 16.9\" (228)\nVisa mer\nGrafik\nQualcomm™ Adreno (28)\nNVIDIA RTX™ (113)\nIntel® UHD (5)\nVisa mer\nHårddisk\n2 TB (9)\n1 TB (185)\n512 GB (159)\nVisa mer\nAnvändning\nArbete (239)\nSpel (87)\nStudent (393)\nVisa mer\nPris\nÖver 30 000 kr (89)\n23 000 kr - 29 999 kr (94)\n17 000 kr - 22 999 kr (112)\nVisa mer\nFunktioner\nSerien\nBy Type\nSkärmupplösning\nFärg\nTouch Screen\nVikt\nSkickas\nBetyg\n& Upp\nVisa mer\n448 träffar\nSortera efter : Senaste\nJämför\nThinkPad P1 Gen 8\n4.2\n(27)\nUSB PD\n57 199,00 kr\ninkl. moms\nIntel® Core™ Ultra 9 285H vPro® Processor (E-kärnor upp till 4,50 GHz P-kärnor upp till 5,40 GHz)\nWindows 11 Pro 64\nNVIDIA RTX PRO™ 1000 Blackwell grafikkort för bärbar dator 8GB GDDR7\n64 GB LPDDR5X - 8 533MT/s (CAMM2)\n1 TB SSD M.2 2280 PCIe Gen4 TLC Opal\n16\" WUXGA (1 920 x 1 200), IPS, antireflex, ingen pekskärm, 100 % sRGB, 500 cd/m² (nit), 60 Hz, låg energiförbrukning\nVisa fler specifikationer\nFunktioner\n16\" kraftpaket med Intel® Core™ Ultra (Series 2)-processorer\nSmarta AI-funktioner, effektiv kylning och T-OLED-displayalternativ\nAccelererade AI-arbetsflöden via upp till NVIDIA RTX PRO™ 2000 Blackwell-grafik\nLägg till i kundvagn\nBegränsat lager, köp nu!\nBeräknad leverans mellan 18/12 och 22/12Leveransalternativ för 164+28\nArtikelnummer: 21Q8004BMX\nVisa färre\nJämför\nThinkPad X1 2-in-1 Gen 10\nCopilot+ PC\n4.6\n(52)\n65W-65W USB PD\nWebbpris\n27 479,00 kr\n20 630,86 kr\n24% rabatt\ninkl. moms\nIntel® Core™ Ultra 5 226V-processor (LPE-kärnor upp till 3,50 GHz P-kärnor upp till 4,50 GHz/16 GB MOP)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® ARC™-grafik\n16 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n512 GB SSD M.2 2280 PCIe Gen4 TLC Opal\n14\" 2,8K (2 880 × 1 800), OLED, antireflex, pekskärm, HDR 500 True Black, 100 % DCI-P3, 500 cd/m² (nit), VRR 30-120 Hz, låg avgivning av blått ljus\nVisa fler specifikationer\nFunktioner\n14\" Lenovo Aura Edition bärbar dator för en förstklassig upplevelse och support\nNeuralprocessor (NPU) med upp till 48 TOPS AI-prestanda\nCopilot+-dator för ökad kraft, effektivitet och AI-stöd\nBygg Din Dator\nBeräknad leverans mellan 14/12 och 16/12Leveransalternativ för 164+28\nArtikelnummer: 21NUCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (16\" AMD)\nCopilot+ PC\n4.4\n(28)\n45W-65W USB PD\nWebbpris\n19 999,00 kr\n16 999,15 kr\n15% rabatt\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nAMD Radeon™ 840M / 880M\n16 GB LPDDR5X - 8 000MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), OLED, reflex, pekskärm, 100 % DCI-P3, 300 cd/m² (nit), 60 Hz, glas\nVisa fler specifikationer\nFunktioner\nCopilot+ PC med AMD Ryzen™ AI 400 Series-processorer\n360° konvertibel design för mångsidig användning\n2-månaders Adobe Creative Cloud medlemskap\nAnvänd e-kupongCYBERMONDAY\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TFCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (16\" AMD)\nCopilot+ PC\n4.4\n(28)\n45W-65W USB PD\n25 089,00 kr\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 840M / 880M\n32 GB LPDDR5X - 8 00MT/s (lött)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n16\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1 000 True Black, 100 % DCI-P3, 500 cd/m² (nit), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nCopilot+ PC med AMD Ryzen™ AI 400 Series-processorer\n360° konvertibel design för mångsidig användning\n2-månaders Adobe Creative Cloud medlemskap\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TFCTO1WWSE2\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (14\" AMD)\nCopilot+ PC\n4.3\n(32)\n45W-65W USB PD\nWebbpris\n22 219,00 kr\n17 775,20 kr\n20% rabatt\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nAMD Radeon™ 840M\n32 GB LPDDR5X - 8 00MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n14\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1000 True Black, 100 % DCI-P3, 1 100 cd/m² (nit) (HDR Peak)/500 cd/m² (nit) (SDR Typical), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig 14\" konvertibel bärbar dator\nDrivs av AMD Ryzen™ AI 400 Series-processorer\nCopilot+-dator med avancerade AI-funktioner\nAnvänd e-kupongCYBERMONDAY\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TDCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (14\" AMD)\nCopilot+ PC\n4.3\n(32)\n45W-65W USB PD\n26 019,00 kr\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 840M\n32 GB LPDDR5X - 8 00MT/s (lött)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n14\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1000 True Black, 100 % DCI-P3, 1 100 cd/m² (nit) (HDR Peak)/500 cd/m² (nit) (SDR Typical), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig 14\" konvertibel bärbar dator\nDrivs av AMD Ryzen™ AI 400 Series-processorer\nCopilot+-dator med avancerade AI-funktioner\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TDCTO1WWSE2\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nIdeaPad Slim 5i Gen 11 (16\" Intel)\nCopilot+ PC\n4.5\n(6)\n65W-100W USB PD\nWebbpris\n13 609,00 kr\n11 567,65 kr\n15% rabatt\ninkl. moms\nIntel® Core™ Ultra 5 322-processor (LPE-kärnor upp till 3,30 GHz P-kärnor upp till 4,40 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® grafik\n16 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 8 GB)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), IPS, antireflex, ingen pekskärm, 100 % sRGB, 400 cd/m² (nit), 120 Hz\nVisa fler specifikationer\nFunktioner\n16\" tunn och lätt Copilot+-dator med Intel® Core™ Ultra-processorer\nFantastisk grafik med olika OLED-skärmalternativ\nUppgraderingsbar lagring och minne samt lång batteritid\nAnvänd e-kupongCYBERMONDAY\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83S6CTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nIdeaPad Slim 5i Gen 11 (16\" Intel)\nCopilot+ PC\n4.5\n(6)\n65W-100W USB PD\n16 069,00 kr\ninkl. moms\nIntel® Core™ Ultra 5 322-processor (LPE-kärnor upp till 3,30 GHz P-kärnor upp till 4,40 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® grafik\n16 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 8 GB)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), OLED, reflex, ingen pekskärm, 100 % DCI-P3, 300 cd/m² (nit), 60 Hz\nVisa fler specifikationer\nFunktioner\n16\" tunn och lätt Copilot+-dator med Intel® Core™ Ultra-processorer\nFantastisk grafik med olika OLED-skärmalternativ\nUppgraderingsbar lagring och minne samt lång batteritid\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83S6CTO1WWSE2\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)\nCopilot+ PC\n4.6\n(21)\n45W-65W USB PD\nWebbpris\n18 150,00 kr\n14 520,00 kr\n20% rabatt\ninkl. moms\nIntel® Core™ Ultra 5 322-processor (LPE-kärnor upp till 3,30 GHz P-kärnor upp till 4,40 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® grafik\n16 GB LPDDR5X - 7 467MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n14\" WUXGA (1 920 × 1 200), OLED, reflex, pekskärm, HDR 500 True Black, 100 % DCI-P3, 400 cd/m² (nit), 60 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig konvertibel bärbar dator med 360° gångjärn\nsom drivs av Intel® Core™ Ultra-processorer\nCopilot+-dator med avancerade AI-funktioner\nAnvänd e-kupongCYBERMONDAY\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TCCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)\nCopilot+ PC\n4.6\n(21)\n45W-65W USB PD\n28 840,00 kr\ninkl. moms\nIntel® Core™ Ultra 7 355-processor (LPE-kärnor upp till 3,50 GHz P-kärnor upp till 4,70 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® grafik\n32 GB LPDDR5X - 7 467MT/s (lött)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n14\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1000 True Black, 100 % DCI-P3, 1 100 cd/m² (nit) (HDR Peak)/500 cd/m² (nit) (SDR Typical), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig konvertibel bärbar dator med 360° gångjärn\nsom drivs av Intel® Core™ Ultra-processorer\nCopilot+-dator med avancerade AI-funktioner\nBygg Din Dator\nBeräknad leverans mellan 09/12 och 11/12Leveransalternativ för 164+28\nArtikelnummer: 83TCCTO1WWSE2\nVisa färre\nVisar 1 - 10 av 448 Resultat\nKan jag anpassa konfigurationen av min bärbara Lenovo-dator innan jag köper den?\nVad är batteritiden för Lenovos bärbara datorer?\nHur kan jag förlänga batteritiden på min bärbara Lenovo-dator?\nKommer Lenovos bärbara datorer med Windows förinstallerat?\nKan jag använda en bärbar dator från Lenovo för spel?\nÄr Lenovos bärbara datorer hållbara?\nHur uppdaterar jag drivrutiner och programvara för min bärbara Lenovo-dator?\nHur mycket kostar en bärbar dator från Lenovo?\nVad är vikten på Lenovos bärbara datorer? \nHur ansluter jag min bärbara Lenovo-dator till ett trådlöst nätverk?\nKan jag använda en bärbar dator från Lenovo för videoredigering?\nVad är skärmupplösningen på Lenovos bärbara datorer?\nHur mycket lagringsutrymme har Lenovos bärbara datorer? \nHur säkerhetskopierar jag min bärbara Lenovo-dator?\nKan jag använda en bärbar dator från Lenovo för grafisk design?\nHur tar jag en skärmdump på min bärbara Lenovo-dator?\nÄr Lenovos bärbara datorer bra för företag?\nHur ansluter jag min bärbara Lenovo-dator till en extern bildskärm?\nHur kan jag välja rätt storlek på den bärbara datorn för mina behov?\nVad är skillnaden mellan en traditionell hårddisk (HDD) och en solid state-enhet (SSD)?\nKomma igång – En guidad tur i Lenovos bärbara datorer\nAtt köpa en ny bärbar dator kan vara överväldigande. Från att navigera i tekniska specifikationer till att jämföra modeller och priser är det ingen liten bedrift att hitta rätt bärbar dator. Men frukta inte, vi är här för att hjälpa till på Lenovo.\nAtt köpa en ny bärbar dator kan vara överväldigande. Från att navigera i tekniska specifikationer till att jämföra modeller och priser är det ingen liten bedrift att hitta rätt bärbar dator. Men frukta inte, vi är här för att hjälpa till på Lenovo.\nMed vår guide hjälper vi dig att förstå det väsentliga och ser till att du är utrustad med kunskapen för att välja den perfekta bärbara datorn från vår mångsidiga samling. Nu sätter vi igång!\nFörstå specifikationer för bärbara datorer\nÄven om varje del av en bärbar dator är viktig, är det kärntekniken som gör att din enhet snabbt kan hantera vardagliga uppgifter. Tänk på att högre specifikationer vanligtvis leder till förbättrad prestanda, men också bidrar till ett högre pris. Det är klokt att sikta på de bästa specifikationerna inom din budget.\nProcessor\nHjärtat i varje bärbar dator är processorn eller CPU:n (Central Processing Unit). Processorn, som ofta betraktas som den bärbara datorns hjärna, ansvarar för att utföra instruktioner och bearbeta information. Processorns prestanda har en direkt inverkan på hur smidigt och snabbt din bärbara dator kan köra program, svara på kommandon och hantera de uppgifter du vill utföra.\nEn snabb och effektiv processor är avgörande för en sömlös datorupplevelse. Oavsett om du arbetar med affärsprojekt, organiserar ditt fotobibliotek eller ägnar dig åt de senaste speläventyren, säkerställer processorns kapacitet att din bärbara dator kan hålla jämna steg med ditt tempo utan att släpa efter eller frysa.\nProcessorns prestanda\nNär det gäller att förstå processorns prestanda är hastigheten avgörande. Mätt i gigahertz (GHz) indikerar ett högre tal vanligtvis att en processor kan hantera fler uppgifter. Hastigheten är dock inte den enda faktorn som bidrar till prestanda; Processorer med flera kärnor ökar också den totala prestandan avsevärt.\nMed processorer med flera kärnor kan din bärbara dator effektivt dela upp och erövra och tilldela olika uppgifter till olika kärnor. Denna multitasking-funktion är avgörande för prestanda, särskilt när det handlar om krävande applikationer som kräver mycket beräkningskraft. Oavsett om du renderar video, kompilerar kod eller spelar grafikintensiva spel kan det göra stor skillnad att ha en processor med gott om kärnor.\nHur mycket processorkraft behöver jag?\nDen processorkraft som krävs är skräddarsydd för din bärbara dators avsedda användning. För rutinuppgifter som webbsurfning och kontorsprogram kommer en grundläggande processor att säkerställa smidig daglig drift.\nMen om du gillar kreativa sysselsättningar, krävande spel eller dataintensiva program, kommer ditt arbetsflöde att vara flytande och lyhört om du väljer en processor på högre nivå med ökad hastighet och kärnor.\nBAGGE\nRAM-minnet, eller RAM-minnet, fungerar som din bärbara dators omedelbara minneslagring, vilket är viktigt för att hantera de uppgifter du aktivt arbetar med. Till skillnad från långtidslagring lagrar RAM-minnet tillfälligt data för snabb åtkomst av processorn. Detta snabbåtkomstutrymme är avgörande för driften av din bärbara dator eftersom det direkt interagerar med de applikationer du har öppna. Oavsett om du redigerar ett dokument eller surfar på webben arbetar RAM-minnet hårt och ser till att allt fungerar smidigt.\nVikten av RAM kan inte underskattas, särskilt när det gäller multitasking. Tillräckligt med RAM-minne gör att du kan växla mellan program och köra flera applikationer samtidigt utan att uppleva fördröjning. Om du någonsin har haft för många webbläsarflikar öppna och känt att din bärbara dator är långsam att krypa, beror det troligen på otillräckligt RAM-minne.\nHur mycket RAM-minne behöver jag?\nRAM-kapaciteten, mätt i gigabyte (GB), finns i en mängd olika konfigurationer för att tillgodose dina datorbehov. Mängden RAM-minne i din bärbara dator är som bredden på en motorväg – den avgör hur mycket trafik, eller data, som snabbt kan färdas till och från processorn. En riklig mängd RAM-minne säkerställer att ditt system bibehåller sin lyhördhet och enkelt kan hantera flera processer samtidigt. Här är några vanliga RAM-konfigurationer för bärbara datorer:\n4GB\nDetta är lämpligt för dem som ägnar sig åt grundläggande uppgifter, som ordbehandling och internetsurfning, och är idealiskt för lättare, vardagligt bruk.\n8GB\n8 GB RAM stöder de flesta applikationer, program och moderna spel för att fungera smidigt.\n16GB\n16 GB är utformat för krävande datoruppgifter som videoredigering och spel och  ger snabb och konsekvent prestanda som uppfyller höga krav.\nMed Lenovos bärbara datorer kan du hitta skräddarsydda lösningar med olika RAM-kapacitet, vilket ger ett balanserat system som tillgodoser både dina prestandabehov och budgetöverväganden.\nLagringskapacitet\nLagringen i din bärbara dator fungerar som ett valv för alla dina data – det är där dina program, dokument och mediefiler finns. Det finns två huvudtyper av lagring att överväga: HDD (hårddiskar) och SSD (Solid State Drives).\nHårddiskar är den traditionella lagringstekniken, känd för att erbjuda stor lagringskapacitet till en lägre kostnad. SSD-enheter är dock nyare och snabbare, vilket ger snabbare dataåtkomst och starttider, vilket förbättrar den övergripande responsen på bärbara datorer, om än vanligtvis till ett högre pris.\nKraven på lagringskapacitet varierar beroende på vilka typer av uppgifter du utför. Grundläggande datoraktiviteter som att skapa dokument och surfa på webben tar inte upp för mycket lagringsutrymme, men om du är någon som hanterar stora filer, till exempel högupplösta foton, videor eller komplexa applikationer, behöver du mer omfattande lagringsutrymme.\nHur kan jag välja rätt lagringskapacitet för min bärbara dator?\nNär det gäller att välja rätt lagringsstorlek är det en balans mellan dina nuvarande behov och framtida krav. Även om en mindre kapacitet kan vara tillräcklig för lätta användare och visa sig vara kostnadseffektiv, erbjuder större lagringskapacitet utrymme för omfattande samlingar av filer och applikationer, samt bekvämligheten med att inte behöva hantera lagringsutrymme så ofta.\nFörutom lagringsstorleken spelar typen av lagring också en avgörande roll. Solid State Drives (SSD) har blivit allt populärare på grund av deras snabba starttider och snabba datahämtningsmöjligheter som avsevärt påskyndar ditt arbetsflöde.\nGrafiska funktioner\nGrafikkort, även kända som GPU:er (Graphics Processing Units), är viktiga komponenter i bärbara datorer som återger bilder, videor och animationer på din skärm.\nDe finns i två huvudtyper: integrerad grafik, som är inbyggd i processorn och delar minne med CPU:n, och dedikerad grafik, som är separata hårdvarukomponenter med eget minne.\nMedan integrerad grafik är tillräcklig för allmän användning och kan hantera grundläggande uppgifter som strömmande video och enkel fotoredigering, erbjuder dedikerade grafikkort förbättrad prestanda för mer grafiskt intensiva uppgifter, vilket ger jämnare bilder och snabbare rendering.\nEn bärbar dators grafikkapacitet blir avgörande när man tar itu med uppgifter som kräver överlägsen visuell kvalitet och flytande prestanda. För spelare kan en bärbar dator med kraftfull grafik betyda skillnaden mellan en hackig och uppslukande spelupplevelse. För kreatörer som arbetar med videoredigering, animering eller grafisk design säkerställer dessa funktioner att renderingstiderna förkortas och att slutprodukterna återges med högsta återgivning.\nAtt välja rätt bärbar dator för dina behov\nPå Lenovo är vi glada över att kunna matcha den perfekta bärbara datorn med din livsstil. Utforska vår samling där varje bärbar dator är mer än bara ett verktyg, den är en katalysator för din kreativitet, spelförmåga och produktivitet.\nTyper av bärbara datorer\nTraditionella bärbara datorer\nTraditionella bärbara datorer, som IdeaPad-serien som erbjuds av Lenovo, utmärker sig för sin mångsidighet. De är datorvärldens allrounder, utformade för att hantera ett brett spektrum av uppgifter från webbsurfning och ordbehandling till mer krävande arbete som grafisk design och lätt spel. De erbjuder i allmänhet en balans mellan prestanda, batteritid och bärbarhet, vilket gör dem lämpliga för en bred demografi av användare.\nBärbara datorer för företag\nFör bärbara företagsdatorer där prestanda och tillförlitlighet är avgörande  kombinerar Lenovo ThinkPad-serien innovation med tradition för att tillhandahålla pålitliga enheter som är skräddarsydda för proffsens krav. Med sina ergonomiska tangentbord, avancerade säkerhetsfunktioner och varaktiga batteritid är dessa bärbara datorer en motståndskraftig och pålitlig partner under hela arbetsdagen.\nMobila arbetsstationer\nMobila arbetsstationer som erbjuds av Lenovo är utformade för professionella användare som behöver ström på stationär nivå när de är på språng.\nThinkPad-  och ThinkBook-serier erbjuder toppmoderna specifikationer, utmärkt byggkvalitet och är konstruerade för att hantera resurskrävande uppgifter som 3D-rendering, komplex dataanalys och innehållsskapande av professionell kvalitet.\nThinkBook P-serien bygger vidare på detta arv genom att erbjuda en balans mellan form och funktion. Med en tunn aluminiumexteriör och flerkärniga processorer är den utformad för att hålla jämna steg med det rigorösa tempot hos kreativa proffs överallt.\nUltrabooks\nUltrabooks, som Lenovo Slim och ThinkPad-serien, sticker ut på grund av sin tunna, lätta design och effektiva prestanda. Dessa bärbara datorer kännetecknas av sin användning av högeffektiva processorer och solid-state-enheter (SSD), vilket ger snabba uppstarter och snabba programstarter. Den eleganta formfaktorn och den förlängda batteritiden gör också Ultrabooks mycket portabla.\nBärbara datorer för spel\nBärbara speldatorer är byggda för prestanda. Lenovos Legion-serie har avancerade processorer, grafikkort i toppklass och gott om RAM-minne för att hantera de mest grafiskt krävande spelen. De kommer ofta med förbättrade kylsystem för att hålla saker och ting igång smidigt under intensiva spelsessioner. När du köper en bärbar dator för spel ska du leta efter en skärm med hög uppdateringsfrekvens och anpassningsbara spelfunktioner. För en optimal spelupplevelse kan du överväga att utforska Lenovos Legion-serie, som erbjuder ett sortiment som är särskilt utformat för att möta spelarnas behov.\n2-i-1 bärbara datorer eller konvertibla bärbara datorer\n2-i-1 eller konvertibla bärbara datorer kombinerar funktionaliteten hos en traditionell bärbar dator med bärbarheten hos en surfplatta. Tack vare sin konvertibla eller löstagbara design kan dessa mångsidiga enheter växla mellan tangentbords- och pekskärmslägen, vilket ger en flexibel användarupplevelse. De är särskilt användbara för dem som värdesätter pekfunktioner för uppgifter som att anteckna, rita eller surfa på webben. Upptäck mångsidigheten hos Lenovos ThinkPad-, IdeaPad- och Yoga-serier för att hitta en bärbar 2-i-1-dator som enkelt anpassar sig till dina pekbaserade uppgifter och kreativa sysselsättningar.\nChromebooks\nChromebooks körs på ett molnbaserat operativsystem och är optimerade för internetanvändning och appar från Chrome Web Store. De är kända för sitt användarvänliga gränssnitt och säkerhetsfunktioner. Dessa enheter är optimala för användare som är starkt beroende av molntjänster och webbaserade program. På grund av deras prisvärdhet och säkra operativsystem fungerar Chromebooks som utmärkta bärbara datorer på nybörjarnivå, särskilt för barn.\nBudgetvänliga bärbara datorer\nPå Lenovo förstår vi behovet av kostnadseffektiva datorlösningar utan att kompromissa med kvaliteten. Oavsett om du är student, en ny entreprenör eller helt enkelt behöver en pålitlig bärbar dator för dagligt bruk, ser Lenovo till att du kan hitta en modell som passar din budget.\nNär du har hittat en bärbar dator som passar din livsstil kan du utforska de budgetvänliga versionerna i våra mest populära serier, inklusive Yoga, IdeaPad, ThinkPad och ThinkBook. Med Lenovo får du tillgång till en värld där premiumprestanda möter prisvärdhet, vilket säkerställer att du inte behöver kompromissa.\nTyper av användningsområden\nFör arbete\nFör alla som jobbar där ute måste din bärbara dator vara ett kraftpaket för multitasking som kan hålla jämna steg med ditt tempo. Överväg en bärbar dator i ThinkPad- eller ThinkBook-serien som är utrustad med en robust processor, gott om RAM-minne och stort lagringsutrymme för att enkelt köra flera program. De är också utrustade med ett bekvämt tangentbord för frekvent skrivande och är byggda för att vara hållbara för resor. När allt kommer omkring är din bärbara dator inte bara en pryl; Det är ditt kontor borta från kontoret.\nFör skolan\nFör studenter bör din bärbara dator vara lika anpassningsbar som dina studievanor. Se till att din bärbara dator är lätt så att du enkelt kan flytta mellan lektionerna. Sök efter maskiner med lång batteritid för att undvika strömpanik mitt i föreläsningen. Anständiga prestationer för forskning, uppsatsskrivning och enstaka studieuppehåll (vi kommer inte att berätta) är ett måste. Tänk på Lenovos IdeaPad- eller Yoga-serie som erbjuder en kombination av prestanda och värde.\nFör underhållning\nFör underhållningsentusiaster kan en bärbar dator i Lenovo Legion- eller ThinkPad-serien även fungera som en personlig biograf och spelstation. Låt dig uppslukas av skarpa, högupplösta skärmar och fylligt ljud för binge-watching-sessioner. Om spel är din favorit, snåla inte med grafikkortet. Solid state-enheter kan också erbjuda snabbare laddningstider för media och spel. Och när du ändå håller på kan ett bekvämt tangentbord och styrplatta göra stor skillnad när du navigerar i nya världar eller står i kö till nästa show.\nFör den ständiga anslutningen\nI dagens snabba värld är förmågan att arbeta, vara kreativ och leka på resande fot inte förhandlingsbar. Detta gör batteritid och bärbarhet till två av de mest kritiska faktorerna när du väljer en ny bärbar dator. Välj en enhet som lovar en batteritid som kan ta dig igenom en hel dags arbete eller en lång pendling så att du inte ständigt är bunden till ett eluttag.\nUtforska Lenovos samling av bärbara datorer\nLenovos flaggskeppsmodeller för bärbara datorer\nLenovos flaggskeppsmodeller av bärbara datorer är utformade med variation och mångsidighet i åtanke, vilket säkerställer att det finns en perfekt passform för varje livsstil och användningsområde. Oavsett om du är professionell, student eller spelare har Lenovo en bärbar dator som är redo att överträffa dina förväntningar.\nYoga: Den flexibla artisten\nFör dem som kräver mångsidighet utan kompromisser  är Yoga-serien din målarduk. Dess karakteristiska 360-graders gångjärns- och pekskärmsfunktioner innebär att du kan växla mellan lägen – bärbar dator, surfplatta, tält eller stativ – för att matcha dina nuvarande behov och blanda produktivitet med kreativitet.\nLenovo Slim: Den eleganta resenären\nFör dem som prioriterar bärbarhet utan att kompromissa med kraften är Lenovo Slim-serien en match. Dessa ultraportabla bärbara datorer har en snygg och lätt design i kombination med prestanda som uppfyller kraven på produktivitet och underhållning på resande fot.\nThinkPad: Följeslagaren till företaget\nThinkPad är synonymt med prestanda i företagsklass och den senaste tekniken. Gynnad av proffs för sina kraftfulla funktioner och robusta säkerhet, det är arbetshästen som definierar branschstandarder och överträffar dem.\nThinkBook: Det moderna proffsets val\nMed ThinkBook  hittar moderna proffs den perfekta balansen mellan prestanda på företagsnivå och konsumentvänlig estetik. Den här serien levererar effektivitet med stil, vilket gör den lämplig för dynamiska affärsmiljöer.\nLegion: Perfekt för spelare\nFör spelare är Legion-serien ditt slagfält. Den är konstruerad för den ultimata spelupplevelsen och har skärmar med hög uppdateringsfrekvens, banbrytande GPU:er och processorer som kan hantera även de mest resurskrävande spelen.\nIdeaPad: Det viktigaste i vardagen\nIdeaPad betjänar den vanliga användaren som söker tillförlitlighet och värde. Det är den bästa serien för dem som vill ha en bärbar dator som täcker alla baser från arbete till spel utan att hoppa över ett slag.\nVäxla enkelt från arbete till fritid med IdeaPad Flex, en bärbar dator som är utformad för mångsidighet och som gör att du kan växla mellan traditionellt läge, stativ, tält och surfplatta för att passa din uppgift, var du än är.\nChromebooks\nLenovos Chromebooks ger en strömlinjeformad, molncentrerad datorupplevelse, perfekt för dem som är integrerade i Googles ekosystem. Lenovos Chromebooks är lätta, säkra och användarvänliga  och  passar utmärkt för utbildning, avslappnad webbsurfning och för alla som anammar effektiviteten i molnlagring och applikationer.\nInnovativa funktioner och tekniker\nVälkommen till den uppfinningsrika sfären av Lenovos tekniska framsteg, där varje detalj är konstruerad för att inspirera. Med en pionjäranda följer Lenovo inte bara trender, de sätter dem. Upptäck funktionerna som sätter Lenovos bärbara datorer i en klass för sig.\nHögupplösta, färgexakta skärmar\nLenovos bärbara datorer har högupplösta skärmar som ger liv åt den digitala världen med fantastisk skärpa. Färgnoggrannhet är av största vikt, vilket ger kreativa proffs förtroende för att deras arbete återspeglar verklighetstrogna nyanser och oklanderliga detaljer.\nLång batteritid med snabbladdningsmöjligheter\nDin tid är viktig, och Lenovo vet det. Det är därför utvalda bärbara datorer har lång batteritid kompletterad med Rapid Charge-teknik – att koppla in den i bara några minuter ger dig timmar av produktivitet och underhållning.\nIntegrerade säkerhetsfunktioner\nMed fler hot än någonsin som lurar i den digitala världen fördubblar Lenovo säkerheten. Funktioner som TPM-chip (Trusted Platform Module) skapar en fästning för dina data och lagrar lösenord, certifikat och krypteringsnycklar på ett säkert sätt borta från hackares nyfikna ögon och programvarubaserade attacker. Vissa modeller kan också ha Kensington-låsplatser som fungerar som den första försvarslinjen och skyddar dina data på hårdvarunivå.\nPekskärm med pennstöd\nFörändra ditt sätt att arbeta och spela med pekskärmar med pennstöd. Lenovo gör det möjligt att skriva ner anteckningar, skissa idéer och interagera med din enhet på ett mer naturligt och intuitivt sätt.\nBranschledande TrackPoint\nNavigera med exakt precision med Lenovos signatur TrackPoint. Denna distinkta röda prick har blivit synonym med Lenovos engagemang för användarupplevelse och erbjuder ett alternativt och exakt sätt att interagera med din bärbara dator utan att lyfta fingrarna från tangentbordet.\nAnpassningsalternativ och tillbehör\nAnpassa din datorupplevelse med Lenovos utbud av signaturtillbehör. Dessa tillbehör är utformade för att komplettera och förbättra din enhet och säkerställer sömlös kompatibilitet och prestanda.\nLenovo-specifika tillbehör\nMed Lenovo-specifika tillbehör är de utformade för att matcha tillförlitligheten och byggkvaliteten hos din bärbara dator. Från eleganta dockningsstationer till snygga fodral, varje tillbehör är konstruerat för att synkronisera perfekt med din enhet, vilket säkerställer en optimerad användarupplevelse. Lenovos utbud av tillbehör – inklusive dockningsstationer, ergonomiska tangentbord och möss samt skyddsfodral – är utformade med precision och kompletterar din tekniska installation perfekt.\nLenovo digitala pennor\nFör dem med pekaktiverade enheter  förvandlar Lenovo Active Pen din bärbara dator till en digital duk. Skissa, skriv och navigera med precision – precis som med penna och papper – vilket ger dig friheten att uttrycka och skapa var som helst, när som helst.\nStrömförbrukning: Adaptrar och laddare\nHåll din bärbara dator laddad med Lenovos originalströmadaptrar och laddare. De är utformade för att ge en konsekvent och säker strömförsörjning och är byggda enligt högsta standard, vilket garanterar livslängd och tillförlitlighet för din enhet.\nBildskärmar\nFörbättra din arbetsmiljö genom att integrera en extern Lenovo-skärm för en konfiguration med dubbla skärmar. Förbättra din produktivitet när du utökar din digitala arbetsyta och lägg enkelt till skärmyta för multitasking och detaljerade projekt.\nLösningar för kabelhantering\nLenovo erbjuder också smarta kabelhanteringslösningar för att hålla din arbetsplats snygg och organiserad. Minska röran med dessa praktiska tillbehör, vilket ger dig en ren och effektiv miljö som kompletterar din produktiva livsstil.\nMed Lenovos tillbehör och anpassningsalternativ kan du skräddarsy din arbetsplats så att den passar dina behov, samtidigt som du behåller en elegant, effektiv och högkvalitativ design. Oavsett om du är hemma, på kontoret eller på språng gör dessa personliga detaljer hela skillnaden när du skapar ett utrymme som är unikt för dig.\nVarför du bör överväga Lenovos bärbara datorer\nLenovos rykte för hållbarhet och tillförlitlighet\nLenovos bärbara datorer som den berömda ThinkPad- och Yoga-serien är byggda för att hålla. De är hyllade för en robust design som möter slitaget från både professionell och tillfällig användning, vilket säkerställer att din investering håller genom otaliga klick, tryck och resor.\nKonkurrenskraftiga priser\nLenovo erbjuder något för alla och har ett utbud av bärbara datorer som balanserar överlägsen kvalitet med plånboksvänliga priser. Få tillgång till teknikspäckade enheter utan den höga startkostnaden – från mångsidiga Chromebooks till kraftfulla arbetsstationer.\nKundsupport och garanti\nNjut av enkel åtkomst till Lenovos mycket lovordade kundservice och solida garantierbjudanden, allt en del av vårt pålitliga skyddsnät för din nya tekniska följeslagare.\nFri Frakt\nHoppa över extra kostnader och få din valda enhet levererad gratis, direkt till din dörr. Problemfri och redo att öka din produktivitet.\nNu när du har fått en bättre förståelse för komponenterna i en bärbar dator och de faktorer som bör vägleda ditt köpbeslut, är vi övertygade om att du kommer att göra ett välgrundat val. Vi ser fram emot din nya Lenovo-teknikkompis som är precis rätt för dig, utvald från vårt omfattande och mångsidiga utbud av modeller.\nMer information\nKlicka för att se all viktig information avseende priser, begränsningar, garantier och mer på lenovo.com.\nBegränsningar: Beställningar är begränsade till 5 datorer per kund. För större kvantiteter gå till avsnittet \"Var kan man handla\" på webbsidan för uppgifter om återförsäljare av Lenovo-produkter\nDigital River Ireland Ltd är auktoriserad återförsäljare och säljare av de produkter och tjänster som erbjuds i denna butik.\nErbjudanden och tillgänglighet: Alla erbjudanden är villkorade av tillgänglighet. Erbjudanden, priser, specifikationer och tillgänglighet kan ändras när som helst utan förvarning. Digital River kommer att kontakta dig och annullera din beställning om produkten inte längre finns tillgänglig eller om det var fel pris eller ett fel i typografin. Produkterbjudanden och specifikationer som beskrivs på denna webbplats kan ändras när som helst utan förvarning. Modellerna visas enbart i illustrationssyfte. Lenovo ansvarar inte för fotografiska eller typografiska fel. Datorer som visas här levereras med ett operativsystem.\nPriser: De webbpriser som visas inkluderar moms. Priser och erbjudanden i vagnen kan ändras tills ordern läggs. *Priser – de besparingar som visas är jämfört med Lenovos standardpriser på webben. Återförsäljarpriser kan variera och de kan vara högre än de som visas här.\nAlla priser är i svenska kronor och inkluderar moms\nBatteri: Dessa system har inte stöd för batterier som inte är äkta Lenovo-tillverkade eller godkända. Systemen kommer att starta upp men laddar eventuellt inte icke godkända batterier. Lenovo har inget ansvar för prestanda eller säkerhet för icke godkända batterier och ger inga garantier för fel eller skador som uppstår på grund av att de används. **Batteritid baseras på MobileMark® 2014-metodiken och är ett uppskattat maxvärde. Faktisk batteritid kan variera beroende på många faktorer, som ljusstyrka, aktiva program, funktioner, inställningar för energihantering, batteriets ålder och tillstånd samt kundens övriga inställningar Allmänt: Gå igenom viktig information från Microsoft® som kan gälla för ditt köp, inklusive detaljer om Windows 10, Windows 8, Windows 7 samt potentiella upp- eller nedgraderingar. Lenovo varken representerar eller utfäster garantier för produkter eller tjänster från tredje part.\nVarumärken: Lenovo, ThinkPad, IdeaPad, ThinkCentre, ThinkStation och Lenovos logotyp är varumärken som tillhör Lenovo. Microsoft, Windows, Windows NT och Windows logotyp är varumärken som tillhör Microsoft Corporation. Ultrabook, Celeron, Celeron Inside, Core Inside, Intel, Intel logotyp, Intel Atom, Intel Atom Inside, Intel Core, Intel Inside, Intel Inside logotyp, Intel vPro, Itanium, Itanium Inside, Pentium, Pentium Inside, vPro Inside, Xeon, Xeon Phi, Xeon Inside och Intel Optane är varumärken som tillhör Intel Corporation eller dess dotterbolag i USA och/eller andra länder. Andra namn på företag, produkter eller tjänster kan vara varumärken eller servicemärken som tillhör andra.\n*Köp hos Lenovo och få garanterat lägsta pris – gäller alla reor till och med den 31/12/2026 | Läs mer\nCurrently displaying item 1 of 1\nAnge din e-postadress om du vill ta emot viktiga uppdateringar\nE-post\nVälj land/region:\nOM LENOVO\nOm Lenovo\nNyheter\nInvesterarrelationer\nWebbtillgänglighet (på engelska)\nCompliance\nESG\nAvtalsvillkor\nJobba hos Lenovo\nLenovo Affiliate Program\nLÖSNINGAR\nPRODUKTER OCH TJÄNSTER\nBärbara datorer och Ultrabooks\nSmartare AI för dig\nSpelmaskinen\nSurfplatta\nStationära datorer\nArbetsstationer\nData Center Solutions\nTillbehör och program\nTjänster och garanti\nProduktåterkallningar\nUtbytesdelar\nRESURSER\nLenovo Creator Community\nLenovo Pro Community\nLegion Community\nE-postprenumeration\nForum\nBloggar\nÅterförsäljare\nProduktvillkor\nAffiliate Program\nKöpprogram för medarbetare\nLenovo Partner Hub\nOrdlista\nKunskapsbas\nCUSTOMER SUPPORT\nKontakta oss\nOrderstatus\nSupport\nVanliga frågor om produkter\nVanliga frågor om köp\nFörsäljningsvillkor\nPORTFOLIO\nT-serien\nX-serien\nThinkPad\nIdeaPad\nYoga\nSmartphone & Watches\nM-seriens stationära datorer\nThinkCentre\nIdeaCentre\nSurfplatta\nThinkStation\nData Center Solutions\n© 2026 Lenovo. Med ensamrätt.\nSekretessverktyg för samtycke till cookiesAnvändningsvillkorÖversiktExtern inlämningspolicyUttalande mot slaveri och människohandelÅngerrätt\nBehöver du hjälp? Tors 08-20, Fre 08-22, Lör-sön (chat) 10-21, Mån 8-20. Ring: \n08 580 062 01\nVi använder cookies för att förstärka din upplevelse, förbättra kvaliteten på vår webbplats och hjälpa oss att visa dig saker som är mer sannolika att vara relevanta för dig. Vi respekterar din integritet och strävar efter att ge dig den bästa Lenovo.com-upplevelsen i enlighet med GDPR. Du kan hantera dina inställningar i vårt verktyg för samtycke till cookies. Läs mer om vårt sekretessmeddelande.\nCookie-inställningar\nNej tack, bara nödvändiga kakor\nGodta cookies",
+  "status": "OK"
+ }
+]

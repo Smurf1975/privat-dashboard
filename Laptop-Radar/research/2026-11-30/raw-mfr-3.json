@@ -1,0 +1,686 @@
+[
+ {
+  "url": "https://www.lenovo.com/se/sv/d/sale/?sortBy=Recommended",
+  "checkedAt": "2026-11-30T06:48:54.782Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.lenovo.com/se/sv/d/sale/?sortBy=Recommended",
+  "title": "Erbjudanden på bärbara datorer | Rea på Lenovos bästa bärbara datorer | Lenovo Sverige",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "ThinkBook 14 G9 AHP",
+    "brand": "thinkbook",
+    "sku": "21V0002BMX",
+    "mpn": "LEN101B0061",
+    "offers": [
+     {
+      "price": "7499.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 Carbon Gen 13 Aura Edition",
+    "brand": "thinkpad",
+    "sku": "21NS0171MX",
+    "mpn": "LEN101T0108",
+    "offers": [
+     {
+      "price": "22499.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad L13 Gen 6 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21RB001HMX",
+    "mpn": "LEN101T0141",
+    "offers": [
+     {
+      "price": "10499.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad E16 Gen 3 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21STCTO1WWSE4",
+    "mpn": "LEN101T0136",
+    "offers": [
+     {
+      "price": "12749.51",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T14 Gen 6",
+    "brand": "thinkpad",
+    "sku": "21QGCTO1WWSE1",
+    "mpn": "LEN101T0127",
+    "offers": [
+     {
+      "price": "18090.21",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Slim 7 14 (AI-R5-Windows 11 Home-16GB-512GB)",
+    "brand": "yoga",
+    "sku": "83QS003QMX",
+    "mpn": "LEN101Y0065",
+    "offers": [
+     {
+      "price": "10990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 3i 15 (i3-Windows 11 Home-8GB-128GB)",
+    "brand": "ideapad",
+    "sku": "82X700KHMX",
+    "mpn": "LEN101I0069",
+    "offers": [
+     {
+      "price": "4090.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 5i 15 (Ultra 7-Windows 11 Home-32GB-1TB-RTX 5060)",
+    "brand": "legion-laptops",
+    "sku": "83F000B1MX",
+    "mpn": "LEN101G0042",
+    "offers": [
+     {
+      "price": "22190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion Pro 5 (16\"-R9-5070-32GB-1TB) + Mouse",
+    "brand": "legion-laptops",
+    "sku": "83LT009AMXMS",
+    "mpn": "83LT009AMXMS",
+    "offers": [
+     {
+      "price": "25090.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 14 (Ultra 7-Windows 11 Home-16GB-512GB)",
+    "brand": "yoga",
+    "sku": "83JQ00JPMX",
+    "mpn": "LEN101Y0056",
+    "offers": [
+     {
+      "price": "11790.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T16 AMD G4",
+    "brand": "thinkpad",
+    "sku": "21QN008HMX",
+    "mpn": "LEN101T0121",
+    "offers": [
+     {
+      "price": "14199.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 Carbon Gen 13",
+    "brand": "thinkpad",
+    "sku": "21NSCTO1WWSE3",
+    "mpn": "LEN101T0108",
+    "offers": [
+     {
+      "price": "20926.86",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 Carbon Gen 14",
+    "brand": "thinkpad",
+    "sku": "21V7CTO1WWSE4",
+    "mpn": "LEN101T0159",
+    "offers": [
+     {
+      "price": "35275.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkCentre M70q Gen 6",
+    "brand": "thinkcentre",
+    "sku": "13A4007LEZ",
+    "mpn": "LEN102C0064",
+    "offers": [
+     {
+      "price": "13999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7 2-in-1 14\" (R7-32GB-1TB) + Mouse",
+    "brand": "yoga",
+    "sku": "83TD005KMXMS",
+    "mpn": "83TD005KMXMS",
+    "offers": [
+     {
+      "price": "16190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7 2-in-1 16\" (R7-32GB-1TB) + Mouse",
+    "brand": "yoga",
+    "sku": "83TF002XMXMS",
+    "mpn": "83TF002XMXMS",
+    "offers": [
+     {
+      "price": "16990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion Pro 7i (16\"-U9-5080-64GB-2TB) + Mouse",
+    "brand": "legion-laptops",
+    "sku": "83F500NUMXMS",
+    "mpn": "83F500NUMXMS",
+    "offers": [
+     {
+      "price": "44290.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 27Q-18 27\" 240 Hz QHD-gamingmonitor",
+    "brand": "Monitors",
+    "sku": "68ABGAC4EU",
+    "mpn": "68ABGAC4EU",
+    "offers": [
+     {
+      "price": "2190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Core Bundle (8GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA1",
+    "mpn": "EUBNDLIDEA1",
+    "offers": [
+     {
+      "price": "3890.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T16 Gen 4 (16\" Intel)",
+    "brand": "thinkpad",
+    "sku": "22AWCTO1WWSE1",
+    "mpn": "LEN101T0152",
+    "offers": [
+     {
+      "price": "15193.06",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X9-15 Gen 1",
+    "brand": "thinkpad",
+    "sku": "21Q6CTO1WWSE4",
+    "mpn": "LEN101T0111",
+    "offers": [
+     {
+      "price": "18708.06",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X9-15p Gen 1",
+    "brand": "thinkpad",
+    "sku": "21VVCTO1WWSE1",
+    "mpn": "LEN101T0162",
+    "offers": [
+     {
+      "price": "29563.86",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T1g Gen 9",
+    "brand": "thinkpad",
+    "sku": "21UGCTO1WWSE3",
+    "mpn": "LEN101T0181",
+    "offers": [
+     {
+      "price": "31891.11",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 2-in-1 Gen 10",
+    "brand": "thinkpad",
+    "sku": "21NUCTO1WWSE4",
+    "mpn": "LEN101T0112",
+    "offers": [
+     {
+      "price": "23153.86",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo 65W Mini USB-C GaN Charger",
+    "brand": "Chargers & Batteries",
+    "sku": "G0A665WBEU",
+    "mpn": "G0A665WBEU",
+    "offers": [
+     {
+      "price": "266.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Ryggsäcken Lenovo Select Targus 16\" Mobile Elite Backpack",
+    "brand": "Cases & Bags",
+    "sku": "4X41W54716",
+    "mpn": "4X41W54716",
+    "offers": [
+     {
+      "price": "341.78",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Tab M11 11\" (4GB 128GB) - Luna Grey",
+    "brand": "android-tablets",
+    "sku": "ZADA0397SE",
+    "mpn": "LEN103L0022",
+    "offers": [
+     {
+      "price": "1899.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Tab M11 Green Core Bundle (4GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "M11BUNDLE010",
+    "mpn": "M11BUNDLE010",
+    "offers": [
+     {
+      "price": "1990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Tab M11 Grey Core Bundle (4GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "M11BUNDLE09",
+    "mpn": "M11BUNDLE09",
+    "offers": [
+     {
+      "price": "1990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Idea Tab 11\" (8GB 128GB) - Polar Blue + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFR0632SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "3490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Idea Tab 11\" (8GB 128GB) (5G) - Polar Blue + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0483SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "3690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab 11\" (8GB 128GB) (5G) - Luna Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0112SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "3690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Core Bundle (8GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA12",
+    "mpn": "EUBNDLIDEA12",
+    "offers": [
+     {
+      "price": "4390.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Plus 12.1\" (8GB 256GB) - Sand Rose + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG70187SE",
+    "mpn": "LEN103L0033",
+    "offers": [
+     {
+      "price": "4590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Plus 12.1\" (8GB 256GB) - Cloud Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG70060SE",
+    "mpn": "LEN103L0033",
+    "offers": [
+     {
+      "price": "4590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Idea Tab 11\" (8GB 256GB) (5G) - Polar Blue + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0591SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "4690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Flex Bundle (8GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA21",
+    "mpn": "EUBNDLIDEA21",
+    "offers": [
+     {
+      "price": "4990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Tab Plus Gen 2 (8GB 128GB) - Celestial White + Clear Case",
+    "brand": "android-tablets",
+    "sku": "ZAHT0032SE",
+    "mpn": "LEN103L0038",
+    "offers": [
+     {
+      "price": "5190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab 11.1\" (12GB 256GB) - Seashell + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG60208SE",
+    "mpn": "LEN103L0031",
+    "offers": [
+     {
+      "price": "5490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab 11.1\" (12GB 256GB) - Luna Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG60076SE",
+    "mpn": "LEN103L0031",
+    "offers": [
+     {
+      "price": "5490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   }
+  ],
+  "meta": {},
+  "buyButtons": [
+   "Lägg till i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "15 000 kr",
+   "21 449,00 kr",
+   "7 499,00 kr",
+   "13 950,00 kr",
+   "8 450,00 kr",
+   "28 599,00 kr",
+   "22 499,00 kr",
+   "6 100,00 kr",
+   "1 600,00 kr",
+   "17 299,00 kr"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "16 GB DDR5 - 5 600MT/s (SODIMM)",
+    "32 GB LPDDR5X - 8 533MT/s (Memory On-paket)",
+    "16 GB LPDDR5X - 8 533MT/s (lött)",
+    "16 GB LPDDR5X - 8 000MT/s (lött)",
+    "8 GB LPDDR5 - 4 800MT/s (lött)",
+    "8GB GDDR7",
+    "32 GB DDR5 - 5 600MT/s (SODIMM)(2 x 16 GB)",
+    "32 GB DDR5 - 5 200MT/s (SODIMM)(2 x 16 GB)",
+    "16 GB LPDDR5X - 8 533MT/s (Memory On-paket)"
+   ],
+   "os": [
+    "Windows 10 har upphört Uppgrad",
+    "Windows 11 Uppgradera nu >",
+    "Windows 11 IoT (20)",
+    "Windows 11 Pro 64 (183)",
+    "Windows 11 Home 64 (207)",
+    "Windows 11 Pro 64",
+    "Windows 11 Home",
+    "Windows 11 Pro för företag",
+    "Windows 11 Home-16GB-512GB)",
+    "Windows 11 Home 64",
+    "Windows 11 Home-8GB-128GB)",
+    "Windows 11 Home in S mode 64"
+   ],
+   "warranty": [
+    "garantirättigheter",
+    "garanti | Fri frakt",
+    "garanti"
+   ],
+   "returns": [
+    "retur på alla produkter",
+    "Ångerrätt"
+   ],
+   "battery": [
+    "batteritid (17)"
+   ],
+   "condition": [
+    "Skickas"
+   ],
+   "delivery": [
+    "frakt och enkel retur på alla produkter",
+    "frakt",
+    "Leveransklara Datorer (83)",
+    "leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28",
+    "leverans mellan 08/12 och 10/12Leveransalternativ för 164+28",
+    "leverans mellan 11/12 och 15/12Leveransalternativ för 164+28",
+    "leverans mellan 07/12 och 09/12Leveransalternativ för 164+28"
+   ],
+   "charger": []
+  },
+  "text": "Erbjudanden på bärbara datorer | Rea på Lenovos bästa bärbara datorer\nKontrollera här dina lagstadgade garantirättigheter\n×\nSupporten för Windows 10 har upphört Uppgradera till Windows 11 Uppgradera nu >\nLenovo Pro Business Store\nLenovo Education Store\nhoppa vidare till huvudinnehållet\nLogga in/skapa konto\nPRODUKTER\nLÖSNINGAR\nTJÄNSTER\nSUPPORT\nOM LENOVO\nERBJUDANDEN\nFöretag\nEducation\nGaming\nKreatör\nCyber Monday\nBärbara datorer\nStationära datorer\nWorkstations\nBildskärmar\nSurfplattor\nTillbehör\nProgramvara\nMobiltelefoner\nServrar och lagring\nAI (Artificiell intelligens)\nCyber Monday\nSpara upp till 65% på rätt dator för just dig!\nLenovo erbjuder fri frakt och enkel retur på alla produkter. Behöver du hjälp? 08 580 062 01\nStudentrabatt | B2B-priser | Prisgaranti | Fri frakt\nBlack Friday-erbjudandena\nBusiness-datorer\nHem & Underhållning\nGaming\nWorkstation\nSurfplattor\nStationära datorer\nBildskärmar\nTillbehör\nCyber Monday | Spara 1500 kr extra vid köp över 15 000 kr. Använd koden SAVEMORE. Endast idag\nskip to product list\nFilter\nVisa färre\nPris\nkr\nkr\nMärke\nThinkPad (102)\nThinkBook (14)\nYoga (53)\nIdeaPad (41)\nLegion (38)\nVisa mer\nProcessor\nAlla Intel®-processorer (293)\nAlla AMD-processorer (122)\nAlla Snapdragon®-processorer (17)\nIntel® U300 (1)\nIntel® Core™ Ultra 9 vPro® (11)\nVisa mer\nSkärmstorlek\n8\" - 8.9\" (3)\n10\" - 12.9\" (26)\n13\" - 13.9\" (12)\nVisa mer\nProduct Category\nLaptops (241)\nDesktops (118)\nTablets (26)\nVisa mer\nMinne (GB)\n64 GB (15)\n96 GB (1)\n48 GB (3)\nVisa mer\nGrafik\nQualcomm™ Adreno (6)\nNVIDIA® T Series (2)\nNVIDIA RTX™ (90)\nIntel® Iris® Xe (2)\nIntel® UHD (48)\nVisa mer\nSerien\nYoga Tab Serie (5)\nThinkPad X9 Series (5)\nThinkEdge Series (20)\nThinkCentre Neo Series (42)\nTab Series (21)\nVisa mer\nProdukt typ\nBygg Din Egen Dator (373)\nLeveransklara Datorer (83)\nAccessories (40)\nHårddisk\n2 TB (15)\n1 TB (162)\n512 GB (168)\nVisa mer\nOperativsystem\nWindows 11 IoT (20)\nWindows 11 Pro 64 (183)\nWindows 11 Home 64 (207)\nVisa mer\nAI (artificiell intelligens)\nCopilot+ PC (175)\nLenovo Aura Edition (41)\nAI-drivna speldatorer (29)\nVisa mer\nFunktioner\nLång batteritid (17)\nTouch Screen (47)\nNon-Touch (142)\nVisa mer\nSkärmupplösning\nDQHD (5120 x 1440) (1)\nUHD/5K2K (5120 x 2160) (1)\n2.2K (2240 x 1400) (2)\nVisa mer\nTouch Screen\nBetyg\nAnvändning\nBesparingar (%)\nSkickas\nFärg\neCoupon Code\nBLACK (22)\nBLACKFRIDAY (17)\nBLACKMONITOR (1)\nVisa mer\n496 träffar\nSortera efter : Populära produkter\nJämför\nMEGADEAL\nThinkBook 14 G9 AHP\n4.2\n(14)\n65W-65W USB PD\nWebbpris\n21 449,00 kr\n7 499,00 kr\n65% rabatt\ninkl. moms\nRabatt: : -13 950,00 kr\nOR\nBesparingar med e-kuponger : -8 450,00 kr\n*Det går inte att kombinera besparingarna\nAMD Ryzen™ 5 220 Processor (3,20 GHz upp till 4,90 GHz)\nEj operativsystem\nInbyggd AMD Radeon™ 740M\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nThinkPad X1 Carbon Gen 13 Aura Edition\nCopilot+ PC\n4.6\n(404)\n65W-65W USB PD\nWebbpris\n28 599,00 kr\n22 499,00 kr\n21% rabatt\ninkl. moms\nRabatt: : -6 100,00 kr\nOR\nBesparingar med e-kuponger : -1 600,00 kr\n*Det går inte att kombinera besparingarna\nIntel® Core™ Ultra 7 268V vPro®-processor (LPE-kärnor upp till 3,70 GHz P-kärnor upp till 5,00 GHz/32 GB MOP)\nWindows 11 Pro 64\nInbyggd Intel® Arc™ 140V-grafikkort\n32 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n1 TB SSD M.2 2280 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nThinkPad L13 Gen 6 (AMD)\n65W-65W USB PD\nWebbpris\n17 299,00 kr\n10 499,00 kr\n39% rabatt\ninkl. moms\nRabatt: : -6 800,00 kr\nOR\nBesparingar med e-kuponger : -3 300,00 kr\n*Det går inte att kombinera besparingarna\nAMD Ryzen™ 5 PRO 215-processor (3,20 GHz upp till 4,70 GHz)\nEj operativsystem\nInbyggd AMD Radeon™ 740M\n16 GB LPDDR5X - 8 533MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nThinkPad E16 Gen 3 (AMD)\n4.6\n(73)\n65W-65W USB PD\nWebbpris\n18 354,00 kr\n12 749,51 kr\n30% rabatt\ninkl. moms\nAMD Ryzen™ 7 249-processor (3,10 GHz upp till 4,90 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 740M / 760M / 780M\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2242 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nBygg Din Dator\nBeräknad leverans mellan 08/12 och 10/12Leveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nThinkPad T14 Gen 6\nCopilot+ PC\n4.6\n(26)\n65W-65W USB PD\nWebbpris\n22 689,00 kr\n18 090,21 kr\n20% rabatt\ninkl. moms\nIntel® Core™ Ultra 5 238V vPro®-processor (LPE-kärnor upp till 3,50 GHz P-kärnor upp till 4,70 GHz/32 GB MOP)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® ARC™-grafik\n32 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n256 GB SSD M.2 2280 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nBygg Din Dator\nBeräknad leverans mellan 11/12 och 15/12Leveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nYoga Slim 7 14 (AI-R5-Windows 11 Home-16GB-512GB)\nCopilot+ PC\n4.6\n(9)\n45W-65W USB PD\nWebbpris\n14 999,00 kr\n10 990,00 kr\n26% rabatt\ninkl. moms\nAMD Ryzen™ AI 5 430 Processor (2,00 GHz upp till 4,50 GHz)\nWindows 11 Home 64\nInbyggd AMD Radeon™ 840M\n16 GB LPDDR5X - 8 000MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\nVisa fler specifikationer\nAnvänd e-kupongCYBERMONDAY\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nIdeaPad Slim 3i 15 (i3-Windows 11 Home-8GB-128GB)\n4.1\n(58)\n45W-65W USB PD\nWebbpris\n8 999,00 kr\n4 090,00 kr\n54% rabatt\ninkl. moms\nTrettonde generationens Intel® Core™ i3-1315U-processor (E-kärnor upp till 3,30 GHz P-kärnor upp till 4,50 GHz)\nWindows 11 Home in S mode 64\nInbyggd Intel® UHD-grafik\n8 GB LPDDR5 - 4 800MT/s (lött)\n128 GB UFS 3.1\nVisa fler specifikationer\nAnvänd e-kupongCYBERMONDAY\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nLegion 5i 15 (Ultra 7-Windows 11 Home-32GB-1TB-RTX 5060)\n4.5\n(143)\n95W-100W USB PD\nWebbpris\n26 990,00 kr\n22 190,00 kr\n17% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 255HX-processor (E-kärnor upp till 4,50 GHz P-kärnor upp till 5,20 GHz)\nWindows 11 Home 64\nNVIDIA® GeForce RTX™ 5060 grafikkort för bärbar dator 8GB GDDR7\n32 GB DDR5 - 5 600MT/s (SODIMM)(2 x 16 GB)\n1 TB SSD M.2 2242 PCIe Gen4 TLC\nVisa fler specifikationer\nAnvänd e-kupongCYBERMONDAY\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nLegion Pro 5 (16\"-R9-5070-32GB-1TB) + Mouse\n4.4\n(165)\n65W-100W USB PD\nWebbpris\n28 529,00 kr\n25 090,00 kr\n12% rabatt\ninkl. moms\nAMD Ryzen™ 9 8945HX-processor (2,50 GHz upp till 5,40 GHz)\nWindows 11 Home 64\nNVIDIA® GeForce RTX™ 5070 grafikkort för bärbar dator 8GB GDDR7\n32 GB DDR5 - 5 200MT/s (SODIMM)(2 x 16 GB)\n1 TB SSD M.2 2242 PCIe Gen4 TLC\nVisa fler specifikationer\nPaketartikeln innehåller: 2\nLegion Pro 5 16 (R9-Windows 11 Home-32GB-1TB-RTX 5070)\nLenovo Legion M300s RGB spelmus\nAnvänd e-kupongCYBERMONDAY\nLägg till i kundvagn\nBeräknad leverans mellan 07/12 och 09/12Leveransalternativ för 164+28\nVisa mer\nJämför\nMEGADEAL\nYoga 7i 2-in-1 14 (Ultra 7-Windows 11 Home-16GB-512GB)\nCopilot+ PC\n4.5\n(286)\n45W-65W USB PD\nWebbpris\n16 999,00 kr\n11 790,00 kr\n30% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 256V-processor (LPE-kärnor upp till 3,70 GHz P-kärnor upp till 4,80 GHz/16 GB MOP)\nWindows 11 Home 64\nInbyggd Intel® Arc™ 140V-grafikkort\n16 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n512 GB SSD M.2 2242 PCIe Gen4 TLC\nVisa fler specifikationer\nAnvänd e-kupongCYBERMONDAY\nLägg till i kundvagn\nBeräknad leverans 04/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nVisar 1 - 10 av 496 Resultat\n*Köp hos Lenovo och få garanterat lägsta pris – gäller alla reor till och med den 31/12/2026 | Läs mer\nCurrently displaying item 1 of 1\nAnge din e-postadress om du vill ta emot viktiga uppdateringar\nE-post\nVälj land/region:\nOM LENOVO\nOm Lenovo\nNyheter\nInvesterarrelationer\nWebbtillgänglighet (på engelska)\nCompliance\nESG\nAvtalsvillkor\nJobba hos Lenovo\nLenovo Affiliate Program\nLÖSNINGAR\nPRODUKTER OCH TJÄNSTER\nBärbara datorer och Ultrabooks\nSmartare AI för dig\nSpelmaskinen\nSurfplatta\nStationära datorer\nArbetsstationer\nData Center Solutions\nTillbehör och program\nTjänster och garanti\nProduktåterkallningar\nUtbytesdelar\nRESURSER\nLenovo Creator Community\nLenovo Pro Community\nLegion Community\nE-postprenumeration\nForum\nBloggar\nÅterförsäljare\nProduktvillkor\nAffiliate Program\nKöpprogram för medarbetare\nLenovo Partner Hub\nOrdlista\nKunskapsbas\nCUSTOMER SUPPORT\nKontakta oss\nOrderstatus\nSupport\nVanliga frågor om produkter\nVanliga frågor om köp\nFörsäljningsvillkor\nPORTFOLIO\nT-serien\nX-serien\nThinkPad\nIdeaPad\nYoga\nSmartphone & Watches\nM-seriens stationära datorer\nThinkCentre\nIdeaCentre\nSurfplatta\nThinkStation\nData Center Solutions\n© 2026 Lenovo. Med ensamrätt.\nSekretessverktyg för samtycke till cookiesAnvändningsvillkorÖversiktExtern inlämningspolicyUttalande mot slaveri och människohandelÅngerrätt\nBehöver du hjälp? Tors 08-20, Fre 08-22, Lör-sön (chat) 10-21, Mån 8-20. Ring: \n08 580 062 01\nVi använder cookies för att förstärka din upplevelse, förbättra kvaliteten på vår webbplats och hjälpa oss att visa dig saker som är mer sannolika att vara relevanta för dig. Vi respekterar din integritet och strävar efter att ge dig den bästa Lenovo.com-upplevelsen i enlighet med GDPR. Du kan hantera dina inställningar i vårt verktyg för samtycke till cookies. Läs mer om vårt sekretessmeddelande.\nCookie-inställningar\nNej tack, bara nödvändiga kakor\nGodta cookies",
+  "status": "OK"
+ }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "url": "https://psref.lenovo.com/Detail/ThinkBook/ThinkBook_14_G9_AHP?M=21V0002BMX",
+  "checkedAt": "2026-11-30T06:50:16.690Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Accept",
+  "finalUrl": "https://psref.lenovo.com/404",
+  "title": "Lenovo PSREF - Product Specifications Reference",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [],
+   "returns": [],
+   "battery": [],
+   "condition": [],
+   "delivery": [],
+   "charger": []
+  },
+  "text": "PSREF\nAdvanced Search\nFilters\nCompare\nFAQ\nLaptops\nTablets\nDesktops & AIOs\nWorkstations\nMonitors\nSmart Devices\nAccessories\nSign up for Newsletter\nUse PSREF on-the-go\nGet quick and easy access to Lenovo product information anytime, anywhere\nAccess Lenovo PCs and accessories with ease\nCheck detailed specifications in seconds\nEasily compare, share, and download resources\nWindows\nGoogle Play\nApp Store\nView All\nThinkVision P34WD-4v Monitor\nAI-powered Thunderbolt 4 docking VoIP monitor with Microsoft Teams certification for virtual meetings.\nView Details\nThinkCentre X Ultra\nCompact AI Tiny desktop delivering scalable AI performance, simplified deployment, enterprise security, and reliable operation.\nView Details\nYoga Pro 9n (15\", 11)\nYoga Pro 9 15N1X11\nPowered by NVIDIA RTX and Lenovo X Power AI, with a stunning 15.3\" PureSight Pro OLED display for creation, productivity, and gaming.\nView Details\nNew Arrivals, Explore Now\nIdeaPad Vibe 14AHP12\nIdeaPad Vibe 15AHP12\nThinkBook 14x G2 IWC\nThinkVision P34WD-4v Monitor\nView All\nUse PSREF on-the-go\nGet quick and easy access to Lenovo product information anytime, anywhere\nAccess Lenovo PCs and accessories with ease\nCheck detailed specifications in seconds\nEasily compare, share, and download resources\nWindows\nGoogle Play\nApp Store\nView All\nThinkVision P34WD-4v Monitor\nAI-powered Thunderbolt 4 docking VoIP monitor with Microsoft Teams certification for virtual meetings.\nView Details\nProduct\nWhat's New\nPSREF Book\nWithdrawn Products\nFAQ\nResources\nThe PSREF website is a specification query platform. For actual availability of displayed product / models, please refer to official Lenovo store website or consult local Lenovo sales.\n© 2026 Lenovo. All rights reserved. | Privacy | Terms of Use | Cookie Settings | About PSREF\nPSREF AI (Beta)\nPSREF AI (Beta)\nCookie Consent\nWe use cookies and similar technologies to improve your experience, analyze traffic, and remember preferences. By clicking Accept, you consent to cookies. Click Decline to Reject All non-essential cookies. At any time, you can change your choice from the bottom of the home page: click Cookie Settings to modify your preferences. See our Privacy Policy.\nAccept\nDecline\n404\nPAGE NOT FOUND\nThe page or product you are looking for could not be found.\n×",
+  "status": "OK"
+ }
+]

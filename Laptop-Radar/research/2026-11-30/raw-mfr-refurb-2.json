@@ -1,0 +1,415 @@
+[
+ {
+  "url": "https://shop.inrego.se/barbara/lenovo-thinkpad-t14-g4-28",
+  "checkedAt": "2026-11-30T06:46:45.181Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Tillåt alla",
+  "finalUrl": "https://shop.inrego.se/barbara/lenovo-thinkpad-t14-g4-28",
+  "title": "ThinkPad T14 G4 i7-1355U 16GB 480GB SSD 14\" rekonditionerad",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "price": "9499",
+   "currency": "SEK"
+  },
+  "buyButtons": [
+   "+  Lägg till"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "9 499:-",
+   "1 249:-",
+   "1 499:-",
+   "1 874:-",
+   "9 374:-",
+   "8 999:-",
+   "10 749:-",
+   "7 249:-",
+   "11 999:-",
+   "9 999:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "TANGENTBORD",
+    "Tangentbord / Mus"
+   ],
+   "ram": [
+    "80GB SSD, 16GB RAM i bra skick",
+    "16GB DDR5-minne och en snabb 480GB SSD gör att systemet startar direk",
+    "16GB DDR5 - gott om arbetsminne för multitasking",
+    "MAX MINNE SOM STÖDS"
+   ],
+   "os": [
+    "Windows 11 Pro",
+    "Windows 10/11 från USB-sticka?"
+   ],
+   "warranty": [
+    "garanti!",
+    "garanti på att vi tror på våra produkter"
+   ],
+   "returns": [
+    "öppet köp Alltid testat, alltid garanti!",
+    "öppet köp",
+    "retur- & betalningsinformation"
+   ],
+   "battery": [],
+   "condition": [
+    "rekonditionerad",
+    "skick",
+    "skick här",
+    "Skick: Bra skick - fullt testad och fungerar som ny, med synliga",
+    "begagnad",
+    "skick är de begagnade produkterna i?"
+   ],
+   "delivery": [
+    "leveranstid 30 dagars öppet köp Alltid testat, alltid garanti!",
+    "i lager",
+    "Leveranstid 1-3 arbetsdagar",
+    "Leverans-, retur- & betalningsinformation",
+    "leverans"
+   ],
+   "charger": []
+  },
+  "text": "Sveriges största E-handel för rekonditionerad IT\n1-3 arbetsdagars leveranstid 30 dagars öppet köp Alltid testat, alltid garanti!\nLogga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Bärbara LENOVO THINKPAD T14 G4\nPrevious\nBra skick\nNext\nLeverantörsbild som visar produkt av korrekt modell (vissa undantag). Ej exakt produkt.\nLENOVO THINKPAD T14 G4\nINTEL CORE I7-1355U 3.7 GHz 16 GB 480 GB SSD Svenskt 14.0\" Se alla specifikationer\nOPERATIVSYSTEM\n?\nWindows 11 Pro\n+0:-\nHÅRDDISK\n?\n480 GB SSD\n(0:-)\nTRYGGHET\n?\nVälj extra trygghet\n(0:-)\n9 499:-\ninkl. moms\nKlimatbesparing: 238 kg CO2e\nLägg i varukorg\nSamma trygghet som vid köp av nytt\n30 dagars öppet köp\nMiljösmart!\nFärre än 10 kvar i lager\nLeveranstid 1-3 arbetsdagar.\nLeverans-, retur- & betalningsinformation\nBra skick\n- Samtliga produkter har genomgått vårt testprogram\nLäs mer om skick här\nProduktinformation\nArt.nr: 11003033691\nLenovo ThinkPad T14 Gen 4 - i7-1355U, 480GB SSD, 16GB RAM i bra skick\nLenovo ThinkPad T14 Gen 4 är en beprövad affärslaptop i 14 tums format som väger från cirka 1,32 kg. Intel Core i7-1355U med tio kärnor, två prestandakärnor och åtta effektkärnor, upp till 5,0 GHz, ger snabb känsla i Office, webbläsare med många flikar och digitala möten. 16GB DDR5-minne och en snabb 480GB SSD gör att systemet startar direkt och känns följsamt genom hela arbetsdagen.\nSkärmen mäter 14\" med upplösningen 1920x1200 i WUXGA och IPS panel utan touch, med 300 nits ljusstyrka och antireflexbehandling. Formatet 16:10 ger extra höjd som märks tydligt i dokument och kalkylark. Portuppsättningen omfattar två Thunderbolt 4 med laddning och DisplayPort, en USB-A, en USB-A med Always On, HDMI 2.1 och ett nätverksuttag, så mycket kan kopplas in utan adapter.\n- Processor: Intel Core i7-1355U - tio kärnor och tolv trådar, upp till 5,0 GHz\n- RAM: 16GB DDR5 - gott om arbetsminne för multitasking\n- Lagring: 480GB SSD - snabb och tyst lagring för system och dokument\n- Skärm: 14\" WUXGA 1920x1200, matt IPS utan touch, 300 nits - extra höjd tack vare 16:10\n- Grafik: Intel Iris Xe - integrerad grafik för kontor och video\n- Anslutningar: 2x Thunderbolt 4, 2x USB-A, HDMI 2.1, RJ-45 - flexibel dockning utan adapter\n- Vikt: från cirka 1,32 kg - lätt att bära med sig dagligen\n- Skick: Bra skick - fullt testad och fungerar som ny, med synliga spår av användning\nTryggt & enkelt\nSedan 1995 har Inrego varit Sveriges största helhetsleverantör av begagnad IT. Gör som tusentals an",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/barbara/hp-elitebook-845-g11-1",
+  "checkedAt": "2026-11-30T06:46:56.422Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://shop.inrego.se/barbara/hp-elitebook-845-g11-1",
+  "title": "HP EliteBook 845 G11 Ryzen 5 Pro 16GB 240GB rekonditionerad",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "price": "11874",
+   "currency": "SEK"
+  },
+  "buyButtons": [
+   "+  Lägg till"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "11 874:-",
+   "1 249:-",
+   "1 499:-",
+   "9 999:-",
+   "8 749:-",
+   "4 999:-",
+   "8 499:-",
+   "8 124:-",
+   "7 874:-",
+   "7 624:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "TANGENTBORD"
+   ],
+   "ram": [
+    "40GB SSD, 16GB RAM i mycket bra skick",
+    "16GB RAM och snabb SSD gör modellen väl lämpad för kontorsarbete, we",
+    "MAX MINNE SOM STÖDS",
+    "SODIMM"
+   ],
+   "os": [
+    "Windows 11 Pro",
+    "Windows 10/11 från USB-sticka?"
+   ],
+   "warranty": [
+    "garanti på att vi tror på våra produkter"
+   ],
+   "returns": [
+    "öppet köp",
+    "retur- & betalningsinformation"
+   ],
+   "battery": [],
+   "condition": [
+    "skick",
+    "skick här",
+    "Skick: Mycket bra skick - fullt testad och fungerar som ny, med m",
+    "begagnad",
+    "rekonditionerad",
+    "skick är de begagnade produkterna i?"
+   ],
+   "delivery": [
+    "i lager",
+    "Leveranstid 1-3 arbetsdagar",
+    "Leverans-, retur- & betalningsinformation",
+    "leverans"
+   ],
+   "charger": [
+    "Laddare till iPhone/iPad (Lightning & 12W strömadapter)"
+   ]
+  },
+  "text": "Logga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Bärbara HP ELITEBOOK 845 G11\nPrevious\nMycket bra skick\nNext\nLeverantörsbild som visar produkt av korrekt modell (vissa undantag). Ej exakt produkt.\nHP ELITEBOOK 845 G11\nAMD RYZEN 5 PRO 8540U 3.2 GHz 16 GB 240 GB SSD Svenskt 14.0\" Se alla specifikationer\nOPERATIVSYSTEM\n?\nWindows 11 Pro\n+0:-\nHÅRDDISK\n?\n240 GB SSD\n(0:-)\nRAM\n?\n16 GB\n(0:-)\nTRYGGHET\n?\nVälj extra trygghet\n(0:-)\n11 874:-\ninkl. moms\nKlimatbesparing: 238 kg CO2e\nLägg i varukorg\nSamma trygghet som vid köp av nytt\n30 dagars öppet köp\nMiljösmart!\nFärre än 10 kvar i lager\nLeveranstid 1-3 arbetsdagar.\nLeverans-, retur- & betalningsinformation\nMycket bra skick\n- Samtliga produkter har genomgått vårt testprogram\nLäs mer om skick här\nProduktinformation\nArt.nr: 11001047581\nHP EliteBook 845 G11, Ryzen 5 Pro 8540U, 240GB SSD, 16GB RAM i mycket bra skick\nHP EliteBook 845 G11 är en modern affärslaptop med stark balans mellan prestanda, portabilitet och säkerhet. Ryzen 5 Pro 8540U, 16GB RAM och snabb SSD gör modellen väl lämpad för kontorsarbete, webbaserade system, möten och flera program samtidigt.\n14\" WUXGA IPS skärm ger mer arbetsyta än vanlig Full HD och passar bra för dokument, kalkylblad och videosamtal. HP Wolf Security och företagsanpassad konstruktion gör modellen till ett tryggt val för professionell användning.\n- Processor: AMD Ryzen 5 Pro 8540U - sex kärnor för effektivt arbete\n- RAM: 16GB - bra arbetsminne för multitasking\n- Lagring: 240GB SSD - snabb start och smidig filhantering\n- Skärm: 14\" WUXGA IPS - skarp bild med extra arbetsyta\n- Grafik: AMD Radeon 740M - integrerad grafik för kontor och media\n- Anslutningar: USB-C, USB-A, HDMI - praktiska portar för arbetsplatsen\n- Skick: Mycket bra skick - fullt testad och fungerar som ny, med minimala spår användning\nTryggt & enkelt\nSedan 1995 har Inrego varit Sveriges största helhetsleverantör av begagnad IT. Gör som tusentals andra nöjda företag och privatkunder – köp dina rekonditionerade IT-produkter från oss. Alla våra produkter genomgår omfattande tester i våra lokaler i Täby utanför Stockholm. Våra duktiga tekniker ser till att produkterna dataraderas, grundligt testas och putsas upp för att säljas med samma känsla som nytt.\nAlltid stort lager.\nAlltid snabb leverans.\nAlltid testat och rekonditionerat i Sverige\nHållbarhet\nVisste du att cirka 80% av en dators totala koldioxidutsläpp sker under tillverkningen? Och att det i produktionen",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/dell-latitude/dell-latitude-7440-29",
+  "checkedAt": "2026-11-30T06:47:05.383Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://shop.inrego.se/dell-latitude/dell-latitude-7440-29",
+  "title": "DELL LATITUDE 7440 I5-1335U 240 GB SSD 16 GB",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "price": "9374",
+   "currency": "SEK"
+  },
+  "buyButtons": [
+   "+  Lägg till"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "9 374:-",
+   "1 249:-",
+   "1 499:-",
+   "1 874:-",
+   "7 249:-",
+   "6 874:-",
+   "6 374:-",
+   "1 699:-",
+   "1 990:-",
+   "10 124:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "TANGENTBORD"
+   ],
+   "ram": [
+    "16 GB RAM och snabb SSD på 240 GB levererar den pålitlig hastighet fö",
+    "MAX MINNE SOM STÖDS"
+   ],
+   "os": [
+    "Windows 11 Pro",
+    "Windows 10/11 från USB-sticka?"
+   ],
+   "warranty": [
+    "garanti på att vi tror på våra produkter"
+   ],
+   "returns": [
+    "öppet köp",
+    "retur- & betalningsinformation"
+   ],
+   "battery": [],
+   "condition": [
+    "skick",
+    "skick här",
+    "Rekonditionerad",
+    "skick, med minimala tecken på användning och noggrant testad för",
+    "begagnad",
+    "rekonditionerad",
+    "skick är de begagnade produkterna i?"
+   ],
+   "delivery": [
+    "i lager",
+    "Leveranstid 1-3 arbetsdagar",
+    "Leverans-, retur- & betalningsinformation",
+    "leverans"
+   ],
+   "charger": [
+    "Laddare till iPhone/iPad (Lightning & 12W strömadapter)"
+   ]
+  },
+  "text": "Logga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Dell Latitude DELL LATITUDE 7440\nPrevious\nMycket bra skick\nNext\nLeverantörsbild som visar produkt av korrekt modell (vissa undantag). Ej exakt produkt.\nDELL LATITUDE 7440\nINTEL CORE I5-1335U 3.4 GHz 16 GB 240 GB SSD Svenskt 14.0\" Se alla specifikationer\nOPERATIVSYSTEM\n?\nWindows 11 Pro\n+0:-\nHÅRDDISK\n?\n240 GB SSD\n(0:-)\nTRYGGHET\n?\nVälj extra trygghet\n(0:-)\n9 374:-\ninkl. moms\nKlimatbesparing: 238 kg CO2e\nLägg i varukorg\nSamma trygghet som vid köp av nytt\n30 dagars öppet köp\nMiljösmart!\nFärre än 10 kvar i lager\nLeveranstid 1-3 arbetsdagar.\nLeverans-, retur- & betalningsinformation\nMycket bra skick\n- Samtliga produkter har genomgått vårt testprogram\nLäs mer om skick här\nProduktinformation\nArt.nr: 11002040241\nDell Latitude 7440 i mycket bra skick\nDell Latitude 7440 är en modern och kraftfull företagslaptop som kombinerar hög prestanda med smidig design. Utrustad med Intel Core i5 1335U, 16 GB RAM och snabb SSD på 240 GB levererar den pålitlig hastighet för arbete, studier och multitasking.\nDen skarpa 14\" skärmen med Full HD+ upplösning och 16:10 format ger mer arbetsyta och en behaglig visuell upplevelse. Med generösa anslutningsmöjligheter som Thunderbolt 4, USB och HDMI passar den perfekt i både kontorsmiljö och hemmakontor.\nEtt utmärkt val för dig som vill ha professionell kvalitet, hög driftsäkerhet och ett mer hållbart alternativ till nytt.\nRekonditionerad i mycket bra skick, med minimala tecken på användning och noggrant testad för att säkerställa full funktion.\nTryggt & enkelt\nSedan 1995 har Inrego varit Sveriges största helhetsleverantör av begagnad IT. Gör som tusentals andra nöjda företag och privatkunder – köp dina rekonditionerade IT-produkter från oss. Alla våra produkter genomgår omfattande tester i våra lokaler i Täby utanför Stockholm. Våra duktiga tekniker ser till att produkterna dataraderas, grundligt testas och putsas upp för att säljas med samma känsla som nytt.\nAlltid stort lager.\nAlltid snabb leverans.\nAlltid testat och rekonditionerat i Sverige\nHållbarhet\nVisste du att cirka 80% av en dators totala koldioxidutsläpp sker under tillverkningen? Och att det i produktionen används 22 kg kemikalier och 1500 liter vatten, samt genereras 1200 kg avfall?\nDå är det svårt att rättfärdiga köpet av en ny dator.\nFör dig som företagskund\nAllt du köper av oss vill vi köpa tillbaka. Vi vet att vi kan återanvända produkterna minst en gång til",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/barbara/hp-elitebook-840-g10-18",
+  "checkedAt": "2026-11-30T06:47:14.177Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://shop.inrego.se/barbara/hp-elitebook-840-g10-18",
+  "title": "HP EliteBook 840 G10 i7 16GB 480GB rekonditionerad - 14\" WUXGA",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "price": "10749",
+   "currency": "SEK"
+  },
+  "buyButtons": [
+   "+  Lägg till"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "10 749:-",
+   "3 124:-",
+   "1 499:-",
+   "1 249:-",
+   "9 124:-",
+   "12 349:-",
+   "13 749:-",
+   "8 749:-",
+   "8 374:-",
+   "8 124:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "TANGENTBORD"
+   ],
+   "ram": [
+    "80GB SSD, 16GB RAM i mycket bra skick",
+    "16 GB DDR5 finns gott om arbetsminne för multitasking, och 480 GB SSD",
+    "16GB DDR5 - gott om arbetsminne för multitasking",
+    "MAX MINNE SOM STÖDS",
+    "SODIMM"
+   ],
+   "os": [
+    "Windows 11 Pro",
+    "Windows 10/11 från USB-sticka?"
+   ],
+   "warranty": [
+    "garanti på att vi tror på våra produkter"
+   ],
+   "returns": [
+    "öppet köp",
+    "retur- & betalningsinformation"
+   ],
+   "battery": [],
+   "condition": [
+    "skick",
+    "skick här",
+    "rekonditionerad",
+    "skick, fullt testad och fungerar som ny, med minimala spår av anv",
+    "Skick: Mycket bra skick - fullt testad och fungerar som ny, med m",
+    "begagnad",
+    "skick är de begagnade produkterna i?"
+   ],
+   "delivery": [
+    "i lager",
+    "Leveranstid 1-3 arbetsdagar",
+    "Leverans-, retur- & betalningsinformation",
+    "leverans"
+   ],
+   "charger": []
+  },
+  "text": "Logga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Bärbara HP ELITEBOOK 840 G10\nPrevious\nMycket bra skick\nNext\nLeverantörsbild som visar produkt av korrekt modell (vissa undantag). Ej exakt produkt.\nHP ELITEBOOK 840 G10\nINTEL CORE I7-1355U 3.7 GHz 16 GB 480 GB SSD 14.0\" 1920 x 1080 Se alla specifikationer\nTRYGGHET\n?\nVälj extra trygghet\n(0:-)\nHÅRDDISK\n?\n480 GB SSD\n(0:-)\nOPERATIVSYSTEM\n?\nWindows 11 Pro\n+0:-\nRAM\n?\n16 GB\n(0:-)\n10 749:-\ninkl. moms\nKlimatbesparing: 238 kg CO2e\nLägg i varukorg\nSamma trygghet som vid köp av nytt\n30 dagars öppet köp\nMiljösmart!\nFärre än 10 kvar i lager\nLeveranstid 1-3 arbetsdagar.\nLeverans-, retur- & betalningsinformation\nMycket bra skick\n- Samtliga produkter har genomgått vårt testprogram\nLäs mer om skick här\nProduktinformation\nArt.nr: 11001039001\nHP EliteBook 840 G10 - i7-1355U, 480GB SSD, 16GB RAM i mycket bra skick\nHP EliteBook 840 G10 är en modern affärslaptop i aluminium med en vikt runt 1,36 kg, vilket gör den lätt att ta med mellan kontor och hemmakontor. Intel Core i7-1355U med tio kärnor, tolv trådar och turbo upp till 5,0 GHz ger god prestanda i Office, webbläsare med många flikar, mejl och videomöten. Med 16 GB DDR5 finns gott om arbetsminne för multitasking, och 480 GB SSD ger snabb start och plats för dokument och projektfiler. \nSkärmen mäter 14\" i WUXGA med upplösning 1920 x 1200, IPS panel och matt yta, och formatet 16:10 ger extra höjd som märks i dokument och kalkylblad. Anslutningarna består av två Thunderbolt 4 portar, två USB-A, HDMI och ljudingång, så dockning och extern skärm fungerar enkelt. Wi-Fi 6E och högtalare från Bang & Olufsen hör till helheten. Just denna enhet är rekonditionerad i mycket bra skick, fullt testad och fungerar som ny, med minimala spår av användning. \n- Processor: Intel Core i7-1355U - tio kärnor med turbo upp till 5,0 GHz\n- RAM: 16GB DDR5 - gott om arbetsminne för multitasking\n- Lagring: 480GB SSD - snabb och tyst lagring med plats för filer\n- Skärm: 14\" WUXGA 1920 x 1200 IPS matt - extra höjd tack vare 16:10\n- Grafik: Intel Iris Xe - klarar bildarbete och flera skärmar\n- Anslutningar: 2x Thunderbolt 4, 2x USB-A, HDMI - enkel dockning\n- Trådlöst: Wi-Fi 6E och Bluetooth - snabb och stabil uppkoppling\n- Vikt: cirka 1,36 kg i aluminiumchassi - lätt att ta med i väskan\n- Skick: Mycket bra skick - fullt testad och fungerar som ny, med minimala spår av användning\nTryggt & enkelt\nSedan 1995 har Inrego varit Sveriges största he",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/barbara/lenovo-thinkpad-x13-g4-18",
+  "checkedAt": "2026-11-30T06:47:22.703Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://shop.inrego.se/barbara/lenovo-thinkpad-x13-g4-18",
+  "title": "Lenovo ThinkPad X13 G4 i5 16GB 240GB rekonditionerad",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "price": "9374",
+   "currency": "SEK"
+  },
+  "buyButtons": [
+   "+  Lägg till"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "9 374:-",
+   "1 249:-",
+   "1 499:-",
+   "1 874:-",
+   "10 749:-",
+   "11 999:-",
+   "9 499:-",
+   "8 999:-",
+   "7 249:-",
+   "9 999:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "TANGENTBORD"
+   ],
+   "ram": [
+    "40GB SSD, 16GB RAM i mycket bra skick",
+    "16GB RAM ger smidig prestanda för dokumenthantering, webbaserade ver",
+    "40GB SSD för snabb åtkomst till program och filer"
+   ],
+   "os": [
+    "Windows 11 Pro",
+    "Windows 10/11 från USB-sticka?"
+   ],
+   "warranty": [
+    "garanti på att vi tror på våra produkter"
+   ],
+   "returns": [
+    "öppet köp",
+    "retur- & betalningsinformation"
+   ],
+   "battery": [],
+   "condition": [
+    "skick",
+    "skick här",
+    "Skick: Mycket bra skick, fullt testad och fungerar som ny, med mi",
+    "begagnad",
+    "rekonditionerad",
+    "skick är de begagnade produkterna i?"
+   ],
+   "delivery": [
+    "i lager",
+    "Leveranstid 1-3 arbetsdagar",
+    "Leverans-, retur- & betalningsinformation",
+    "leverans"
+   ],
+   "charger": []
+  },
+  "text": "Logga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Bärbara LENOVO THINKPAD X13 G4\nPrevious\nMycket bra skick\nNext\nLeverantörsbild som visar produkt av korrekt modell (vissa undantag). Ej exakt produkt.\nLENOVO THINKPAD X13 G4\nINTEL CORE I5-1335U 3.4 GHz 16 GB 240 GB SSD Svenskt 13.3\" Se alla specifikationer\nOPERATIVSYSTEM\n?\nWindows 11 Pro\n+0:-\nHÅRDDISK\n?\n240 GB SSD\n(0:-)\nTRYGGHET\n?\nVälj extra trygghet\n(0:-)\n9 374:-\ninkl. moms\nKlimatbesparing: 238 kg CO2e\nLägg i varukorg\nSamma trygghet som vid köp av nytt\n30 dagars öppet köp\nMiljösmart!\nFärre än 10 kvar i lager\nLeveranstid 1-3 arbetsdagar.\nLeverans-, retur- & betalningsinformation\nMycket bra skick\n- Samtliga produkter har genomgått vårt testprogram\nLäs mer om skick här\nProduktinformation\nArt.nr: 11003043961\nLenovo ThinkPad X13 Gen 4, i5 1335U, 240GB SSD, 16GB RAM i mycket bra skick\nLenovo ThinkPad X13 Gen 4 är en kompakt affärslaptop för kontorsarbete, studier och digitala möten. Intel Core i5 processorn med tio kärnor och 16GB RAM ger smidig prestanda för dokumenthantering, webbaserade verktyg och multitasking.\n13,3\" skärm i formatet 16:10 ger mer arbetsyta på höjden och passar bra för dokument och kalkylblad. Det lätta formatet gör modellen praktisk för arbete på olika platser. Thunderbolt 4 och HDMI ger flexibla möjligheter att ansluta skärmar och tillbehör.\n- Processor: Intel Core i5 1335U med tio kärnor för effektivt kontorsarbete\n- RAM: 16GB för smidig multitasking\n- Lagring: 240GB SSD för snabb åtkomst till program och filer\n- Skärm: 13,3\" i formatet 16:10 för en praktisk arbetsyta\n- Grafik: Intel Iris Xe för vardagligt arbete och medievisning\n- Anslutningar: Thunderbolt 4, USB och HDMI för flexibel anslutning\n- Skick: Mycket bra skick, fullt testad och fungerar som ny, med minimala spår av användning\nTryggt & enkelt\nSedan 1995 har Inrego varit Sveriges största helhetsleverantör av begagnad IT. Gör som tusentals andra nöjda företag och privatkunder – köp dina rekonditionerade IT-produkter från oss. Alla våra produkter genomgår omfattande tester i våra lokaler i Täby utanför Stockholm. Våra duktiga tekniker ser till att produkterna dataraderas, grundligt testas och putsas upp för att säljas med samma känsla som nytt.\nAlltid stort lager.\nAlltid snabb leverans.\nAlltid testat och rekonditionerat i Sverige\nHållbarhet\nVisste du att cirka 80% av en dators totala koldioxidutsläpp sker under tillverkningen? Och att det i produktionen används 22 k",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/black-month",
+  "checkedAt": "2026-11-30T06:47:31.915Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://shop.inrego.se/black-month",
+  "title": "Black month på Inrego!",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "4 849:-",
+   "6 249:-",
+   "1 049:-",
+   "2 124:-",
+   "3 999:-",
+   "5 399:-",
+   "15 000:-",
+   "2 199:-",
+   "2 874:-",
+   "2 499:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [],
+   "os": [],
+   "warranty": [],
+   "returns": [],
+   "battery": [],
+   "condition": [
+    "rekonditionerad",
+    "skick",
+    "Skick",
+    "begagnad",
+    "Rekonditionerad"
+   ],
+   "delivery": [
+    "i lager"
+   ],
+   "charger": []
+  },
+  "text": "Logga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Black Month\nBlack Friday 2026 hos Inrego!\nUpptäck massor av bra deals på rekonditionerad IT från välkända varumärken. Våra Black Friday-fynd skiljer sig från mängden eftersom vi arbetar cirkulärt fyller vi inte på lagret med nya exemplar när produkter säljer slut. Varje produkt är en del av ett befintligt sortiment och finns därför bara i begränsat antal. Hittar du något du gillar är det med andra ord läge att slå till! Fynda dina Black Friday-favoriter innan någon annan hinner före!\nKampanj\n22%\nBra skick\nHP ELITEBOOK 845 G9\n14.0\"\nAMD RYZEN 5 6600U 2.9 GHz\n16 GB\n240 GB SSD\n4 849:-\n6 249:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n51%\nBra skick\nHP PRO X360 FORTIS 11 G9\n11.6\"\nTOUCH\n4 GB\n120 GB SSD\n1 049:-\n2 124:-\nInkl. moms\nFärre än 10 kvar i lager\nPaketpris\n26%\nBra skick\nKontorspaket Dell Optiplex 3080 Micro\nAllt kablage ingår!\n24\" skärm\nINTEL CORE I5-10400T 2.00 GHz\n16 GB\n240 GB SSD\n3 999:-\n5 399:-\nInkl. moms\nFärre än 10 kvar i lager\nFilter\nÅterställ\nSkick\nMycket bra skick\nBra skick\nMärken\nApple\nHP\nLenovo\nPhilips\nSamsung\nPris\n1 049:-\n15 000:-\nInternminne\n4 GB\n8 GB\n16 GB\n64 GB\n128 GB\n256 GB\nSkärmstorlek\n11.6\"\n13.3\"\n14.0\"\n24\"\nChassi\nMICRO\nSkärmupplösning\n1366 x 768\n1920 x 1080\n1920 x 1200\nTouch-skärm\nJa\nNej\nCPU Gen\n11Th gen (2021-2023)\n12Th Gen (2022-2024)\n13Th Gen (2023-)\n14Th Gen (2024-)\nNumeriskt tangentbord\nNej\nProcessortyp\nApple M4\nApple M2 Pro\nAMD Ryzen 5\nIntel Core i3\nIntel Core i5\nIntel Core i7\nIntel Core Ultra 5\nHårddisk kapacitet\n120 GB\n240 GB\n256 GB\n480 GB\n1 TB\nAntal Nätverksportar\n1 st\nBildskärmstorlek\n34\"\nBildskärmsupplösning\n3440 x 1440\nPaneltyp\nVA\nModell\niPhone 12\niPhone 14\niPad 9th Gen 2021\niPhone 14 Pro Max\nIphone 16 Pro Max\nIPHONE SE 3RD GEN\nGalaxy A55\nVisar 34 produkter\nSortera efter:\nBästsäljare\nKundfavorit!\n23%\nBra skick\nAPPLE IPAD 10.2\" 9TH GEN (2021) WI-FI\n10.2\"\nMax 3 per kund\n64 GB\n2 199:-\n2 874:-\nInkl. moms\nFler än 10 i lager\nKampanj\n20%\nMycket bra skick\nAPPLE IPAD 10.2\" 9TH GEN (2021) WI-FI\n10.2\"\nMax 3 per kund\n64 GB\n2 499:-\n3 124:-\nInkl. moms\nFler än 10 i lager\nKampanj\n50%\nBra skick\nAPPLE IPHONE SE 3RD GEN (2022)\nMidnight\nMAX 3 PER KUND!\n64 GB\n1 249:-\n2 499:-\nInkl. moms\nFler än 10 i lager\nKampanj\n20%\nBra skick\nHP ELITEBOOK X360 830 G8\n13.3\" med touch\nKan vikas ihop som surfplatta\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n3 799:-\n4 749:-\nInkl. moms\nFler än 10 i lager\nKampanj\n20%\nBra skick\nAPPLE IPHONE 14\nMidnigh",
+  "status": "OK"
+ }
+]
