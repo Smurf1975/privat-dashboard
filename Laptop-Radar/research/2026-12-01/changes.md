@@ -1,0 +1,27 @@
+# Förändringar 2026-12-01
+
+- NEW_CANDIDATE: candidate_id=looptop-b-xps159530-i9-32-1024-rtx4060-nd, offer_id=looptop:55251454099784
+- NEW_CANDIDATE: candidate_id=looptop-b-zbookfury15g8-i7-32-1024-rtxa3000-nd, offer_id=looptop:55251449938248
+- NEW_CANDIDATE: candidate_id=looptop-b-t14g4-i7-32-512-nd, offer_id=looptop:52371850854728
+- STOCK_CHANGE: candidate_id=21u2004vmx, offer_id=inet:1978969, old=IN_STOCK, new=GONE
+- PRICE_RISE: candidate_id=d88lfea-uuw, offer_id=elgiganten:1048139, old=12490.0, new=17995.0, diff=5505.0
+- PRICE_RISE: candidate_id=np944xjg-kg5se, offer_id=elgiganten:1014157, old=14990.0, new=17990.0, diff=3000.0
+- PRICE_RISE: candidate_id=d3407ga-sf034w, offer_id=power:4213612, old=11990.0, new=14990.0, diff=3000.0
+- STOCK_CHANGE: candidate_id=lenovo-thinkpad-t14g4amd-r7pro7840u-32-512-nordic, offer_id=looptop:C/T14G4/32/512/ND, old=OUT_OF_STOCK, new=IN_STOCK
+- STOCK_CHANGE: candidate_id=lenovo-thinkpad-t14g3amd-r7pro6850u-32-512-nordic, offer_id=looptop:C/T14G3/ryzen7/32/512/ND, old=OUT_OF_STOCK, new=IN_STOCK
+- PRICE_RISE: candidate_id=hp-elitebook-640g9-i5-1245u-32-512-se, offer_id=looptop:B/640G9/i5/32/512/SWE, old=6595.0, new=6995.0, diff=400.0
+- PRICE_RISE: candidate_id=pm3406cka-ly0981xwew, offer_id=elgiganten:1055058, old=13495.0, new=14995.0, diff=1500.0
+- PRICE_RISE: candidate_id=83v60051mx, offer_id=elgiganten:1046956, old=12990.0, new=17995.0, diff=5005.0
+- PRICE_RISE: candidate_id=lenovo-thinkpad-t14-g2-i5-1135g7-32-1tb-nordic, offer_id=refurbed:21799221, old=9845.0, new=10515.0, diff=670.0
+- PRICE_DROP: candidate_id=lenovo-thinkpad-x1-yoga-g6-i7-1185g7-32-1tb-se, offer_id=refurbed:19784439, old=10659.0, new=10125.0, diff=-534.0
+- NEW_BEST_PRICE: candidate_id=lenovo-thinkpad-x1-yoga-g6-i7-1185g7-32-1tb-se, offer_id=refurbed:19784439, old=10469.0, new=10125.0
+- STOCK_CHANGE: candidate_id=hp-elite-x360-830g11-ultra5-125u-32-1024-se, offer_id=inrego:hp-elite-x360-830-g11-8, old=LIMITED, new=GONE
+- STOCK_CHANGE: candidate_id=looptop-t14-gen4-r7pro7840u-32-512-nord-battre, offer_id=looptop:B/T14G4/32/512/ND, old=OUT_OF_STOCK, new=IN_STOCK
+- PRICE_RISE: candidate_id=21t0004vmx, offer_id=elgiganten:1047390, old=10995.0, new=12995.0, diff=2000.0
+- PRICE_RISE: candidate_id=lap-l14g3-mx-a003, offer_id=power:4534136, old=6799.0, new=10499.0, diff=3700.0
+- PRICE_RISE: candidate_id=lap-l14g2-mx-a008, offer_id=power:4534130, old=5489.0, new=8499.0, diff=3010.0
+- STOCK_CHANGE: candidate_id=lap-l14g2-mx-a008, offer_id=power:4534130, old=IN_STOCK, new=OUT_OF_STOCK
+- STOCK_CHANGE: candidate_id=dell-latitude7330-i5-1245u-32-256-se-touch-looptop, offer_id=looptop:54241588445512, old=IN_STOCK, new=OUT_OF_STOCK
+- PRICE_RISE: candidate_id=b1403cva-s69121xaew, offer_id=elgiganten:1055059, old=7495.0, new=9995.0, diff=2500.0
+- PRICE_RISE: candidate_id=21v0002bmx, offer_id=lenovo-se:21V0002BMX, old=7499.0, new=12999.0, diff=5500.0
+- PRICE_RISE: candidate_id=nx-j7wed-00w, offer_id=webhallen:399456, old=7990.0, new=11990.0, diff=4000.0

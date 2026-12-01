@@ -1,0 +1,410 @@
+[
+ {
+  "url": "https://reuseit.se/sv/product/hp-elitebook-840-14-inch-g9-notebook-pc-12th-gen-intel-core-i7-1265u-32gb-1024gb-touch-win-new-battery-fair",
+  "checkedAt": "2026-12-01T06:56:05.686Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://reuseit.se/sv/product/hp-elitebook-840-14-inch-g9-notebook-pc-12th-gen-intel-core-i7-1265u-32gb-1024gb-touch-win-new-battery-fair",
+  "title": "HP EliteBook 840 G9 Touch - Nytt batteri | Reuseit",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "HP EliteBook 840 G9 Touch - Nytt batteri | Reuseit"
+  },
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [],
+   "returns": [],
+   "battery": [],
+   "condition": [],
+   "delivery": [],
+   "charger": []
+  },
+  "text": "404!\nPage not Found\nsomething went wrong!\nReload Page",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.looptop.se/products/lenovo-thinkpad-t14-gen-4?variant=52371850854728",
+  "checkedAt": "2026-12-01T06:56:13.669Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Acceptera",
+  "finalUrl": "https://www.looptop.se/products/lenovo-thinkpad-t14-gen-4?variant=52371850854728",
+  "title": "Begagnad Lenovo ThinkPad T14 Gen 4 | Looptop",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Lenovo ThinkPad T14 Gen 4",
+    "brand": "Lenovo",
+    "sku": "B/T14G4/i7/32/512/ND",
+    "offers": [
+     {
+      "price": 10395,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 10195,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9995,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9495,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 8995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9495,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 8995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 8495,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 7495,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 10295,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9695,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 7995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 6995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 7495,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9495,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9995,
+      "currency": "SEK",
+      "availability": "https://schema.org/OutOfStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 9795,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     },
+     {
+      "price": 10195,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "ogTitle": "Begagnad Lenovo ThinkPad T14 Gen 4 | Looptop",
+   "price": "9495.0"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "9 495 kr",
+   "16 000 kr",
+   "6 505 kr",
+   "13 205 kr",
+   "7 995 kr",
+   "13 405 kr",
+   "2 995 kr",
+   "15 905 kr",
+   "3 595 kr",
+   "12 505 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbordslayout",
+    "nordisk layout"
+   ],
+   "ram": [
+    "32GB RAM / 512GB SSD"
+   ],
+   "os": [
+    "Windows 11 Pro"
+   ],
+   "warranty": [
+    "garanti",
+    "garanti ingår",
+    "Garanti",
+    "Garanti och service"
+   ],
+   "returns": [
+    "Retur och ångerrätt"
+   ],
+   "battery": [],
+   "condition": [
+    "Demo",
+    "Skick",
+    "Skicka tillbaka om det inte känns rätt",
+    "Skick och klassificering"
+   ],
+   "delivery": [
+    "frakt till ombud",
+    "leverans, utan krångel",
+    "Leverans",
+    "Frakt och leverans"
+   ],
+   "charger": []
+  },
+  "text": "Hoppa till innehållet\n12 månaders garanti\nFri frakt till ombud\nTesta i 30 dagar\nLooptop.se\nKod & arbete\nStudier & vardag\nDesign & CAD\nGaming\nDemo\nAlla datorer\n0\nHem\nAlla produkter\nLenovo ThinkPad T14 Gen 4\nKod & arbete · Studier & vardag\nLenovo ThinkPad T14 Gen 4\nKraftfull, byggd för att hålla.\nLenovo ThinkPad T14 Gen 4 med Intel eller Ryzen PRO, 14 tum i 1920x1200 och 1,3 kilo. Oftast 32GB minne.\nPris\n9 495 kr\nNypris 16 000 kr\nDu sparar 6 505 kr\nVad är nypris?\nVälj tangentbordslayout\nNORD – nordisk layout\nVälj specifikation\ni7-1365U / 32GB RAM / 512GB SSD\nHittar du inte rätt konfiguration? Kontakta oss.\nSkick\n: Bättre\nFinns i annan kombination\nBättre\nBra\nFinns i annan kombination\nLätta spår av användning. Det kan finnas mindre märken eller repor på chassi och skärm. Repor på skärmen syns inte när skärmen är tänd.\nLägg i kundvagn\nÄr något inte rätt fixar vi det. 12 månaders garanti ingår.\nHos dig inom 1–3 arbetsdagar. Snabb leverans, utan krångel.\nTesta i 30 dagar. Skicka tillbaka om det inte känns rätt.\nFråga oss vad som helst. Vi kan datorerna vi säljer.\nSpecifikationer\nBeskrivning\nSkick\nGaranti\nLeverans\nSpecifikationer\nMärke Lenovo\nModell ThinkPad T14 Gen 4\nProcessor Intel i7-1365U\nRAM-minne 32GB\nLagring 512GB\nGrafikkort Intel Iris Xe Graphics\nSkärm 14\" WUXGA (1920x1200)\nOperativsystem Windows 11 Pro\nFärg Black\nWebbkamera Ja\nVikt 1,32 kg\nÅrsmodell 2023\nPassar för Kod & arbete · Studier & vardag\nLiknande datorer\nFler datorer för kod & arbete\nDu sparar upp till 13 205 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2024\nLenovo ThinkPad T14 Gen 5\nKod & arbete · Studier & vardag\nPris\nFrån 7 995 kr\nDu sparar upp till 13 405 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2020\nLenovo ThinkPad T14s Gen 1\nKod & arbete · Studier & vardag\nPris\nFrån 2 995 kr\nDu sparar upp till 15 905 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2021\nLenovo ThinkPad T14s Gen 2\nKod & arbete · Studier & vardag\nPris\nFrån 3 595 kr\nDu sparar upp till 12 505 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2022\nLenovo ThinkPad T14 Gen 3\nKod & arbete · Studier & vardag\nPris\nFrån 5 495 kr\nDu kan fortfarande köpa helt nytt. Vi tycker bara inte att du behöver det.\nFråga oss vad som helst\ninfo@looptop.se\nKontaktformulär\nHandla\nKod & arbete\nStudier & vardag\nDesign & CAD\nGaming\nDemodatorer\nAlla bärbara datorer\nStationära datorer\nKundservice\nKontakta oss\nVanliga frågor\nFrakt och leverans\nRetur och ångerrätt\nGaranti och service\nSkick och klassificering\nOm Looptop\nVilka är vi?\nSå testar vi\nOmdömen på Trustpilot\nNyhetsbrev\nNya datorer och nyheter, ett par gånger i månaden.\nDin e-postadress\nPrenumerera\nCirkulär IT AB, org.nr 559372-9915, momsreg.nr SE559372991501\n© 2026 Looptop.se\nKöpvillkor\nIntegritetspolicy\nCookie-inställningar\nVi accepterar\nLand/region\nSverige (SEK kr)",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.looptop.se/products/dell-xps-15-9530?variant=55251454099784",
+  "checkedAt": "2026-12-01T06:56:20.921Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.looptop.se/products/dell-xps-15-9530?variant=55251454099784",
+  "title": "Begagnad Dell XPS 15 9530 | Looptop",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Dell XPS 15 9530",
+    "brand": "Dell",
+    "sku": "B/XPS159530/i9/32/1024/RTX4060/ND",
+    "offers": [
+     {
+      "price": 13995,
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/RefurbishedCondition",
+      "seller": "Looptop.se"
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "ogTitle": "Begagnad Dell XPS 15 9530 | Looptop",
+   "price": "13995.0"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "13 995 kr",
+   "15 905 kr",
+   "3 595 kr",
+   "12 405 kr",
+   "8 905 kr",
+   "4 895 kr",
+   "5 005 kr",
+   "2 995 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbordslayout",
+    "nordisk layout"
+   ],
+   "ram": [
+    "32GB RAM, 1TB SSD, RTX 4060 och 15,6 tum OLED-pekskärm i 3456x2160",
+    "32GB RAM / 1024GB SSD / Touch / RTX 4060"
+   ],
+   "os": [
+    "Windows 11 Pro"
+   ],
+   "warranty": [
+    "garanti",
+    "garanti ingår",
+    "Garanti",
+    "Garanti och service"
+   ],
+   "returns": [
+    "Retur och ångerrätt"
+   ],
+   "battery": [],
+   "condition": [
+    "Demo",
+    "Skick",
+    "Skicka tillbaka om det inte känns rätt",
+    "Skick och klassificering"
+   ],
+   "delivery": [
+    "frakt till ombud",
+    "leverans, utan krångel",
+    "Leverans",
+    "Frakt och leverans"
+   ],
+   "charger": []
+  },
+  "text": "Hoppa till innehållet\n12 månaders garanti\nFri frakt till ombud\nTesta i 30 dagar\nLooptop.se\nKod & arbete\nStudier & vardag\nDesign & CAD\nGaming\nDemo\nAlla datorer\n0\nHem\nAlla produkter\nDell XPS 15 9530\nKod & arbete · Gaming\nDell XPS 15 9530\nExtra prestanda, dedikerat grafikkort.\nDell XPS 15 9530 med i9-13900H, 32GB RAM, 1TB SSD, RTX 4060 och 15,6 tum OLED-pekskärm i 3456x2160.\nPris\n13 995 kr\nVälj tangentbordslayout\nNORD – nordisk layout\nVälj specifikation\ni9-13900H / 32GB RAM / 1024GB SSD / Touch / RTX 4060\nHittar du inte rätt konfiguration? Kontakta oss.\nSkick\n: Bättre\nBättre\nLätta spår av användning. Det kan finnas mindre märken eller repor på chassi och skärm. Repor på skärmen syns inte när skärmen är tänd.\nLägg i kundvagn\nÄr något inte rätt fixar vi det. 12 månaders garanti ingår.\nHos dig inom 1–3 arbetsdagar. Snabb leverans, utan krångel.\nTesta i 30 dagar. Skicka tillbaka om det inte känns rätt.\nFråga oss vad som helst. Vi kan datorerna vi säljer.\nSpecifikationer\nBeskrivning\nSkick\nGaranti\nLeverans\nSpecifikationer\nMärke Dell\nModell XPS 15 9530\nProcessor Intel i9-13900H\nRAM-minne 32GB\nLagring 1024GB\nGrafikkort Nvidia RTX 4060 8GB\nSkärm 15,6\" 3.5K OLED (3456x2160) Touch\nOperativsystem Windows 11 Pro\nFärg Silver\nWebbkamera Ja\nVikt 1,9 kg\nÅrsmodell 2023\nPassar för Kod & arbete · Gaming\nLiknande datorer\nFler datorer för kod & arbete\nDu sparar upp till 15 905 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2021\nLenovo ThinkPad T14s Gen 2\nKod & arbete · Studier & vardag\nPris\nFrån 3 595 kr\nDu sparar upp till 12 405 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2021\nHP EliteBook 840 G8\nStudier & vardag\nPris\nFrån 3 595 kr\nDu sparar upp till 8 905 kr\nSkärmstorlek:\n15.6\"\nÅrsmodell:\n2021\nHP EliteBook 850 G8 (i5)\nStudier & vardag\nPris\nFrån 4 895 kr\nDu sparar upp till 5 005 kr\nSkärmstorlek:\n14\"\nÅrsmodell:\n2022\nHP ProBook 440 G8\nStudier & vardag\nPris\nFrån 2 995 kr\nDu kan fortfarande köpa helt nytt. Vi tycker bara inte att du behöver det.\nFråga oss vad som helst\ninfo@looptop.se\nKontaktformulär\nHandla\nKod & arbete\nStudier & vardag\nDesign & CAD\nGaming\nDemodatorer\nAlla bärbara datorer\nStationära datorer\nKundservice\nKontakta oss\nVanliga frågor\nFrakt och leverans\nRetur och ångerrätt\nGaranti och service\nSkick och klassificering\nOm Looptop\nVilka är vi?\nSå testar vi\nOmdömen på Trustpilot\nNyhetsbrev\nNya datorer och nyheter, ett par gånger i månaden.\nDin e-postadress\nPrenumerera\nCirkulär IT AB, org.nr 559372-9915, momsreg.nr SE559372991501\n© 2026 Looptop.se\nKöpvillkor\nIntegritetspolicy\nCookie-inställningar\nVi accepterar\nLand/region\nSverige (SEK kr)",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439",
+  "checkedAt": "2026-12-01T06:56:27.737Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.refurbed.se/p/lenovo-tp-x1-yoga-g6-i7-1185g7/442130/?offer=19784439",
+  "title": "Lenovo ThinkPad X1 Yoga G6 Intel Core i7-1185G7 32.0 GB 1000 GB 14.0 \" grå SE (Svensk) – refurbed",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Lenovo ThinkPad X1 Yoga G6 | i7-1185G7 | 14\"",
+    "brand": "Lenovo",
+    "offers": []
+   }
+  ],
+  "meta": {
+   "ogTitle": "Lenovo ThinkPad X1 Yoga G6 Intel Core i7-1185G7 32.0 GB 1000 GB 14.0 \" grå SE (Svensk) – refurbed"
+  },
+  "buyButtons": [
+   "Lägg till i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "1 100 kr",
+   "3 534 kr",
+   "4 794 kr",
+   "10 125 kr",
+   "22 740,33 kr",
+   "8 175 kr",
+   "8 845 kr",
+   "5 649 kr",
+   "3 929 kr",
+   "4 155 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord | Win 11 Pro | SE",
+    "Tangentbordslayout",
+    "Nordisk (QWERTY)"
+   ],
+   "ram": [],
+   "os": [],
+   "warranty": [
+    "garanti från leverantören:",
+    "garanti (Vad är försäkrat?)",
+    "garanti",
+    "garanti med refurbed och kan alltid testa din produkt gratis i 30 dagar",
+    "Garantivillkor"
+   ],
+   "returns": [
+    "retur-garanti",
+    "Returer"
+   ],
+   "battery": [
+    "batteri"
+   ],
+   "condition": [
+    "skick",
+    "rekonditionerad",
+    "REKONDITIONERAD"
+   ],
+   "delivery": [
+    "I lager",
+    "Frakt inkluderad: Tors, 3 Dec",
+    "leverans: furbify s"
+   ],
+   "charger": []
+  },
+  "text": "Cookies inställningar\nVåra produkter och cookies har något gemensamt: båda återanvänds. Genom att återanvända cookies kan vi förse dig med optimerat innehåll som är relevant för dig. För att det ska fungera korrekt och för att kunna anpassa innehåll och reklam åt dig så måste vi analysera ditt surfbeteende – med första och tredje part cookies. Självklart bara med ditt samtycke. Du kan ändra dina cookie-inställningar när som helst. Läs vår integritetspolicy. Läs databehandlarens cookiepolicy.\nBegränsad användning\nCOOKIE-INSTÄLLNINGAR\nACCEPTERA ALLA COOKIES\nOm oss\nSälj\nHjälp\nAlla kategorier\n🧨 Cyber Week\nMobiltelefoner\nBärbara datorer\nSurfplattor\nSmartklockor\nTillbehör\niPhones\nHörlurar\nSamsung\niPads\nMacBooks\niPhone 15\niPhone 14\niPhone 17\n🧨 Spara 8% EXTRA på alla bärbara datorer och surfplattor med koden LAPTAB8 - Villkor\nHem\nProdukter\nLaptops\nLenovo Bärbara datorer\nAndra modeller\nOmdömen\nProduktdetaljer\nFAQs\nJämför\nTill Toppen\nLenovo ThinkPad X1 Yoga G6 | i7-1185G7 | 14-tum\n32 GB | 1 TB SSD | WUXGA | Stylus | Touch | Bakgrundsbelyst tangentbord | Win 11 Pro | SE\n(4,7/5)\nBilden är endast för illustrationssyfte\nVälj utseende\n(Info)\nNyskick\nBra skick\n-710 kr\nNyskick\nRAM-minne\n32.0 GB\n32.0 GB\nTillgänglig i andra konfigurationer\n16.0 GB\n-210 kr\nMinne\n1000 GB\n128 GB\n-1 100 kr\n256 GB\n-740 kr\n512 GB\n-926 kr\n1000 GB\n2000 GB\n+3 534 kr\n4000 GB\n+4 794 kr\nTangentbordslayout\nSvensk (QWERTY)\nBelgisk (AZERTY)\nBulgariska (Phonetic)\nEstniska (QWERTY)\nFinska (QWERTY)\nFransk (AZERTY)\nItaliensk (QWERTY)\nKroatiska (QWERTZ)\nLettiska (QWERTY)\nLitauiska (QWERTY)\nNederländsk (QWERTY)\nPolska (QWERTY)\nPortugisisk (QWERTY)\nSlovakiska (QWERTZ)\nSlovenska (QWERTZ)\nSpansk (QWERTY)\nSvensk (QWERTY)\nTjeckiska (QWERTZ)\nTysk (QWERTZ)\nUK-engelska (QWERTY)\nTillgänglig i andra konfigurationer\nNordisk (QWERTY)\n-920 kr\nUS-engelska (QWERTY)\nVälj batteri\n(Info)\nOptimalt\nNytt\n+860 kr\nOptimalt\nInkluderad garanti från leverantören:\n12 månader\nFörlängd garanti (Vad är försäkrat?)\nförläng med 30 månader\n42 månader försäkrad (12 + 30)\n+419,99 kr\nförläng med 36 månader\n48 månader försäkrad (12 + 36)\n+759,99 kr\n10 125 kr\n22 740,33 kr (-55%)\nI lager\nJämför konfigurationer\nFrakt inkluderad: Tors, 3 Dec. - Mån, 7 Dec.\n30-dagars gratis retur-garanti\ninkl.:\nströmadapter, Stylus\nLägg till i kundvagn\nBeställ nu - betala senare\nYtterligare tjänster\nExpress utcheckning\nBetala senare med \nFungerar som ny\n30 dagar pengarna tillbaka\nMinst 12 månaders garanti\nFlera betalningsmetoder\nMer hållbart\nFörsäljning & leverans: furbify s.r.o. | Fler erbjudanden\nLevereras från: Slovakien\nSäker betalning\nJämför föreslagna konfigurationer\ngrå\n32.0 GB\n1000 GB\nSE (QWERTY)\nNyskick\n10 125 kr\ngrå\n16.0 GB\n128 GB\nET (QWERTY)\nBra skick\n8 175 kr\nLägsta pris\ngrå\n32.0 GB\n1000 GB\nDE (QWERTZ)\nBra skick\n8 845 kr\nPrisvärt val\ngrå\n32.0 GB\n1000 GB\nFR (AZERTY)\nBra skick\n8 845 kr\nPrisvärt val\nFunktioner\nSpecifikationer\nPerfekt för proffs som kräver kraft och flexibilitet\nKraftfull laptop med pekskärm och snabb processor för smidig produktivit",
+  "status": "OK"
+ }
+]
