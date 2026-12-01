@@ -1,0 +1,1521 @@
+[
+ {
+  "url": "https://www.elgiganten.se/outlet/outlet-datorer-kontor/outlet-laptop",
+  "checkedAt": "2026-12-01T06:46:54.137Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Acceptera alla",
+  "finalUrl": "https://www.elgiganten.se/outlet/outlet-datorer-kontor/outlet-laptop",
+  "title": "Outlet - Laptop - Elgiganten",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Outlet - Laptop"
+  },
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [
+   "Ej i lager"
+  ],
+  "priceTexts": [
+   "12 368 kr",
+   "16 490 kr",
+   "10 115 kr",
+   "13 487 kr",
+   "46 653 kr",
+   "60 990 kr",
+   "22 392 kr",
+   "27 990 kr",
+   "13 992 kr",
+   "17 490 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [
+    "16 GB DDR5 RAM, 512 GB SSD",
+    "16 GB LPDDR5X RAM, 512 GB M",
+    "64GB DDR5 RAM, 2TB M",
+    "16 GB LPDDR5X RAM, 1TB M",
+    "8 GB DDR5 RAM, 512 GB SSD",
+    "8GB LPDDR4X RAM, 128GB eMMC",
+    "16GB LPDDR5X RAM, 512GB M",
+    "16GB LPDDR5X RAM; 512GB SSD",
+    "32GB LPDDR5X RAM; 1024GB SSD",
+    "4GB LPDDR4X RAM, 128GB eMMC\"",
+    "16GB LPDDR5X RAM, 512GB SSD",
+    "8 GB DDR4 RAM, 512 GB M"
+   ],
+   "os": [],
+   "warranty": [
+    "garanti och öppet köp som en ny vara - så att du alltid kan känna dig trygg med ditt in"
+   ],
+   "returns": [
+    "öppet köp som en ny vara - så att du alltid kan känna dig trygg med d",
+    "öppet köp för klubbmedlemmar"
+   ],
+   "battery": [
+    "Batterityp"
+   ],
+   "condition": [
+    "Fyndvara",
+    "skick",
+    "Outlet",
+    "OUTLET",
+    "skick - originalförpackning saknas",
+    "skick - i originalförpackning",
+    "skick – Mindre spår av användning",
+    "skick – Tydliga spår av användning",
+    "skick – Synliga skador, fullt funktionell"
+   ],
+   "delivery": [
+    "i lager - inte i lager)",
+    "I lager online | Finns i lager i 1 butik(er)",
+    "I lager online | Finns i lager i 2 butik(er)",
+    "I lager online | Finns i lager i 3 butik(er)",
+    "I lager online | Finns i lager i 5 butik(er)",
+    "I lager online | Finns i lager i 4 butik(er)",
+    "I lager online | Finns i lager i 9 butik(er)",
+    "I lager online | Finns i lager i 6 butik(er)",
+    "i lager online | Finns i lager i 1 butik(er)",
+    "I lager online | Finns i lager i 10 butik(er)",
+    "leverans",
+    "Leverans- och installationsavtal"
+   ],
+   "charger": [
+    "LADDARE INGÅR"
+   ]
+  },
+  "text": "Hoppa över navigation\nKundtjänst\nPrivatkundFöretagskund\nMina Favoriter\nMeny\nHitta butik\nLogga in\nKundvagn\nHoppa över filter\nFILTER\nVarumärke\nProdukttyp\nPris\nPris\nPris - Minsta värde\nPris - Maximalt värde\nModellnamn\nFyndvarans skick\nFärg\nFärg\n \nSvart\n21\n \nBlå\n17\n \nGrå\n16\n \nSilver\n13\nTyp av processor\nGrafikkortsmodell\nSkärmstorlek (tum)\nSkärmstorlek (tum)\nSkärmstorlek (tum) - Minsta värde\nSkärmstorlek (tum) - Maximalt värde\nSerie\nMaximal upplösning\nInternminne RAM (GB)\nInternminne RAM (GB)\nInternminne RAM (GB) - Minsta värde\nInternminne RAM (GB) - Maximalt värde\nLeverantörens EcoVadis Score\nLeverantörens EcoVadis Score\n \nGold\n29\n \nPlatinum\n25\n \nSilver\n3\nBredd (cm)\nBredd (cm)\nBredd (cm) - Minsta värde\nBredd (cm) - Maximalt värde\nOperativsystem (version)\nIntroduktionsår\nGrafikkort (serie)\nTyp av operativsystem\nSkärmupplösning\nHöjd (cm)\nHöjd (cm)\nHöjd (cm) - Minsta värde\nHöjd (cm) - Maximalt värde\nPekskärm\nRefresh rate (Hz)\nRefresh rate (Hz)\nRefresh rate (Hz) - Minsta värde\nRefresh rate (Hz) - Maximalt värde\nTillverkare CPU\nDjup (cm)\nDjup (cm)\nDjup (cm) - Minsta värde\nDjup (cm) - Maximalt värde\nTotal lagringskapacitet (GB)\nTotal lagringskapacitet (GB)\nTotal lagringskapacitet (GB) - Minsta värde\nTotal lagringskapacitet (GB) - Maximalt värde\nAnpassad för spel/gaming\nVikt (kg)\nVikt (kg)\nVikt (kg) - Minsta värde\nVikt (kg) - Maximalt värde\nAnpassad till\nSkärmteknik\nGrafikkortstillverkare (GPU)\nUSB-C Power Delivery\nModellnummer\nHDR (High Dynamic Range)\nHuvudmärke (GPU)\nWi-Fi-standard\nChipset\nNPU\nMinneshastighet (MT/s)\nMinneshastighet (MT/s)\nMinneshastighet (MT/s) - Minsta värde\nMinneshastighet (MT/s) - Maximalt värde\nBluetooth\nMikrofon\nBatterityp\nBakbelyst tangentbord\nFjärrkontroll\nTyp av glas\nPort för minneskort\nVideoinspelning (upplösning)\nArkitektur grafikkort\nTyp av lagring\nSkärmteknologi för spel/gaming\nThunderbolt\nIntel Evo-plattform\nAspect ratio\nProcessorgeneration\nRAM-ingångar (antal)\nRAM-ingångar (antal)\nRAM-ingångar (antal) - Minsta värde\nRAM-ingångar (antal) - Maximalt värde\nCopilot+ PC\nNPU TOPS\nLaddningsenhet medföljer\nOutlet\nOutlet Datorer & Kontor - Elektronik till fyndpris!\nOutlet - Laptop\nOutlet - Laptop\nÄr du ute efter en bärbar dator (laptop) till ett riktigt fyndpris? Då har du kommit rätt! Produkterna vi säljer på Elgiganten Outlet kan antingen vara återköp eller tidigare visningsexemplar. Samtliga Outlet-produkter är noggrant kontrollerade och har samma villkor för garanti och öppet köp som en ny vara - så att du alltid kan känna dig trygg med ditt inköp.\n \n...Läs mer\nOUTLET - LAPTOP\nOUTLET - STATIONÄR DATOR\nOUTLET - DATORSKÄRM\nOUTLET - NÄTVERK & SKRIVARE\nOUTLET - DATORTILLBEHÖR\nOUTLET - ÖVRIGT INOM DATORER & KONTOR\nAlla resultat\nFILTER\n \nVisa endast produkter i närheten av\n(Välj butik)\nSORTERA EFTER\nMest relevant\nPris (låg till hög)\nPris (hög till låg)\nWebblager (i lager - inte i lager)\nKundbetyg (fallande)\nLADDARE INGÅR\nAsus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ 5 210H processor\nNVIDIA GeForce RTX 4050\n16 GB DDR5 RAM, 512 GB SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n12 368.-\nPris 12 368 kr\nNy produkt 16490.-\nNy produkt 16 490 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n954665\nLenovo Yoga Slim 7x 14Q8X9 Snap-10C/16GB/512/OLED 14.5\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nSnapdragon X Plus X1P-64-100\n14.5\" 3K 90Hz OLED-skärm\n16 GB LPDDR5X RAM, 512 GB M.2 SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n10 115.-\nPris 10 115 kr\nNy produkt 13487.-\nNy produkt 13 487 kr\nI lager online | Finns i lager i 2 butik(er)\nJämför\n982196\nLADDARE INGÅR\nAsus ROG Zephyrus Duo 16 R9-7HX/64/2048/4090 16\" bärbar dator gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen 9 7945HX processor\n16\" WQXGA 240Hz huvudskärm\n64GB DDR5 RAM, 2TB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n46 653.-\nPris 46 653 kr\nNy produkt 60990.-\nNy produkt 60 990 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n841683\nLADDARE INGÅR\nHP OMEN 14 U-7 255H/16/1TB/RTX5060 14\" bärbar dator gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ Ultra 7 255H processor\nNvidia GeForce RTX 5060 grafik\n16 GB LPDDR5X RAM, 1TB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n22 392.-\nPris 22 392 kr\nNy produkt 27990.-\nNy produkt 27 990 kr\nI lager online | Finns i lager i 2 butik(er)\nJämför\n998162\nLADDARE INGÅR\nHP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 5 240 processor\nNVIDIA GeForce RTX 5050\n8 GB DDR5 RAM, 512 GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 992.-\nPris 13 992 kr\nNy produkt 17490.-\nNy produkt 17 490 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n993639\nAcer Chromebook 314 Cel/8/128GB 14\" bärbar dator NX.J3AED.003\nDenna produkt har ännu inte blivit bedömd.\n0\n14\" FullHD TN-skärm\nIntel Celeron N4500-processor\n8GB LPDDR4X RAM, 128GB eMMC\nNyskick - originalförpackning saknas\nOUTLET PRIS\n3 299.-\nPris 3 299 kr\nNy produkt 5499.-\nNy produkt 5 499 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n955285\nLenovo Yoga Slim 7 AI 7-350/16GB/512/OLED 14\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ AI 7 350-processor\n14\" OLED WUXGA-skärm\n16GB LPDDR5X RAM, 512GB M.2 SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n11 246.-\nPris 11 246 kr\nNy produkt 14995.-\nNy produkt 14 995 kr\nI lager online | Finns i lager i 2 butik(er)\nJämför\n954620\nLADDARE INGÅR\nAsus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ 5 210H processor\nNVIDIA GeForce RTX 4050\n16 GB DDR5 RAM, 512 GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 192.-\nPris 13 192 kr\nNy produkt 16490.-\nNy produkt 16 490 kr\nI lager online | Finns i lager i 5 butik(er)\nJämför\n948569\nHP OmniBook 5 14 Snapdragon X Plus/16/512/OLED 14\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nSnapdragon® X Plus 8-core processor\n14\" 2K OLED-skärm\n16GB LPDDR5X RAM; 512GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n8 790.-\nPris 8 790 kr\nNy produkt 10987.-\nNy produkt 10 987 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n945837\nAcer Chromebook 314 Cel/8/128GB 14\" bärbar dator NX.J3AED.003\nDenna produkt har ännu inte blivit bedömd.\n0\n14\" FullHD TN-skärm\nIntel Celeron N4500-processor\n8GB LPDDR4X RAM, 128GB eMMC\nNyskick - i originalförpackning\nOUTLET PRIS\n3 574.-\nPris 3 574 kr\nNy produkt 5499.-\nNy produkt 5 499 kr\nI lager online | Finns i lager i 4 butik(er)\nJämför\n945359\nOutlet - Gaming laptop\nFynda gaming laptop hos Elgiganten Outlet.\nLäs mer\nHP OmniBook 5 14 Snap-8C/32/1024/OLED 14\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nSnapdragon X Plus X1P-42-100\n14\" 2K OLED-skärm\n32GB LPDDR5X RAM; 1024GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n11 190.-\nPris 11 190 kr\nNy produkt 13987.-\nNy produkt 13 987 kr\nI lager online | Finns i lager i 5 butik(er)\nJämför\n944738\nOUTLET-911983-B03\nDenna produkt har ännu inte blivit bedömd.\n0\nBra skick – Mindre spår av användning\nOUTLET PRIS\n9 090.-\nPris 9 090 kr\nNy produkt 12986.-\nNy produkt 12 986 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n942372\nAcer Chromebook 314 Cel/4/128GB 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\n14\" FullHD TN-skärm\nIntel Celeron N4500-processor\n\"4GB LPDDR4X RAM, 128GB eMMC\"\nNyskick - i originalförpackning\nOUTLET PRIS\n1 944.-\nPris 1 944 kr\nNy produkt 2990.-\nNy produkt 2 990 kr\nI lager online | Finns i lager i 9 butik(er)\nJämför\n936786\nOUTLET-911983-B01\nDenna produkt har ännu inte blivit bedömd.\n0\nNyskick - i originalförpackning\nOUTLET PRIS\n10 389.-\nPris 10 389 kr\nNy produkt 12986.-\nNy produkt 12 986 kr\nI lager online | Finns i lager i 6 butik(er)\nJämför\n933753\nLenovo Yoga Slim 7 AI 7-350/16GB/512/OLED 14\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ AI 7 350-processor\n14\" OLED WUXGA-skärm\n16GB LPDDR5X RAM, 512GB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n11 996.-\nPris 11 996 kr\nNy produkt 14995.-\nNy produkt 14 995 kr\nI lager online | Finns i lager i 5 butik(er)\nJämför\n928774\nMicrosoft Surface Laptop 10Core/16/512GB 13.8\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nSnapdragon X Plus, Copilot+ PC\n13.8\" IPS 120Hz pekskärm\n16GB LPDDR5X RAM, 512GB SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n9 902.-\nPris 9 902 kr\nNy produkt 12377.-\nNy produkt 12 377 kr\nI lager online | Finns i lager i 4 butik(er)\nJämför\n891735\nSamsung Galaxy Book4 Pro 14\" bärbar dator U7-155H/16/512\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ Ultra7-155H processor\n14\" WQXGA+ OLED-pekskärm\n16GB LPDDR5X RAM, 512GB M.2 SSD\nAnvänt skick – Tydliga spår av användning\nOUTLET PRIS\n10 521.-\nPris 10 521 kr\nNy produkt 16186.-\nNy produkt 16 186 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n884400\nMSI Modern 14 i5-13/8/512 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5-1335Uprocessor\n14\" FullHD IPS-skärm\n8 GB DDR4 RAM, 512 GB M.2 SSD\nAnvänt skick – Synliga skador, fullt funktionell\nOUTLET PRIS\n5 344.-\nPris 5 344 kr\nNy produkt 9896.-\nNy produkt 9 896 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n880769\nMSI Modern 14 i5-13/8/512 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5-1335Uprocessor\n14\" FullHD IPS-skärm\n8 GB DDR4 RAM, 512 GB M.2 SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n7 125.-\nPris 7 125 kr\nNy produkt 9896.-\nNy produkt 9 896 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n869155\nMSI Modern 14 i5-13/8/512 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5-1335Uprocessor\n14\" FullHD IPS-skärm\n8 GB DDR4 RAM, 512 GB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n7 570.-\nPris 7 570 kr\nNy produkt 9896.-\nNy produkt 9 896 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n841787\nOutlet - Apple MacBook laptops\nPassa på att fynda Apple MacBooks till fyndpriser!\nLäs mer\nMicrosoft Surface Laptop 10Core/16/512GB 13.8\" Copilot+ PC\nDenna produkt har ännu inte blivit bedömd.\n0\nSnapdragon X Plus, Copilot+ PC\n13.8\" IPS 120Hz pekskärm\n16GB LPDDR5X RAM, 512GB SSD\nBra skick – Mindre spår av användning\nOUTLET PRIS\n9 283.-\nPris 9 283 kr\nNy produkt 12377.-\nNy produkt 12 377 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n821553\nLenovo Chromebook Plus IdeaPad Slim 3 i3/8/128 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i3-N305-processor\n14\" Full HD IPS-skärm\n8 GB DDR5 RAM, 128 GB eMMC\nNyskick - i originalförpackning\nOUTLET PRIS\n2 594.-\nPris 2 594 kr\nNy produkt 3990.-\nNy produkt 3 990 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n807857\nHP Envy X360 R5-8640HS/16/512GB 2-i-1 bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 5 8640HS processor\n14\" WUXGA IPS-pekskärm\n16GB LPDDR5 RAM, 512GB SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n10 496.-\nPris 10 496 kr\nNy produkt 13995.-\nNy produkt 13 995 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n803391\nHP Envy X360 R5-8640HS/16/512GB 2-i-1 bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 5 8640HS processor\n14\" WUXGA IPS-pekskärm\n16GB LPDDR5 RAM, 512GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n11 196.-\nPris 11 196 kr\nNy produkt 13995.-\nNy produkt 13 995 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n798923\nAsus VivoBook S 14 S433 i5/8/256 14\" bärbar dator (light grey)\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5-1135G7 processor\n14\" FHD IPS-skärm\n8 GB DDR4 RAM, 256 GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n4 969.-\nPris 4 969 kr\nNy produkt 6496.-\nNy produkt 6 496 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n377007\nAsus Vivobook M1605 R5-150/16/512/IPS 16\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen 5-150-processor\n16\" WUXGA OLED-skärm\n16GB DDR5 RAM, 512GB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n9 596.-\nPris 9 596 kr\nNy produkt 11995.-\nNy produkt 11 995 kr\nI lager online | ",
+  "links": [
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-gaming-v16-core5-210h16512rtx4050-16-barbar-dator-for-gaming/954665",
+    "text": "Asus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-yoga-slim-7x-14q8x9-snap-10c16gb512oled-145-copilot-pc/982196",
+    "text": "Lenovo Yoga Slim 7x 14Q8X9 Snap-10C/16GB/512/OLED 14.5\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-rog-zephyrus-duo-16-r9-7hx6420484090-16-barbar-dator-gaming/841683",
+    "text": "Asus ROG Zephyrus Duo 16 R9-7HX/64/2048/4090 16\" bärbar dator gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omen-14-u-7-255h161tbrtx5060-14-barbar-dator-gaming/998162",
+    "text": "HP OMEN 14 U-7 255H/16/1TB/RTX5060 14\" bärbar dator gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-15-r5-24085125050-156-barbar-dator-for-gaming/993639",
+    "text": "HP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel8128gb-14-barbar-dator-nxj3aed003/955285",
+    "text": "Acer Chromebook 314 Cel/8/128GB 14\" bärbar dator NX.J3AED.003"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-yoga-slim-7-ai-7-35016gb512oled-14-copilot-pc/954620",
+    "text": "Lenovo Yoga Slim 7 AI 7-350/16GB/512/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-gaming-v16-core5-210h16512rtx4050-16-barbar-dator-for-gaming/948569",
+    "text": "Asus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-5-14-snapdragon-x-plus16512oled-14-copilot-pc/945837",
+    "text": "HP OmniBook 5 14 Snapdragon X Plus/16/512/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel8128gb-14-barbar-dator-nxj3aed003/945359",
+    "text": "Acer Chromebook 314 Cel/8/128GB 14\" bärbar dator NX.J3AED.003"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-5-14-snap-8c321024oled-14-copilot-pc/944738",
+    "text": "HP OmniBook 5 14 Snap-8C/32/1024/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/outlet-911983-b03/942372",
+    "text": "OUTLET-911983-B03"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel4128gb-14-barbar-dator/936786",
+    "text": "Acer Chromebook 314 Cel/4/128GB 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/outlet-911983-b01/933753",
+    "text": "OUTLET-911983-B01"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-yoga-slim-7-ai-7-35016gb512oled-14-copilot-pc/928774",
+    "text": "Lenovo Yoga Slim 7 AI 7-350/16GB/512/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/microsoft-surface-laptop-10core16512gb-138-copilot-pc/891735",
+    "text": "Microsoft Surface Laptop 10Core/16/512GB 13.8\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/samsung-galaxy-book4-pro-14-barbar-dator-u7-155h16512/884400",
+    "text": "Samsung Galaxy Book4 Pro 14\" bärbar dator U7-155H/16/512"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/msi-modern-14-i5-138512-14-barbar-dator/880769",
+    "text": "MSI Modern 14 i5-13/8/512 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/msi-modern-14-i5-138512-14-barbar-dator/869155",
+    "text": "MSI Modern 14 i5-13/8/512 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/msi-modern-14-i5-138512-14-barbar-dator/841787",
+    "text": "MSI Modern 14 i5-13/8/512 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/microsoft-surface-laptop-10core16512gb-138-copilot-pc/821553",
+    "text": "Microsoft Surface Laptop 10Core/16/512GB 13.8\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-chromebook-plus-ideapad-slim-3-i38128-14-barbar-dator/807857",
+    "text": "Lenovo Chromebook Plus IdeaPad Slim 3 i3/8/128 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-envy-x360-r5-8640hs16512gb-2-i-1-barbar-dator/803391",
+    "text": "HP Envy X360 R5-8640HS/16/512GB 2-i-1 bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-envy-x360-r5-8640hs16512gb-2-i-1-barbar-dator/798923",
+    "text": "HP Envy X360 R5-8640HS/16/512GB 2-i-1 bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-vivobook-s-14-s433-i58256-14-barbar-dator-light-grey/377007",
+    "text": "Asus VivoBook S 14 S433 i5/8/256 14\" bärbar dator (light grey)"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-vivobook-m1605-r5-15016512ips-16-barbar-dator/1184662",
+    "text": "Asus Vivobook M1605 R5-150/16/512/IPS 16\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-expertbook-p3-r5-16512-14-barbar-dator/1184395",
+    "text": "Asus ExpertBook P3 R5 16/512 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-x-flip-ng-16-ai-u7-35532512oled-copilot-pc/1163503",
+    "text": "HP OmniBook X-Flip NG 16\" AI U7-355/32/512/OLED Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel4128gb-14-barbar-dator/1162245",
+    "text": "Acer Chromebook 314 Cel/4/128GB 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-yoga-slim-7-ultra-14-u7-355321tb-copilot-pc-cosmic-blue/1154203",
+    "text": "Lenovo Yoga Slim 7 Ultra 14 U7-355/32/1TB Copilot+ PC (Cosmic Blue)"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-i5-14450hx12512rtx3050-156-spelbarbar-dator/1148989",
+    "text": "HP Victus i5-14450HX/12/512/RTX3050 15.6\" spelbärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-i5-13420hx16512rtx4050-156-barbar-dator-for-spel/1147478",
+    "text": "HP Victus i5-13420HX/16/512/RTX4050 15.6\" bärbar dator för spel"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-zenbook-14-snapdragon-x116256gb-14-barbar-dator-bla-copilotpc/1147220",
+    "text": "Asus Zenbook 14 Snapdragon X1/16/256GB 14\" bärbar dator (blå) Copilot+PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-hyperx-omen-r7-26016512rtx5060-153-barbar-speldator/1142538",
+    "text": "HP HyperX Omen R7-260/16/512/RTX5060 15.3\" bärbar speldator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/microsoft-zgx-00050-laptop/1142532",
+    "text": "MICROSOFT ZGX-00050 Laptop"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-aspire-lite-14-n3558128ips-14-barbar-dator/1139804",
+    "text": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-ultra-14-x2-elite321tboled-14-barbar-dator/1135845",
+    "text": "HP OmniBook Ultra 14 X2 Elite/32/1TB/OLED 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-x-flip-ng-16-ai-u7-35532512oled-copilot-pc/1135833",
+    "text": "HP OmniBook X-Flip NG 16\" AI U7-355/32/512/OLED Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-aspire-lite-14-n3558128ips-14-barbar-dator/1132760",
+    "text": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-aspire-lite-14-n3558128ips-14-barbar-dator/1132534",
+    "text": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1127815",
+    "text": "Lenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-x-14-u7-356h32512oled-14-copilot-pc/1127234",
+    "text": "HP OmniBook X 14 U7-356H/32/512/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omnibook-x-14-u7-356h32512oled-14-copilot-pc/1125173",
+    "text": "HP OmniBook X 14 U7-356H/32/512/OLED 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-aspire-lite-14-n3558128ips-14-barbar-dator/1125171",
+    "text": "Acer Aspire Lite 14 N355/8/128/IPS 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-yoga-7-14akp10-ai-5-34016gb512-2-in-1-14-copilot-pc/1123411",
+    "text": "Lenovo Yoga 7 14AKP10 AI 5-340/16GB/512 2-in-1 14\" Copilot+ PC"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-chromebook-14m8911-mtk-540464-14-barbar-dator-gra/1122516",
+    "text": "Lenovo Chromebook 14M8911 MTK-540/4/64 14\" bärbar dator (grå)"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel8128gb-14-barbar-dator-nxj3aed006/1122505",
+    "text": "Acer Chromebook 314 Cel/8/128GB 14\" bärbar dator NX.J3AED.006"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/acer-chromebook-314-cel464gb-14-barbar-dator-nxj37ed006/1122219",
+    "text": "Acer Chromebook 314 Cel/4/64GB 14\" bärbar dator NX.J37ED.006"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.elgiganten.se/outlet/outlet-gaming/outlet-gaming-laptop",
+  "checkedAt": "2026-12-01T06:47:04.108Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.elgiganten.se/outlet/outlet-gaming/outlet-gaming-laptop",
+  "title": "Outlet - Gaming laptop - Elgiganten",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Outlet - Gaming laptop"
+  },
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "12 368 kr",
+   "16 490 kr",
+   "46 653 kr",
+   "60 990 kr",
+   "22 392 kr",
+   "27 990 kr",
+   "13 992 kr",
+   "17 490 kr",
+   "13 192 kr",
+   "17 992 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord"
+   ],
+   "ram": [
+    "16 GB DDR5 RAM, 512 GB SSD",
+    "64GB DDR5 RAM, 2TB M",
+    "16 GB LPDDR5X RAM, 1TB M",
+    "8 GB DDR5 RAM, 512 GB SSD",
+    "12GB DDR5 RAM; 512GB SSD",
+    "16GB DDR5 RAM; 512GB SSD",
+    "16GB DDR5 RAM, 512 GB M",
+    "24 GB DDR5-minne, 512 GB M",
+    "16 GB DDR5 RAM, 512 GB M"
+   ],
+   "os": [],
+   "warranty": [
+    "garanti och öppet köp som en ny vara - så att du alltid kan känna dig trygg med ditt in"
+   ],
+   "returns": [
+    "öppet köp som en ny vara - så att du alltid kan känna dig trygg med d",
+    "öppet köp för klubbmedlemmar"
+   ],
+   "battery": [
+    "Batterityp"
+   ],
+   "condition": [
+    "Fyndvara",
+    "skick",
+    "Outlet",
+    "OUTLET",
+    "skick - originalförpackning saknas",
+    "skick - i originalförpackning"
+   ],
+   "delivery": [
+    "i lager - inte i lager)",
+    "I lager online | Finns i lager i 1 butik(er)",
+    "I lager online | Finns i lager i 2 butik(er)",
+    "I lager online | Finns i lager i 3 butik(er)",
+    "I lager online | Finns i lager i 5 butik(er)",
+    "leverans",
+    "Leverans- och installationsavtal"
+   ],
+   "charger": [
+    "LADDARE INGÅR"
+   ]
+  },
+  "text": "Hoppa över navigation\nKundtjänst\nPrivatkundFöretagskund\nMina Favoriter\nMeny\nHitta butik\nLogga in\nKundvagn\nHoppa över filter\nFILTER\nVarumärke\nPris\nPris\nPris - Minsta värde\nPris - Maximalt värde\nModellnamn\nFyndvarans skick\nFärg\nFärg\n \nSvart\n6\n \nGrå\n3\n \nSilver\n3\nTyp av processor\nGrafikkortsmodell\nSkärmstorlek (tum)\nSkärmstorlek (tum)\nSkärmstorlek (tum) - Minsta värde\nSkärmstorlek (tum) - Maximalt värde\nSerie\nMaximal upplösning\nInternminne RAM (GB)\nInternminne RAM (GB)\nInternminne RAM (GB) - Minsta värde\nInternminne RAM (GB) - Maximalt värde\nLeverantörens EcoVadis Score\nLeverantörens EcoVadis Score\n \nPlatinum\n6\n \nGold\n3\nBredd (cm)\nBredd (cm)\nBredd (cm) - Minsta värde\nBredd (cm) - Maximalt värde\nOperativsystem (version)\nIntroduktionsår\nGrafikkort (serie)\nSkärmupplösning\nHöjd (cm)\nHöjd (cm)\nHöjd (cm) - Minsta värde\nHöjd (cm) - Maximalt värde\nRefresh rate (Hz)\nRefresh rate (Hz)\nRefresh rate (Hz) - Minsta värde\nRefresh rate (Hz) - Maximalt värde\nTillverkare CPU\nDjup (cm)\nDjup (cm)\nDjup (cm) - Minsta värde\nDjup (cm) - Maximalt värde\nTotal lagringskapacitet (GB)\nTotal lagringskapacitet (GB)\nTotal lagringskapacitet (GB) - Minsta värde\nTotal lagringskapacitet (GB) - Maximalt värde\nVikt (kg)\nVikt (kg)\nVikt (kg) - Minsta värde\nVikt (kg) - Maximalt värde\nSkärmteknik\nUSB-C Power Delivery\nModellnummer\nHDR (High Dynamic Range)\nWi-Fi-standard\nChipset\nNPU\nMinneshastighet (MT/s)\nMinneshastighet (MT/s)\nMinneshastighet (MT/s) - Minsta värde\nMinneshastighet (MT/s) - Maximalt värde\nBluetooth\nMikrofon\nBatterityp\nBakbelyst tangentbord\nTyp av glas\nPort för minneskort\nVideoinspelning (upplösning)\nArkitektur grafikkort\nTyp av lagring\nSkärmteknologi för spel/gaming\nThunderbolt\nAspect ratio\nProcessorgeneration\nRAM-ingångar (antal)\nRAM-ingångar (antal)\nRAM-ingångar (antal) - Minsta värde\nRAM-ingångar (antal) - Maximalt värde\nNPU TOPS\nLaddningsenhet medföljer\nOutlet\nOutlet - Gaming\nOutlet - Gaming laptop\nOutlet - Gaming laptop\nÄr du ute efter en gaminglaptop till ett riktigt fyndpris? Då har du kommit rätt! Produkterna vi säljer på Elgiganten Outlet kan antingen vara återköp eller tidigare visningsexemplar. Samtliga Outlet-produkter är noggrant kontrollerade och har samma villkor för garanti och öppet köp som en ny vara - så att du alltid kan känna dig trygg med ditt inköp.\n...Läs mer\nOUTLET - SPELKONSOLER OCH TILLBEHÖR\nOUTLET - GAMING LAPTOP\nOUTLET - STATIONÄR GAMINGDATOR\nOUTLET - GAMINGSKÄRM\nOUTLET - GAMINGSTOL\nOUTLET - GAMINGTILLBEHÖR\nOUTLET - ÖVRIGT INOM GAMING\nAlla resultat\nFILTER\n \nVisa endast produkter i närheten av\n(Välj butik)\nSORTERA EFTER\nMest relevant\nPris (låg till hög)\nPris (hög till låg)\nWebblager (i lager - inte i lager)\nKundbetyg (fallande)\nLADDARE INGÅR\nAsus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ 5 210H processor\nNVIDIA GeForce RTX 4050\n16 GB DDR5 RAM, 512 GB SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n12 368.-\nPris 12 368 kr\nNy produkt 16490.-\nNy produkt 16 490 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n954665\nLADDARE INGÅR\nAsus ROG Zephyrus Duo 16 R9-7HX/64/2048/4090 16\" bärbar dator gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen 9 7945HX processor\n16\" WQXGA 240Hz huvudskärm\n64GB DDR5 RAM, 2TB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n46 653.-\nPris 46 653 kr\nNy produkt 60990.-\nNy produkt 60 990 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n841683\nLADDARE INGÅR\nHP OMEN 14 U-7 255H/16/1TB/RTX5060 14\" bärbar dator gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ Ultra 7 255H processor\nNvidia GeForce RTX 5060 grafik\n16 GB LPDDR5X RAM, 1TB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n22 392.-\nPris 22 392 kr\nNy produkt 27990.-\nNy produkt 27 990 kr\nI lager online | Finns i lager i 2 butik(er)\nJämför\n998162\nLADDARE INGÅR\nHP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 5 240 processor\nNVIDIA GeForce RTX 5050\n8 GB DDR5 RAM, 512 GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 992.-\nPris 13 992 kr\nNy produkt 17490.-\nNy produkt 17 490 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n993639\nLADDARE INGÅR\nAsus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ 5 210H processor\nNVIDIA GeForce RTX 4050\n16 GB DDR5 RAM, 512 GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 192.-\nPris 13 192 kr\nNy produkt 16490.-\nNy produkt 16 490 kr\nI lager online | Finns i lager i 5 butik(er)\nJämför\n948569\nHP Victus i5-14450HX/12/512/RTX3050 15.6\" spelbärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel Core i5-processor\nNvidia GeForce RTX 3050\n12GB DDR5 RAM; 512GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 192.-\nPris 13 192 kr\nNy produkt 16490.-\nNy produkt 16 490 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n1148989\nHP Victus i5-13420HX/16/512/RTX4050 15.6\" bärbar dator för spel\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel Core i5-processor\nNvidia GeForce RTX 4050\n16GB DDR5 RAM; 512GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n13 992.-\nPris 13 992 kr\nNy produkt 17490.-\nNy produkt 17 490 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n1147478\nLADDARE INGÅR\nHP HyperX Omen R7-260/16/512/RTX5060 15.3\" bärbar speldator\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 7 260 processor\nNvidia GeForce RTX 5060\n16GB DDR5 RAM; 512GB SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n17 992.-\nPris 17 992 kr\nNy produkt 22490.-\nNy produkt 22 490 kr\nI lager online | Finns i lager i 2 butik(er)\nJämför\n1142538\nLADDARE INGÅR\nLenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator\nDenna produkt har ännu inte blivit bedömd.\n0\nAMD Ryzen™ 7 1700-processor\nNvidia GeForce RTX 4050 graphics\n16GB DDR5 RAM, 512 GB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n10 392.-\nPris 10 392 kr\nNy produkt 12990.-\nNy produkt 12 990 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n1127815\nLADDARE INGÅR\nLenovo LOQ 15IRX10 i5-14HX/24/512/5050 15\" bärbar gamingdator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5 14500HX-processor\nNvidia GeForce RTX 5050-grafik\n24 GB DDR5-minne, 512 GB M.2 SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n16 118.-\nPris 16 118 kr\nNy produkt 15990.-\nNy produkt 15 990 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n1118659\nLADDARE INGÅR\nHP OMEN Slim 16 U-7 255H/16/512GB/RTX5060 16\" bärbar dator gaming\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ Ultra 7 255H processor\nNvidia GeForce RTX 5060 grafik\n16 GB DDR5 RAM, 512 GB M.2 SSD\nNyskick - originalförpackning saknas\nOUTLET PRIS\n20 618.-\nPris 20 618 kr\nNy produkt 27490.-\nNy produkt 27 490 kr\nI lager online | Finns i lager i 1 butik(er)\nJämför\n1115077\nLADDARE INGÅR\nLenovo LOQ 15IRX10 i5-14HX/24/512/5050 15\" bärbar gamingdator\nDenna produkt har ännu inte blivit bedömd.\n0\nIntel® Core™ i5 14500HX-processor\nNvidia GeForce RTX 5050-grafik\n24 GB DDR5-minne, 512 GB M.2 SSD\nNyskick - i originalförpackning\nOUTLET PRIS\n17 192.-\nPris 17 192 kr\nNy produkt 15990.-\nNy produkt 15 990 kr\nI lager online | Finns i lager i 3 butik(er)\nJämför\n1076742\n1\n1–12 av 12 produkter\nBoka & Hämta inom 60 min\n50 dagars öppet köp för klubbmedlemmar\nPrismatch\nKundtjänst\nKundtjänst\nHitta butik/varuhus\nSpåra din leverans\nSupport via fjärrhjälp\nBluffmail m.m.\nKontakta oss\nÅngra din beställning\nInformation\nLeverans- och installationsavtal\nCookies på Elgiganten\nMarketplace\nPersonuppgiftspolicy\nVisselblåsning\nInspiration\nKampanjer\nGuider & inspiration\nJulklappstips 2026\nBlack Friday / Black Week 2026\nMellandagsrea 2026\nOm Elgiganten\nOm oss\nOm Elkjøp Nordic\nLedningsgrupp\nJobba hos oss\nElgigantenfonden\nElgiganten Företag\nKundklubb\nPressrum\nHållbarhet\nKöpvillkor\nProduktkategorier\nVarumärken\nTillgänglighetsredogörelse\nReklamationsrätt\nCookieinställningar\n©2026 Elgiganten AB. All rights reserved. Organisationsnummer: 556471-4474.\nProdukter valda för jämförelse: 0.",
+  "links": [
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-gaming-v16-core5-210h16512rtx4050-16-barbar-dator-for-gaming/954665?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Asus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-rog-zephyrus-duo-16-r9-7hx6420484090-16-barbar-dator-gaming/841683?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Asus ROG Zephyrus Duo 16 R9-7HX/64/2048/4090 16\" bärbar dator gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omen-14-u-7-255h161tbrtx5060-14-barbar-dator-gaming/998162?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP OMEN 14 U-7 255H/16/1TB/RTX5060 14\" bärbar dator gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-15-r5-24085125050-156-barbar-dator-for-gaming/993639?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-gaming-v16-core5-210h16512rtx4050-16-barbar-dator-for-gaming/948569?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Asus Gaming V16 Core5-210H/16/512/RTX4050 16\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-i5-14450hx12512rtx3050-156-spelbarbar-dator/1148989?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP Victus i5-14450HX/12/512/RTX3050 15.6\" spelbärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-victus-i5-13420hx16512rtx4050-156-barbar-dator-for-spel/1147478?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP Victus i5-13420HX/16/512/RTX4050 15.6\" bärbar dator för spel"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-hyperx-omen-r7-26016512rtx5060-153-barbar-speldator/1142538?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP HyperX Omen R7-260/16/512/RTX5060 15.3\" bärbar speldator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1127815?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Lenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-loq-15irx10-i5-14hx245125050-15-barbar-gamingdator/1118659?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Lenovo LOQ 15IRX10 i5-14HX/24/512/5050 15\" bärbar gamingdator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/hp-omen-slim-16-u-7-255h16512gbrtx5060-16-barbar-dator-gaming/1115077?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "HP OMEN Slim 16 U-7 255H/16/512GB/RTX5060 16\" bärbar dator gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-loq-15irx10-i5-14hx245125050-15-barbar-gamingdator/1076742?qid=e354a0419d9b93345c0b2a47fed26b4d",
+    "text": "Lenovo LOQ 15IRX10 i5-14HX/24/512/5050 15\" bärbar gamingdator"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.netonnet.se/art/outlet/dator-surfplatta",
+  "checkedAt": "2026-12-01T06:47:11.767Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.netonnet.se/art/outlet",
+  "title": "Outlet – Fynda till låga priser",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Outlet – Fynda till låga priser"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "4 990:-",
+   "9 990:-",
+   "7 990:-",
+   "1 990:-",
+   "6 990:-"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "12 GB RAM + 256 GB lagring"
+   ],
+   "os": [],
+   "warranty": [
+    "garanti",
+    "garanti – men de finns endast kvar i begränsat antal och under en begränsad tid",
+    "garanti som alltid, men till ett lägre pris"
+   ],
+   "returns": [],
+   "battery": [
+    "Batteridriven: 2 x AA (ingår ej)"
+   ],
+   "condition": [
+    "Outlet",
+    "outlet"
+   ],
+   "delivery": [
+    "i lager"
+   ],
+   "charger": [
+    "laddare för iPhone, Watch & AirPods"
+   ]
+  },
+  "text": "Hoppa till huvudinnehåll\nKundservice\nHitta Lagershop & Öppettider\nHandla som företag\nTill startsidan\nLogga in\nKundvagn\nMeny\nSök\nOutlet – Fynda till låga priser\nHem & Fritid\nDator & Surfplatta\nMobil & Smartwatch\nDatorkomponenter\nLjud\nGaming\nGrill\nPersonvård\nTV\nHoppa över filter till sökresultat\nVi har hittat 325 produkter i kategorin.\nSortera efter\nRekommenderat\nVisa mer\nVälkommen till NetOnNet Outlet, här hittar du elektronik och prylar till hemmet till riktigt bra priser! Om du letar efter ett prisvärt fynd eller bara vill uppdatera din hemelektronik till ett lägre pris, är vår outlet rätt ställe att leta på.\nVi uppdaterar vårt utbud regelbundet, så besök oss ofta för att inte missa chansen att göra ett riktigt kap. Välkommen till NetOnNet!\nKategori\nHem & Fritid\n(180)\nGrill\n(36)\nGaming\n(28)\nMobil & Smartwatch\n(18)\nPersonvård\n(17)\nVisa mer\nKategori\nVarumärke\nAVA\n(19)\nGoPro\n(19)\nAndersson\n(17)\nPhilips\n(15)\nMova\n(13)\nVisa mer\nVarumärke\nPris\nFrån\nTill\nKundbetyg\nBetyg\n(55)\nBetyg\neller mer\n(102)\nBetyg\neller mer\n(49)\nBetyg\neller mer\n(11)\nBetyg\neller mer\n(3)\nFinns i lager\nWebblager\n(182)\nBorås Viared\n(113)\nFalun\n(73)\nGöteborg Hisings Backa\n(108)\nGöteborg Järnbrott\n(73)\nHalmstad\n(119)\nVisa mer\nFinns i lager\nOutlet\nBetyg\n(111)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ55Q6FAAUXXC\nSamsung 55\" Q6F 4K QLED Smart TV\n•\nStreama gratis med Samsung TV Plus\n•\nÄkta QLED-panel med Quantum Dot\n•\nAutomatisk 4K-uppskalning\nPris att betala:\n4 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(12)\nON LRE 100\nSkonsam noppborttagare för alla slags textilier\n•\nKnivblad i rostfritt stål\n•\nTvå hastighetslägen\n•\nBatteridriven: 2 x AA (ingår ej)\nPris att betala:\n29:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(2)\nLEGO Technic Lamborghini Huracán Tecnica 42161\nLEGO Technic Lamborghini Huracán Tecnica 42161\n•\nÅldrar: 9+\n•\nAntal bitar: 809\n•\nLego Technic\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(7)\nBabyliss Air Power Volume\nVarmluftsborste med antifriss-teknik\n•\n1000 W effekt\n•\nStyling för vått och torrt hår\n•\n2 hastigheter och 3 värmelägen\nPris att betala:\n399:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(9)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nGovee Christmas String Lights 2S - 20M\nGovee Smart RGBW LED-julslinga, 20 meter\n•\nRGBW-lampor med varmt vitt sken\n•\nRöststyrning via Google och Alexa\n•\nVattentät IP65 för utomhusbruk\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(10)\nAustin and Barbeque AABQ - Hibachi Table Grill\nKeramisk bordsgrill i japansk stil\n•\nGrillyta: 34,5 x 17 cm\n•\nTraditionell japansk design\n•\nKompakt och portabel\nPris att betala:\n399:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(106)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ85Q7FAAUXXC\nSamsung 85\" Q7FA 4K QLED Smart TV\n•\nAI-bildoptimering i 4K\n•\nTizen OS Smart TV\n•\nAirSlim design\nPris att betala:\n9 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(13)\nGoPro Chesty\nBröstsele till GoPro-actionkameror\n•\nBröstsele till GoPro\n•\nGer dig fria händer under filmning\n•\nPassar alla GoPro-actionkameror\nPris att betala:\n359:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(22)\nEnergimärkning\nF\nA\n↑\nG\nProduktinformationsblad\nLG 86QNED7EA6B.AEU\nLG 86\" 7E 4K AI QNED Smart TV\n•\nDynamiska QNED-färger\n•\n60 Hz uppdateringsfrekvens\n•\nAI Magic Remote med AI-knapp\nPris att betala:\n9 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(154)\nEnergimärkning\nG\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ50QN80FAUXXC\nSamsung 50\" QN80F Neo QLED 4K Mini LED Smart TV\n•\n4K AI-uppskalning\n•\n144 Hz uppdateringsfrekvens (VRR)\n•\nDolby Atmos\nPris att betala:\n7 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(171)\nEnergimärkning\nD\nA\n↑\nG\nProduktinformationsblad\nSamsung TQ75Q8FAAUXXC\nSamsung 75\" Q8FA 4K QLED Smart TV\n•\nAI-bildoptimering i 4K\n•\nLjud som följer bildens rörelse\n•\nTizen OS Smart TV\nPris att betala:\n9 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(2)\nPhilips TAR4600/12\nDigital klockradio med inbyggd väckarklocka\n•\nStor skärm med spegelyta\n•\nStäll in två separata alarm\n•\nUSB-C-port för att ladda telefonen\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(0)\nAriete 1452 DIADEMA BEAN TO CUP SILVER\nAutomatisk espressomaskin med LED-display\n•\nVattenbehållarens kapacitet: 1 L\n•\nInbyggd mjölkskummare\n•\nEspresso, americano, hett vatten\nPris att betala:\n1 990:-\nWebblager\nLägg i kundvagn\nOutlet\nBetyg\n(356)\nEnergimärkning\nE\nA\n↑\nG\nProduktinformationsblad\nAndersson QLED5550UHD\nAndersson 55\" 4K QLED-TV med inbyggd Chromecast\n•\n4K UHD-upplösning med QLED\n•\n10 års garanti\n•\nAndroid Smart TV med Chromecast\nPris att betala:\n4 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(7)\nSpyra Go Red\nSpyraGo Red vattenpistol\n•\n75 skott per tank\n•\nSkjuträckvidd: ~9 meter\n•\nFör åldrarna 8 och uppåt\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(7)\nSpyra Go Blue\nSpyraGo Blue vattenpistol\n•\n75 skott per tank\n•\nSkjuträckvidd: ~9 meter\n•\nFör åldrarna 8 och uppåt\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(3)\nAustin and Barbeque AABQ - Apron\nFörkläde – Austin and Barbeque\n•\nMaterial: 100% läder\n•\nMärke: Austin and Barbeque\n•\nFicka på framsidan\nPris att betala:\n399:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(1)\nBabyliss Smooth Ceramic 230\nPlattång med snabb uppvärmning & lång sladd\n•\nKeramisk satinbeläggning\n•\n2 värmeinställningar 200 °C–230 °C\n•\nSnabb uppvärmning\nPris att betala:\n249:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(53)\nFreev EV-Charge 3000 3 Phase Type 2 to Type 2 22kW/32A/5M\n5 m laddkabel för elbil med Typ 2-uttag\n•\nTyp 2-uttag\n•\n3-fas 32 A max\n•\n5 m lång\nPris att betala:\n990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(1)\nBelkin 3-in-1 Qi2 15W charging stand Apple Watch fast charge - White\nTrådlös 3-i-1-laddare för iPhone, Watch & AirPods\n•\n15W MagSafe för iPhone\n•\nLaddplatta för AirPods-fodral\n•\nLaddställ för Apple Watch\nPris att betala:\n749:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(57)\nAustin and Barbeque AABQ Kamado 13\"\nLiten kamadogrill för grillentusiasten\n•\nGrillyta: Ø 26 cm\n•\nStällning i rostfritt stål\n•\nTål temperaturer upp till 1000 °C\nPris att betala:\n990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(3)\nXiaomi 15 Black 12/256 GB\nElegant telefon med proffskamera & kraftfull prestanda\n•\n6,36\" CrystalRes AMOLED-skärm\n•\n12 GB RAM + 256 GB lagring\n•\nProffskamera med optik från Leica\nPris att betala:\n6 990:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(0)\nGoPro Carbon Fiber Extension Pole - 1m\nGoPro 1m Kolfiber förlängningsstång\n•\nLängd: 1 meter\n•\nLättvikt\n•\nOriginaltillbehör\nPris att betala:\n499:-\nWebblager\nLagershop\nLägg i kundvagn\nOutlet\nBetyg\n(23)\nON CPR 100\nKompakt Full HD-projektor med smidig fjärrkontroll\n•\nFör skärmar upp till 150\"\n•\nInbyggd högtalare\n•\nLjusstyrka på 200 ANSI Lumen\nPris att betala:\n799:-\nWebblager\nLagershop\nLägg i kundvagn\nSida 1 av 14\nSå rangordnar vi produkterna här ovanför\nVisa mer\nOutlet – Sista chansen att fynda teknik och elektronik hos NetOnNet\nVälkommen till NetOnNet Outlet – din plats för att göra riktigt bra fynd på produkter som är på väg att lämna vårt sortiment. Här hittar du ett brett urval av teknik, elektronik och smarta prylar till hemmet till kraftigt nedsatta priser. Outlet-produkterna är helt nya, fullt funktionella och säljs med garanti – men de finns endast kvar i begränsat antal och under en begränsad tid.\nOutlet är perfekt för dig som vill uppdatera din hemelektronik, hitta en prisvärd present eller göra ett kap på en produkt du länge haft ögonen på. Eftersom produkterna fasas ut från vårt sortiment, gäller det att agera snabbt – när de är slut, är de slut!\nI vår Outlet hittar du:\nTV-apparater och ljudsystem\nMobiltelefoner och tillbehör\nDatorer, surfplattor och kringutrustning\nKöksmaskiner och hushållsapparater\nSmarta hem-produkter\nGaming och fritidselektronik\nVi uppdaterar utbudet regelbundet, så kika in ofta för att inte missa nya fynd. Outlet är ett utmärkt sätt att handla smart – med samma kvalitet och garanti som alltid, men till ett lägre pris.\nNetOnNet Outlet – teknik direkt från lagerhyllan, till ett pris du inte vill missa.",
+  "links": [],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.power.se/datorer-och-surfplattor/datorer/barbar-dator/",
+  "checkedAt": "2026-12-01T06:47:20.497Z",
+  "method": "playwright-chromium",
+  "httpStatus": 404,
+  "cookieClicked": "Acceptera alla",
+  "finalUrl": "https://www.power.se/datorer-och-surfplattor/datorer/barbar-dator/",
+  "title": "Sidan hittades inte - Power.se",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Oj... något gick galet! - Power.se"
+  },
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [],
+   "returns": [
+    "ÖPPET KÖP"
+   ],
+   "battery": [],
+   "condition": [],
+   "delivery": [
+    "LEVERANS"
+   ],
+   "charger": []
+  },
+  "text": "Kundservice\nHitta varuhus\nVarukorg\nMyPOWER\nBLACK XMAS – JULKLAPPAR TILL BLACK FRIDAY-PRISER! 🎄\nSidan hittades inte\nOj... något gick galet!\nTroligen skulle det finnas något spännande här eller kanske ett par produkter till ett riktigt bra pris. Vänligen kontrollera att adressen stämmer. Om det inte hjälper, får du väldigt gärna höra av dig till oss, så kan vi lösa problemet.\nStartsidan\nHitta varuhus\nPOWER-magasinet\nKundservice\nPOPULÄRA PRODUKTER\n60\nDAGARS ÖPPET KÖP\nSNABB\nLEVERANS\n20.000+\nPRODUKTER I SORTIMENTET\n2% BONUS\nUNIK KUNDKLUBB\nTips & inspiration\nProdukter\nKöpguider\nInformation och teknik\nInspiration\nHjälp & vägledning\nVanliga frågor\nKundservice\nVillkor\nIntegritetspolicy\nÅngra din beställning\nTipsar\nBlack Friday 2026\nKarriär hos POWER\nMyPOWER\nPOWER Företag\nSäkerhet och rapportering av sårbarheter\nVi är POWER\nOm POWER\nMyPOWER\nPress\nVisselblåsning\nVarumärken\nLadda ner dina lagstadgade reklamationsrättigheter\nCookie- och datainställningar\nSäker betalning med:\nVi levererar med:",
+  "links": [],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.power.se/outlet/",
+  "checkedAt": "2026-12-01T06:47:28.805Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.power.se/outlet/",
+  "title": "POWER Outlet - Power.se",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "POWER Outlet - Power.se"
+  },
+  "buyButtons": [
+   "Lägg till i jämförelse"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "7 999:-",
+   "11 999:-",
+   "12 999:-",
+   "6 999:-",
+   "8 999:-",
+   "3 790:-",
+   "10 499:-",
+   "1 490:-",
+   "11 499:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord, grafit",
+    "tangentbord (BLE eller Logi Bolt)"
+   ],
+   "ram": [
+    "28 GB lagring, 6 GB RAM"
+   ],
+   "os": [],
+   "warranty": [],
+   "returns": [
+    "retur- och hyllexemplar till ett lägre pris",
+    "Returnerad inom 60 dagar - Produkten är i gott skick",
+    "ÖPPET KÖP"
+   ],
+   "battery": [
+    "batteriladdningsnivå",
+    "batteri med stöd för 25 W snabbladdning",
+    "batteritid, USB-C-laddning",
+    "batteritid med USB-C-laddning"
+   ],
+   "condition": [
+    "outlet",
+    "Skick: Returnerad inom 60 dagar - Produkten är i gott skick",
+    "Skick: Demo produkt",
+    "Skick: Transportskada"
+   ],
+   "delivery": [
+    "LEVERANS"
+   ],
+   "charger": []
+  },
+  "text": "Kundservice\nHitta varuhus\nVarukorg\nMyPOWER\nBLACK XMAS – JULKLAPPAR TILL BLACK FRIDAY-PRISER! 🎄\nKöp retur- och hyllexemplar till ett lägre pris. Alla outlet-produkter har genomgått noggrann kvalitetskontroll och säljs via Click&Collect eller i våra varuhus.\nFÖR ATT SE VILKA PRODUKTER SOM FINNS NÄRA DIG VÄLJ ”ALLA FILTER\" OCH \"FINNS I VARUHUS\".\nPRODUKTER\nKategori\nVarumärke\nFinns i varuhus\nAlla filter\nMest relevant\nMest relevant\nSpara\n5%\nDatablad\nSamsung WW80FG3M05AWEE tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nHygiene Steam-programmet tar bort bakterier och allergener\nTvättkapacitet på 8 kg\nCentrifugeringshastighet: 1400 varv/min\nDigital inverter-motor säkerställer tyst och pålitlig prestanda\nQuick Wash-programmet tvättar små mängder tvätt på bara 15 minuter\nFördröjd sluttid upp till 24 timmar och en tydlig LED-display\nBarnlås skyddar kontrollerna från oavsiktliga ändringar\nDrum Clean-funktionen håller maskinens insida fräsch\n1 st @ POWER Malmö\nLägg till i jämförelse\nNYPRIS 7 999:-\n7599\nSEK\nSpara\n5%\nDatablad\nBosch Serie 4 SMV4HMX01S integrerad diskmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nIntegrerad lucka-på-lucka-montering\nTredje diskkorg för bestick och justerbar RackMatic®-överkorg\nExtraDry-torkning för svårtorkad disk\nProgram för halvfull maskin och tyst Silence-program\nSilentPowerDrive-motor och InfoLight reflekteras på golvet\nHome Connect – fjärrstyrning och övervakning via mobil\n1 st @ POWER Uppsala\nLägg till i jämförelse\nNYPRIS 11 999:-\n11399\nSEK\nSpara\n5%\nDatablad\nBosch Serie 4 SMV4HMX01S integrerad diskmaskin\nSkick: Demo produkt \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nIntegrerad lucka-på-lucka-montering\nTredje diskkorg för bestick och justerbar RackMatic®-överkorg\nExtraDry-torkning för svårtorkad disk\nProgram för halvfull maskin och tyst Silence-program\nSilentPowerDrive-motor och InfoLight reflekteras på golvet\nHome Connect – fjärrstyrning och övervakning via mobil\n1 st @ POWER Kalmar\nLägg till i jämförelse\nNYPRIS 11 999:-\n11399\nSEK\nSpara\n5%\nDatablad\nBosch Serie 6 WGG254FMSN tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \ni-DOS – automatisk dosering av tvättmedel\n10 kg tvättkapacitet\nCentrifugeringshastighet: 1400 rpm\nTyst borstlös SilentPowerDrive™-motor\nIron Assist, Hygiene Plus och fläckprogram\nActiveWater Plus mängdautomatik\nSkonsam VarioDrum-trumma med LED-belysning\nSpeedPerfect – reducera tvättider med upp till 65 %\n1 st @ POWER Gävle\nLägg till i jämförelse\nNYPRIS 12 999:-\n12349\nSEK\nSpara\n5%\nDatablad\nWhirlpool WRUC 3C32 diskmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nKapacitet: 14 kuvert\nLjudnivå: 42 dB(A)\nJusterbar överkorg\nDe automatiska sensorerna 6TH SENSE justerar effektivt diskeffekten\nTidsinställd och fördröjd start med fördröjningsfunktionen Start\nAutomatisk torkning med NaturalDry\n1 st @ POWER Borås\nLägg till i jämförelse\nNYPRIS 6 999:-\n6649\nSEK\nSpara\n5%\nDatablad\nElectrolux 600-serien EFI633PX4EQ tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nAutoDose tillsätter automatiskt rätt mängd tvättmedel\n10,5 kg tvättkapacitet\nCentrifugeringshastighet: 1400 varv/min\nSlitstark invertermotor för pålitlig och stabil prestanda\nSteam Hygiene-programmet tar bort 99,99 % av bakterier och virus\nSensiCare-tekniken anpassar inställningarna efter tvättmängden\nWoolmark Blue-certifierad för skonsam behandling av ylleplagg\nSoftDrum-designen säkerställer skonsam behandling av alla dina tyger\n1 st @ POWER Barkarby\nLägg till i jämförelse\nNYPRIS 12 999:-\n12349\nSEK\nSpara\n5%\nDatablad\nElectrolux 600-serien EFI633PX4EQ tvättmaskin\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nAutoDose tillsätter automatiskt rätt mängd tvättmedel\n10,5 kg tvättkapacitet\nCentrifugeringshastighet: 1400 varv/min\nSlitstark invertermotor för pålitlig och stabil prestanda\nSteam Hygiene-programmet tar bort 99,99 % av bakterier och virus\nSensiCare-tekniken anpassar inställningarna efter tvättmängden\nWoolmark Blue-certifierad för skonsam behandling av ylleplagg\nSoftDrum-designen säkerställer skonsam behandling av alla dina tyger\n2 st @ POWER Norrköping\nLägg till i jämförelse\nNYPRIS 12 999:-\n12349\nSEK\nSpara\n5%\nDatablad\nElectrolux 600-serien EFI633PX4EQ tvättmaskin\nSkick: Transportskada \nAutoDose tillsätter automatiskt rätt mängd tvättmedel\n10,5 kg tvättkapacitet\nCentrifugeringshastighet: 1400 varv/min\nSlitstark invertermotor för pålitlig och stabil prestanda\nSteam Hygiene-programmet tar bort 99,99 % av bakterier och virus\nSensiCare-tekniken anpassar inställningarna efter tvättmängden\nWoolmark Blue-certifierad för skonsam behandling av ylleplagg\nSoftDrum-designen säkerställer skonsam behandling av alla dina tyger\n1 st @ POWER Bäckebol\nLägg till i jämförelse\nNYPRIS 12 999:-\n12349\nSEK\nSpara\n5%\nSiemens iQ100 EH651BEB6E induktionshäll\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nInduktionshäll 60 cm\nRamlös med fasetterade kanter\nExakta touchControl-kontroller\nLaga mat snabbare med powerBoost\nÅtergå till dina temperaturinställningar med reStart-funktionen\nTimer och säkerhetsavstängning\nBarnlås och restvärmeindikator\nInstallationsmått: 560 x 490–500 x 51 mm (BxDxH)\n1 st @ POWER Helsingborg Väla\nLägg till i jämförelse\nNYPRIS 8 999:-\n8549\nSEK\nSpara\n10%\nPhilips QP6652/61 OneBlade Pro skäggtrimmer\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nDrifttid 120 min (1 h laddning)\n14 längdinställningar (0,4-10 mm)\nLED-display för batteriladdningsnivå\nLämplig för torr och våt rakning\nDubbelsidigt blad – raka åt båda hållen\nFlexibelt 360° blad följer ansiktets konturer\nKam (3 mm) och hudskydd för kroppen\nFörvara och transportera i den medföljande förvaringspåsen\n1 st @ POWER Gävle\nLägg till i jämförelse\nNYPRIS 699:-\n629\nSEK\nSpara\n18%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n1 st @ POWER Mall of Scandinavia\nLägg till i jämförelse\nNYPRIS 379:-\n307\nSEK\nSpara\n24%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n2 st @ POWER Eskilstuna\nLägg till i jämförelse\nNYPRIS 379:-\n288\nSEK\nSpara\n24%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n1 st @ POWER Kristianstad\nLägg till i jämförelse\nNYPRIS 379:-\n288\nSEK\nSpara\n15%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n1 st @ POWER Örebro\nLägg till i jämförelse\nNYPRIS 379:-\n322\nSEK\nSpara\n18%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n1 st @ POWER Västerås\nLägg till i jämförelse\nNYPRIS 379:-\n307\nSEK\nSpara\n5%\nHP DeskJet 2923 Allt-i-ett-skrivare\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \nFunktioner för utskrift, kopiering och skanning\nTrådlös utskrift: Wi-Fi och mobil\nUtskriftshastighet: 7,5/5,5 sidor/min\nUpp till 4800 x 1200 optimerad dpi i färg\nPålitligt självläkande Wi-Fi med dubbla band\nEnkel installation och kontroll via HP-appen\nFlatbäddsskanner med 1200 dpi upplösning\nInmatningsfack för 60 ark\n1 st @ POWER Sundsvall\nLägg till i jämförelse\nNYPRIS 379:-\n360\nSEK\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Heron City\nLägg till i jämförelse\nNYPRIS 3 790:-\n3601\nSEK\nSpara\n9%\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Barkarby\nLägg till i jämförelse\nNYPRIS 3 790:-\n3411\nSEK\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Länna\nLägg till i jämförelse\nNYPRIS 3 790:-\n3601\nSEK\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Uppsala\nLägg till i jämförelse\nNYPRIS 3 790:-\n3601\nSEK\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Kungsgatan\nLägg till i jämförelse\nNYPRIS 3 790:-\n3601\nSEK\nSpara\n9%\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby Atmos fyrdubbla högtalare och 3,5 mm ljudanslutning\n1 st @ POWER Kristianstad\nLägg till i jämförelse\nNYPRIS 3 790:-\n3411\nSEK\nSpara\n52%\nDatablad\nSamsung Galaxy Tab A11+ WI-FI 128 GB, grå\nSkick: Returnerad inom 60 dagar - Produkten är i gott skick. \n11\" TFT (1920 x 1200)\n128 GB lagring, 6 GB RAM\nWi-Fi 5\nMjuk 90 Hz uppdateringsfrekvens\nSnabb och kraftfull processor med AI-assisterade funktioner\n8 MP huvudkamera, 5 MP selfiekamera\nLångvarigt batteri med stöd för 25 W snabbladdning\nDolby",
+  "links": [
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/samsung-ww80fg3m05awee-tvattmaskin/p-4258865/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/samsung-ww80fg3m05awee-tvattmaskin/p-4258865/o-1352810/",
+    "text": "Samsung WW80FG3M05AWEE tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/o-1333977/",
+    "text": "Bosch Serie 4 SMV4HMX01S integrerad diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/bosch-serie-4-smv4hmx01s-integrerad-diskmaskin/p-3147100/o-1353025/",
+    "text": "Bosch Serie 4 SMV4HMX01S integrerad diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/bosch-serie-6-wgg254fmsn-tvattmaskin/p-4011279/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/bosch-serie-6-wgg254fmsn-tvattmaskin/p-4011279/o-1352981/",
+    "text": "Bosch Serie 6 WGG254FMSN tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/whirlpool-wruc-3c32-diskmaskin/p-1140137/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/diskmaskiner-och-tillbehor/diskmaskiner/whirlpool-wruc-3c32-diskmaskin/p-1140137/o-1334281/",
+    "text": "Whirlpool WRUC 3C32 diskmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1370105/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1370202/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/tvatt-och-torkning/frontmatade-tvattmaskiner/electrolux-600-serien-efi633px4eq-tvattmaskin/p-4246044/o-1374563/",
+    "text": "Electrolux 600-serien EFI633PX4EQ tvättmaskin"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/matlagning/spishallar/induktionshallar/siemens-iq100-eh651beb6e-induktionshall/p-3217376/o-1300092/",
+    "text": "Siemens iQ100 EH651BEB6E induktionshäll"
+   },
+   {
+    "href": "https://www.power.se/personvaard/haarborttagning-och-trimning-for-man/skaggtrimmer/philips-qp665261-oneblade-pro-skaggtrimmer/p-3445324/o-1337731/",
+    "text": "Philips QP6652/61 OneBlade Pro skäggtrimmer"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1382623/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1382662/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1382765/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1358937/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1382931/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/skrivare-och-scanners/blackstraaleskrivare/hp-deskjet-2923-allt-i-ett-skrivare/p-4113878/o-1318961/",
+    "text": "HP DeskJet 2923 Allt-i-ett-skrivare"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382535/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382571/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382602/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382645/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382655/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382771/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/surfplattor-och-ipad/surfplattor-och-ipad/samsung-galaxy-tab-a11-wi-fi-128-gb-graa/p-4204328/o-1382978/",
+    "text": "Samsung Galaxy Tab A11+ WI-FI 128 GB, grå"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299519/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299593/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1334063/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1299315/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1352947/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/kylskaap/lg-glt71mbcsz-kylskaap-metal-sorbet/p-1207466/o-1170203/",
+    "text": "LG GLT71MBCSZ kylskåp, Metal Sorbet"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1334123/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1334200/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/mikrovaagsugnar-och-tillbehor/mikrovaagsugnar/senz-semw2020w-mikrovaagsugn/p-2142986/o-1370354/",
+    "text": "Senz SEMW2020W mikrovågsugn"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/tangentbord-och-moss/tangentbord/logitech-mx-keys-s-traadlost-tangentbord-grafit/p-2175543/o-1328654/",
+    "text": "Logitech MX Keys S trådlöst tangentbord, grafit"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/tangentbord-och-moss/tangentbord/logitech-mx-keys-s-traadlost-tangentbord-grafit/p-2175543/o-1374856/",
+    "text": "Logitech MX Keys S trådlöst tangentbord, grafit"
+   },
+   {
+    "href": "https://www.power.se/datorer-och-surfplattor/tangentbord-och-moss/mus/logitech-mx-master-4-traadlos-mus-grafit/p-4141035/o-1334563/",
+    "text": "Logitech MX Master 4 trådlös mus, grafit"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/frysskaap/lg-gft61mbcsz-frys/p-1207467/#product-tab-energylabel",
+    "text": "Datablad"
+   },
+   {
+    "href": "https://www.power.se/vitvaror/kyl-och-frys/frysskaap/lg-gft61mbcsz-frys/p-1207467/o-1299638/",
+    "text": "LG GFT61MBCSZ frys"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB",
+  "checkedAt": "2026-12-01T06:47:36.430Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB",
+  "title": "ASUS VS14 D3407GA-SF034W / 14\" / Ryzen AI 7 445 / 32GB / 1TB - Laptop / Bärbar dator | Webhallen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "ASUS VS14 D3407GA-SF034W / 14\" / Ryzen AI 7 445 / 32GB / 1TB"
+  },
+  "buyButtons": [
+   "Kan endast köpas i butik"
+  ],
+  "buyable": false,
+  "oosText": [
+   "Ej i lager"
+  ],
+  "priceTexts": [
+   "14 990 kr",
+   "1 990 kr",
+   "1 400 kr",
+   "1 790 kr",
+   "3 190 kr",
+   "1 200 kr",
+   "2 290 kr",
+   "3 490 kr",
+   "1 000 kr",
+   "1 290 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "Tangentbord, Pekplatta"
+   ],
+   "ram": [],
+   "os": [
+    "Windows 11 Home / Artikelnr: 3",
+    "Windows 11",
+    "Windows 11 Home"
+   ],
+   "warranty": [
+    "garanti",
+    "garanti- och servicelösningar som ger dig extra trygghet och långsiktig support",
+    "warranty",
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [
+    "Batteripack / Powerbank / 20000 mAh / Svart",
+    "batteri ger produktivitet hela dagen, stöder också snabbladdning och USB-C easy charge",
+    "batteri säkerställer den produktivitet hela dagen",
+    "batteritid",
+    "BatteriTeknik: Litiumjon"
+   ],
+   "condition": [
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "Frakt från: 0 kr",
+    "Lagerstatus",
+    "i lager",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": [
+    "Laddare ingår ej",
+    "Charger 65W",
+    "laddare ingår: No",
+    "laddare 65W"
+   ]
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nKampanjer\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nDatorer & Tillbehör\nLaptop / Bärbar dator\nStandard\nASUS VS14 D3407GA-SF034W\n14\" / 1920 x 1200 / 60 Hz / Ryzen AI 7 / 32 GB / 1 TB / AMD Radeon 840M / Windows 11 Home / Artikelnr: 394557 (1062158)\nSpara\n \n14 990 kr\nLaddare ingår ej\n68 W USB PD\nHar du allt du behöver?\nAnker Prime Power Bank 20100mAH, 220W - Black\nBatteripack / Powerbank / 20000 mAh / Svart\n1 990 kr\nCenturion LPC-C3000 - Laptop Charger 65W\nAC-adapter till laptops / Strömadapter / 65 watt / 3.2 cm / Svart\n399 kr\nVisa fler\nKan endast köpas i butik\nFrakt från: 0 kr. Eller hämta gratis i butik.\nLagerstatus \nWebblager \nEj i lager\nButiker\nRingen \n1 st\nBredden (InfraCity) \nEj i lager\nHötorget, Sveavägen \nEj i lager\nFridhemsplan \nEj i lager\nVisa alla butiker\nÖversikt\nRecensioner\nFrågor\nSpecifikationer\nProduktinfo\nÖversikt\nUpp till 5 års garanti\nASUS erbjuder utökade garanti- och servicelösningar som ger dig extra trygghet och långsiktig support.\nLäs mer på: https://asus.com/se/content/5-year-warranty\n0:30\nDrivs av AMD Ryzen™ AI 7 445 processor för smidig prestanda \n70WHrs batteri ger produktivitet hela dagen, stöder också snabbladdning och USB-C easy charge \nAI-kamera med Windows Hello gör att du kan låsa upp din bärbara dator på ett ögonblick med ansiktsinloggning \n1,59 cm ultraslank och 1,40 kg ultralätt bärbar dator \n14\" 16:10 OLED-panel i kombination med ett Dolby Atmos-ljudsystem, vilket ger en berikande underhållningsupplevelse\nASUS Vivobook S14\nUpplev smidig AI med ASUS Vivobook S14, din perfekta följeslagare i vardagen. Oavsett om du ska jobba, plugga eller spela hjälper denna ASUS Copilot+ PC dig att klara alla uppgifter med hjälp av sin produktiva, intelligenta och säkra design. Den eleganta metallkonstruktionen är både praktisk och snygg, med AMD Ryzen™ AI 7 445 processor med upp till 50 NPU TOPs och ett 70 WHrs-batteri säkerställer den produktivitet hela dagen. Njut av fantastiska bilder på den livfulla 16:10 OLED-panelen och ett omslutande ljud för bättre videosamtal och streaming. ASUS Vivobook S14 är byggd för en balanserad livsstil och gör mer för dig, vilket ger dig tid att njuta av livets vardagliga stunder.\nMer intelligens, mindre begränsningar\nASUS Vivobook S14 höjer ribban med en perfekt blandning av stil och prestanda. Som en Copilot+ PC med AMD Ryzen™ AI 7 445 processor med upp till 50 NPU TOPs erbjuder den smidig produktivitet, innehållsskapande och webbsurfning. Håll kontakten och var effektiv var du än är, med fördelen av förlängd batteritid. Oavsett om du arbetar, skapar eller kopplar av, garanterar ASUS Vivobook S14 smidig, oavbruten prestanda. Upplev en bärbar dator som anpassar sig efter dina behov och förändrar ditt sätt att arbeta och roa dig.\nASUS Copilot+ PC\nNu är den här! Vi är stolta över att presentera ASUS Copilot+ PC – ASUS Vivobook S14. Dessa datorer drivs av de senaste AI-kompatibla processorerna och ger dig en AI-upplevelse i en helt ny klass, med förbättrad säkerhet, hastighet och personalisering. Med integrerade AI-motorer som accelererar AI-beräkningar, Microsoft Copilot för personlig assistans och en svit av kraftfulla ASUS AI-applikationer är din PC nu din ultimata följeslagare. Upplev skillnaden – enklare, snabbare, smartare och smidigare – ASUS Copilot+ PC ger dig en extraordinär AI-upplevelse inom räckhåll, nu.\nSe varje detalj\nASUS Vivobook S14 är utrustad med en skärm som ger en fantastisk visuell upplevelse. Denna 14-tums NanoEdge OLED skärm ger djupa svarta färger, livfulla färger och smidiga rörelser för en fantastisk visuell upplevelse.\nLäs mer\nRecensioner\n(0)\nBetygsätt produkt\nDenna produkt har ännu inte blivit recenserad!\nFrågor & svar\n(0)\nStäll en fråga\nInga frågor har ännu ställts på denna produkt\nTekniska specifikationer\nGränssnittssammanfattningUSB-C-funktioner: USB Power Delivery\nAntal USB 3.0-portar: 2\nAntal USB-C-portar: 2\nAntal HDMI-portar: 1\nCacheminneInstallerad storlek: 8 MB\nMått och viktLängd: 22.34 cm\nVikt: 1.4 kg\nHöjd: 1.79 cm\nBredd: 31.52 cm\nRAMTomma kortplatser: 0\nRAM Teknik: DDR5 SDRAM\nFormfaktor: SO DIMM 262-pin\nMaxstorlek som stöds: 32 GB\nAntal kortplatser: 1\nRAM storlek: 32 GB\nSystemNotebook-typ: Notebook\nEmbedded Security: Firmware Trusted Platform Module (TPM) Security Chip\nPlattform: Windows\nHårddiskkapacitet: 1 TB\nAI-nivå: Copilot+ PC\nBildskärmSkärmstorlek: 14 tum\nTyp: OLED\nUppdateringsfrekvens: 60 Hz\nDiagonal storlek (metrisk): 35.6 cm\nBredbildsskärm: Ja\nUpplösning: 1920 x 1200\nEU: s regler för kraftanordningarUSB Power Delivery: Yes\nEffekt levererad: 68 W\nUSB-C-laddare ingår: No\nHeaderModell: D3407GA-SF034W\nTillverkare: ASUS\nFörpackad kvantitet: 1\nProduktlinje: ASUS VivoBook S14\nMärke: ASUS\nProcessorProcessorfamilj: Ryzen AI 7\nTillverkare: AMD\nAntal processorkärnor: 6-kärnor\nProcessor: 445\nLjudingångTyp: Arraymikrofon\nDiverseReparationsbarhetsindex: 9.1\nFärgkategori: Grå\nFärg: Matt grå\nHårddiskTyp: SSD\nEgenskaper för hårddisk: NVM Express (NVMe)\nHårddiskutrymme: 1 TB\nSSD-formfaktor: M.2 2280\nNätverkTrådlöst protokoll: 802.11a/b/g/n/ac/ax, Bluetooth 5.4\nDatalänkprotokoll: IEEE 802.11b, IEEE 802.11a, IEEE 802.11g, IEEE 802.11n, IEEE 802.11ac, Bluetooth 5.4, IEEE 802.11ax (Wi-Fi 6)\nVideoutgångGrafikprocessorserie: AMD Radeon\nGrafikkort: AMD Radeon 840M\nNeural processor enhet (NPU)NPU-prestanda upp till (TOPS): 50 TOPS\nMedföljande OSFamilj: Windows 11\nOperativsystem: Windows 11 Home\nUtgåva: Windows 11 Home\nOptisk lagringTyp: Ingen\nEnhetstyp: Ingen optisk drivenhet\nBatteriTeknik: Litiumjon\nProgramvaraMicrosoft Copilot: Yes\nInmatningsenhetTyp: Tangentbord, Pekplatta\nBakgrundsbelysning: Ja\nMiljöstandarderENERGY STAR-certifierad: Ja\nVisa fler specifikationer\nProduktinfo\nProduktspecifikationer\nRelease 2026-01-26\nVårt artikelnr 394557\nTillverkarens artikelnr D3407GA-SF034W\nTillverkare ASUS\nAndra kunder har även köpt\nCenturion LPC-C3000 - Laptop Charger 65W\nAC-adapter till laptops / Strömadapter / 65 watt / 3.2 cm / Svart\n399 kr\nAndersson LPC-C2000 - Laptopladdare 65W\nAC-adapter till laptops / Strömadapter - AC / USB-C / 65 watt / 9.5 cm / Svart\n399 kr\n-1 400 kr\nASUS RT-BE90U Router WiFi 7\nTrådlös router / BE9400 / 802.11a/b/g/n/ac/ax/be / Svart\n1 790 kr\n3 190 kr\n-1 200 kr\nASUS TUF Gaming VG27AQE5A\nGamingskärm / 27\" / IPS / 2560 x 1440 / 165 Hz / 0.3 ms / AMD FreeSync Premium, VESA Adaptive-Sync / Lutning\nD\nA\n↑\nG\nProduktblad\n2 290 kr\n3 490 kr\n-1 000 kr\nASUS RT-BE58U / WiFi 7 / AiMesh / 4K-QAM / MLO / AI Detection 2.5G WAN/LAN port\nTrådlös router / BE3600 / 802.11a/b/g/n/ac/ax/be / Svart\n1 290 kr\n2 290 kr\n-800 kr\nASUS ZenWiFi BD4 1 pack - White\nTrådlös router / 802.11a/b/g/n/ac/ax/be / Vit\n990 kr\n1 790 kr\nSida 1 av 3\nLiknande produkter\n-1 509 kr\nASUS Vivobook 16 D1607GA-MB044W / 16\" / Ryzen AI 7 445 / AMD Radeon Graphics / 16GB / 512GB\n8 490 kr\n9 999 kr\n-7 000 kr\nMSI Modern 14S AI+ G3M\n14\" / 1920 x 1200 / 60 Hz / Core Ultra 7 / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n9 990 kr\n16 990 kr\nCenturion Lite L1\n15.6\" / 1920 x 1080 / 60 Hz / Ryzen 3 / 3200U / 8 GB / 256 GB / AMD Radeon Vega 3 / Windows 11 Home\n4 990 kr\nCenturion Edge E2\n16\" / 1920 x 1200 / Core Ultra 5 / 115U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n8 990 kr\n-2 009 kr\nASUS Vivobook 14 F1404VA\n14\" / 1920 x 1080 / 60 Hz / Core 7 / 150U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n7 490 kr\n9 499 kr\nAcer Aspire 14 AI A14-A71M 14\" WUXGA OLED\n14\"-14,9\" / 14\" / 1920 x 1200 / Ryzen AI 5 / 16 GB / 512 GB / AMD Radeon 840M / Windows 11 Home\n15 990 kr\nSida 1 av 3\nWebhallen skickar beställda varor som finns i vårt webblager inom 24 timmar om du väljer expressfrakt. Alla priser är i svenska kronor inklusive moms och gäller även i butik.\nVisa priser inklusive moms\nInformation\nKöpvillkor\nLeveransvillkor\nGarantivillkor\nÅngerrätt och öppet köp\nReklamation\nPersonuppgifter\nIntegritetspolicy\nCookieinställningar\nBlack Friday\nOm Webhallen\nVåra butiker\nOm Webhallen\nMiljöpolicy\nLediga tjänster\nTillverkare\nWebhallen Företag\nKöp presentkort\nMedlemsförmåner\nKontakta oss\nWebhallens nyhetsbrev\nEmail\nSkriv upp mig!\n© 1999-2026 Webhallen Sverige AB, Org.Nr: 556558-8224",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/395518-Anker-Prime-Power-Bank-20100mAH-220W-Black",
+    "text": "Anker Prime Power Bank 20100mAH, 220W - Black"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398415-Centurion-LPC-C3000-Laptop-Charger-65W",
+    "text": "Centurion LPC-C3000 - Laptop Charger 65W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB#p-overview",
+    "text": "Översikt"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB#p-reviews",
+    "text": "Recensioner"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB#p-questions",
+    "text": "Frågor"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB#p-specs",
+    "text": "Specifikationer"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB#p-info",
+    "text": "Produktinfo"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/374061-Andersson-LPC-C2000-Laptopladdare-65W",
+    "text": "Andersson LPC-C2000 - Laptopladdare 65W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402595-ASUS-RT-BE90U-Router-WiFi-7",
+    "text": "-1 400 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/397262-ASUS-TUF-Gaming-VG27AQE5A",
+    "text": "-1 200 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/368505-ASUS-RT-BE58U-WiFi-7-AiMesh-4K-QAM-MLO-AI-Detection-2-5G-WANLAN-port",
+    "text": "-1 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/376318-ASUS-ZenWiFi-BD4-1-pack-White",
+    "text": "-800 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396346-ASUS-Vivobook-16-D1607GA-MB044W-16-Ryzen-AI-7-445-AMD-Radeon-Graphics-16GB-512GB",
+    "text": "-1 509 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/401219-MSI-Modern-14S-AI-G3M-14-WUXGA-OLED-Core-Ultra-7-355-16GB-512GB-Win-11",
+    "text": "-7 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398218-Centurion-Lite-L1-15-6-Ryzen-3-3200U-8GB-256GB-Win-11",
+    "text": "Centurion Lite L1"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398215-Centurion-Edge-E2-16-Core-Ultra-5-115U-16GB-512GB-Win-11",
+    "text": "Centurion Edge E2"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396344-ASUS-Vivobook-14-F1404VA",
+    "text": "-2 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399452-Acer-Aspire-14-AI-A14-A71M-14-WUXGA-OLED",
+    "text": "Acer Aspire 14 AI A14-A71M 14\" WUXGA OLED"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W",
+  "checkedAt": "2026-12-01T06:47:44.035Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W",
+  "title": "ASUS VivoBook S14 S5406SAL-SF312W - Laptop / Bärbar dator | Webhallen",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "ASUS VivoBook S14 S5406SAL-SF312W",
+    "brand": "ASUS",
+    "sku": 402308,
+    "mpn": "S5406SAL-SF312W",
+    "offers": [
+     {
+      "price": "10990.00",
+      "currency": "SEK",
+      "availability": "http://schema.org/OutOfStock",
+      "seller": "Webhallen"
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "ogTitle": "ASUS VivoBook S14 S5406SAL-SF312W"
+  },
+  "buyButtons": [
+   "Lägg i varukorg"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "10 990 kr",
+   "1 990 kr",
+   "1 200 kr",
+   "2 290 kr",
+   "3 490 kr",
+   "1 000 kr",
+   "1 290 kr",
+   "1 790 kr",
+   "1 400 kr",
+   "3 190 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord",
+    "tangentbord, en stor pekplatta och en ASUS AiSense-kamera",
+    "tangentbord, en högtalare eller ett headset kan du göra det enkelt",
+    "svensk tangentbordslayout",
+    "Tangentbord, Pekplatta"
+   ],
+   "ram": [
+    "16 GB LPDDR5X",
+    "16 GB LPDDR5X Memory on Package"
+   ],
+   "os": [
+    "Windows 11 Home / Artikelnr: 4",
+    "Windows 11",
+    "Windows 11 Home"
+   ],
+   "warranty": [
+    "garanti",
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [
+    "Batteripack / Powerbank / 20000 mAh / Svart",
+    "batteritid på upp till 27 timmar och en fängslande ASUS Lumina OLED-skärm",
+    "BatteriTeknik: Litiumjon"
+   ],
+   "condition": [
+    "skickar med ett datorställ i kartong som man får bygga ihop själv",
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "Frakt från: 0 kr",
+    "Lagerstatus",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": [
+    "Laddare ingår ej",
+    "Charger 65W",
+    "laddare ingår: No",
+    "laddare 65W"
+   ]
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nKampanjer\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nDatorer & Tillbehör\nLaptop / Bärbar dator\nStandard\nASUS VivoBook S14 S5406SAL-SF312W\n14\" / 1920 x 1200 / 60 Hz / Core Ultra 5 / 226V / 16 GB / 512 GB / Intel Arc Graphics / Windows 11 Home / Artikelnr: 402308 (1068126)\n4.3\n(4)\nSpara\n \n10 990 kr\nVarianter / Fyndvaror\nLaddare ingår ej\n45 - 65 W USB PD\nHar du allt du behöver?\nAnker Prime Power Bank 20100mAH, 220W - Black\nBatteripack / Powerbank / 20000 mAh / Svart\n1 990 kr\nCenturion LPC-C3000 - Laptop Charger 65W\nAC-adapter till laptops / Strömadapter / 65 watt / 3.2 cm / Svart\n399 kr\nVisa fler\nLägg i varukorg\nFrakt från: 0 kr. Eller hämta gratis i butik.\nLagerstatus \nWebblager \n18 st\nButiker\nButiker \n1-3 dagar\nVisa alla butiker\nFramröstad topprecension\njt12\nLvl 12 Conjurer\nUtmärkt\nASUS Vivobook 14 F1404VA\nÖversikt\nRecensioner\nFrågor\nSpecifikationer\nProduktinfo\nÖversikt\nIntel® Core™ Ultra 5-processor 226V\n512 GB M.2\n16 GB LPDDR5X\n14\" WUXGA Lumina OLED-skärm\nIntel® Arc™ Graphics\nASUS Vivobook S 14\nObs! Den här modellen har inte ett bakgrundsbelyst tangentbord.\nASUS Vivobook S 14 lyfter upplevelsen av en bärbar dator genom att blanda avancerad teknik med en ren, minimalistisk design. Den har en Intel Core Ultra 5-processor (Series 2) för exceptionell prestanda, en dedikerad Copilot-knapp för mer AI-utforskning, en slimmad konstruktion på 1,3 kg, en betydande batteritid på upp till 27 timmar och en fängslande ASUS Lumina OLED-skärm. Den har också ett ergonomiskt utformat tangentbord, en stor pekplatta och en ASUS AiSense-kamera. Den här bärbara datorn är den perfekta följeslagaren för det moderna livet.\nIntel® Core™ Ultra 5-processor 226V\nIntel® Arc™ Graphics\n14\" WUXGA Lumina OLED-skärm\n16 GB LPDDR5X Memory on Package\n512 GB M.2 NVMe™ PCIe® 4.0 SSD\nEnkelhet möter raffinemang\nASUS Vivobook S 14 OLED speglar din förstklassiga smak på ett avslappnat sätt. Den slimmade och stilrena designen, tillsammans med den raffinerade CNC-ingraverade logotypen, representerar essensen av enkelhet och raffinemang. Den finns i två moderna färgalternativ, Neutral Black eller Mist Blue, och passar en mängd olika personliga stilar. Den mångsidiga, koniska unibody-designen förbättrar inte bara datorns övergripande soliditet och stabilitet, utan bidrar också till dess eleganta estetik, vilket gör den till ett enastående val för de som uppskattar både form och funktion.\nKraftfull prestanda\nASUS Vivobook S 14 OLED är inte bara visuellt slående, den levererar också imponerande prestanda. Oavsett om du redigerar bilder, skapar presentationer eller streamar videor hanterar den bärbara datorn allt med lätthet. Genom att integrera ASUS Memory Allocation Management säkerställer den optimal användning av minnesresurserna, vilket ökar prestandan i spel, skapande och AI-applikationer. ASUS Vivobook S 14 OLED har också en dedikerad Copilot-tangent – bara ett klick för oändlig utforskning. Den här funktionen ger snabb tillgång till AI-funktioner, vilket ökar din effektivitet och kreativitet i olika uppgifter.\nLyfter effektiv kraft till högsta nivå\nASUS Vivobook S 14 använder den blixtsnabba Intel Core Ultra 5-processorn (Series 2) för att förbättra alla uppgifter. I Full Speed-läge kan den öka CPU-prestandan upp till 35 W TDP och använda Intel CPU-teknik för att öka bildfrekvensen i krävande situationer. Den är anpassad för att matcha din hastighet\nEnklare och snabbare anslutningar\nASUS Vivobook S 14 har alla portar du behöver för att koppla samman dina enheter. Oavsett om du vill ansluta en extern skärm, en mus, ett tangentbord, en högtalare eller ett headset kan du göra det enkelt.\nEnkel upplåsning, integritetsskyddad\nHur enkelt kan säkerhet och integritet vara? ASUS Vivobook S 14 har en avancerad IR-kamera som möjliggör lösenordsfri inloggning på bara fem sekunder, vilket ger snabb åtkomst och robust säkerhet. Dessutom finns fysiskt skydd av webbkameran för att skydda din integritet omedelbart.\nLäs mer\nRecensioner\n(4)\nSnittbetyg\n(4 st)\nBetygsätt produkt\nSortera efter: Nyast först\nFramröstad topprecension\ntvå månader sedan\njt12\nLvl 12 Conjurer\n2\n0\nUtmärkt\nASUS Vivobook 14 F1404VA\nelva månader sedan\nolof.brandt\nVerifierad köpare\nLvl 24 Master of the Elements\n1\n0\nTyvärr besviken. Känns inte helt hundra i kvalitén och har en rad små irriterande saker som gör att den inte är klockren. Wifi strular och ibland startar den inte upp som den ska från \"viloläge\". Dessvärre inget som händer tillräckligt ofta och är enkelt att upprepa, då det bara är ibland, så det är svårt att reklamera.\nNär maskinen är igång och funkar är den trevlig, men känns som ett måndagsexemplar.\nASUS Vivobook S14 D3407KA-SF024W OLED / 14'' / AI 7 350 / 16GB / 512GB\nungefär ett år sedan\nArgentha\nVerifierad köpare\nLvl 20 Mother Superior\n0\n0\nSnabb allt att önska. bra pris på kanpanj.\nASUS Vivobook S M5406WA-PP062W OLED / 14'' / AI R9 365 / 32GB / 1TB\nungefär ett år sedan\nPatrik_haggstrom\nVerifierad köpare\nLvl 24 Tyrant Despot\n0\n0\nHelt okej dator för priset.\nEn liten rolig grej, är att de skickar med ett datorställ i kartong som man får bygga ihop själv.\nASUS Vivobook S14 D3407KA-SF024W OLED / 14'' / AI 7 350 / 16GB / 512GB\nFrågor & svar\n(2)\nStäll en fråga\nNo-Face\n19 dagar sedan\n0\n0\nFråga: Har laptopen svensk tangentbordslayout?\nSvara No-Face\nmattias\nLvl 24 Master of the Elements\n18 dagar sedan\n0\n0\nSvar: Ja! Å Ä Ö finns med :D\nMugglund\nLvl 5 Adept\nungefär två månader sedan\n0\n0\nFråga: Tja. Har ni nått datum när den kommer in igen? Kan jag lägga en beställning?\nSvara Mugglund\nmattias\nLvl 24 Master of the Elements\n29 dagar sedan\n0\n0\nSvar: Hejsan! Vi har en beställning mot leverantören som förhoppningsvis inkommer inom 1-2 veckor (2/11)\nTekniska specifikationer\nNeural processor enhet (NPU)NPU-prestanda upp till (TOPS): 40 TOPS\nMiljöstandarderENERGY STAR-certifierad: Ja\nBatteriTeknik: Litiumjon\nProgramvaraMicrosoft Copilot: Yes\nNätverkDatalänkprotokoll: IEEE 802.11be (Wi-Fi 7), Bluetooth 5.4, IEEE 802.11ax (Wi-Fi 6), IEEE 802.11ac, IEEE 802.11n, IEEE 802.11g, IEEE 802.11a, IEEE 802.11b\nTrådlöst protokoll: 802.11a/b/g/n/ac/ax/be, Bluetooth 5.4\nBildskärmUpplösning: 1920 x 1200\nTyp: OLED\nUppdateringsfrekvens: 60 Hz\nDiagonal storlek (metrisk): 35.6 cm\nBredbildsskärm: Ja\nSkärmstorlek: 14 tum\nMedföljande OSFamilj: Windows 11\nUtgåva: Windows 11 Home\nOperativsystem: Windows 11 Home\nMått och viktBredd: 31.05 cm\nVikt: 1.3 kg\nHöjd: 1.59 cm\nLängd: 22.19 cm\nProcessorProcessorfamilj: Core Ultra 5\nGeneration: Serie 2\nProcessor: 226V\nTillverkare: Intel\nAntal processorkärnor: 8-kärnor\nLjudingångTyp: Arraymikrofon\nHeaderModell: S5406SAL-SF312W\nTillverkare: ASUS\nFörpackad kvantitet: 1\nProduktlinje: ASUS VivoBook S14\nMärke: ASUS\nSystemEmbedded Security: Firmware Trusted Platform Module (TPM) Security Chip with Microsoft Pluton\nPlattform: Windows\nHårddiskkapacitet: 512 GB\nNotebook-typ: Notebook\nAI-nivå: Copilot+ PC\nRAMRAM storlek: 16 GB\nRAM Teknik: LPDDR5X SDRAM\nEU: s regler för kraftanordningarUSB Power Delivery: Yes\nUSB-C-laddare ingår: No\nEffekt levererad: 45 - 65 W\nHårddiskHårddiskutrymme: 512 GB\nTyp: SSD\nEgenskaper för hårddisk: NVM Express (NVMe)\nSSD-formfaktor: M.2 2280\nInmatningsenhetTyp: Tangentbord, Pekplatta\nService och supportTyp: 1 års garanti\nKortläsareFlashminne som stöds: microSD\nOptisk lagringEnhetstyp: Ingen optisk drivenhet\nTyp: Ingen\nGränssnittssammanfattningAntal HDMI-portar: 1\nAntal USB 3.0-portar: 2\nAntal USB-C-portar: 2\nUSB-C-funktioner: USB Power Delivery\nVideoutgångGrafikkort: Intel Arc Graphics\nGrafikprocessorserie: Intel Arc-grafik\nDiverseFärgkategori: Silver\nFärg: Cool silver\nReparationsbarhetsindex: 8.4\nCacheminneInstallerad storlek: 8 MB\nVisa fler specifikationer\nProduktinfo\nProduktspecifikationer\nRelease 2026-09-22\nVårt artikelnr 402308\nTillverkarens artikelnr S5406SAL-SF312W\nTillverkare ASUS\nAndra kunder har även köpt\nAndersson LPC-C2000 - Laptopladdare 65W\nAC-adapter till laptops / Strömadapter - AC / USB-C / 65 watt / 9.5 cm / Svart\n399 kr\nCenturion LPC-C3000 - Laptop Charger 65W\nAC-adapter till laptops / Strömadapter / 65 watt / 3.2 cm / Svart\n399 kr\n-1 200 kr\nASUS TUF Gaming VG27AQE5A\nGamingskärm / 27\" / IPS / 2560 x 1440 / 165 Hz / 0.3 ms / AMD FreeSync Premium, VESA Adaptive-Sync / Lutning\nD\nA\n↑\nG\nProduktblad\n2 290 kr\n3 490 kr\n-1 000 kr\nASUS RT-BE58U / WiFi 7 / AiMesh / 4K-QAM / MLO / AI Detection 2.5G WAN/LAN port\nTrådlös router / BE3600 / 802.11a/b/g/n/ac/ax/be / Svart\n1 290 kr\n2 290 kr\n-800 kr\nASUS ZenWiFi BD4 1 pack - White\nTrådlös router / 802.11a/b/g/n/ac/ax/be / Vit\n990 kr\n1 790 kr\n-1 400 kr\nASUS RT-BE90U Router WiFi 7\nTrådlös router / BE9400 / 802.11a/b/g/n/ac/ax/be / Svart\n1 790 kr\n3 190 kr\nSida 1 av 3\nLiknande produkter\n-1 009 kr\nASUS Vivobook 16 | Ryzen 5 | 16GB | 512GB\n16\" / 1920 x 1200 / 60 Hz / Ryzen 5 / 16 GB / 512 GB / AMD Radeon 660M / Windows 11 Home\n7 990 kr\n8 999 kr\n-3 000 kr\nASUS Vivobook S D5406KA-QD179W\n14\" / 1920 x 1200 / 60 Hz / Ryzen AI 5 / 24 GB / 512 GB / AMD Radeon 840M / Windows 11 Home\n11 990 kr\n14 990 kr\n-2 009 kr\nASUS Vivobook 14 F1404VA\n14\" / 1920 x 1080 / 60 Hz / Core 7 / 150U / 16 GB / 512 GB / Intel Graphics / Windows 11 Home\n7 490 kr\n9 499 kr\n-3 000 kr\nASUS Vivobook Go 15 L1504FA\n15.6\" / 1920 x 1080 / 60 Hz / Ryzen 3 / 8 GB / 256 GB / AMD Radeon 610M / Windows 11 Home\n5 990 kr\n8 990 kr\nAcer Aspire 14 AI A14-A71M\n14\" / 1920 x 1200 / Ryzen AI 5 / 16 GB / 512 GB / AMD Radeon 840M / Windows 11 Home\n14 990 kr\n-1 509 kr\nASUS Vivobook 16 D1607GA-MB044W / 16\" / Ryzen AI 7 445 / AMD Radeon Graphics / 16GB / 512GB\n8 490 kr\n9 999 kr\nSida 1 av 3\nDu tittade nyligen på\nASUS VS14 D3407GA-SF034W\n14\" / 1920 x 1200 / 60 Hz / Ryzen AI 7 / 32 GB / 1 TB / AMD Radeon 840M / Windows 11 Home\n14 990 kr\nWebhallen skickar beställda varor som finns i vårt webblager inom 24 timmar om du väljer expressfrakt. Alla priser är i svenska kronor inklusive moms och gäller även i butik.\nVisa priser inklusive moms\nInformation\nKöpvillkor\nLeveransvillkor\nGarantivillkor\nÅngerrätt och öppet köp\nReklamation\nPersonuppgifter\nIntegritetspolicy\nCookieinställningar\nBlack Friday\nOm Webhallen\nVåra butiker\nOm Webhallen\nMiljöpolicy\nLediga tjänster\nTillverkare\nWebhallen Företag\nKöp presentkort\nMedlemsförmåner\nKontakta oss\nWebhallens nyhetsbrev\nEmail\nSkriv upp mig!\n© 1999-2026 Webhallen Sverige AB, Org.Nr: 556558-8224",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/395518-Anker-Prime-Power-Bank-20100mAH-220W-Black",
+    "text": "Anker Prime Power Bank 20100mAH, 220W - Black"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/398415-Centurion-LPC-C3000-Laptop-Charger-65W",
+    "text": "Centurion LPC-C3000 - Laptop Charger 65W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W#p-overview",
+    "text": "Översikt"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W#p-reviews",
+    "text": "Recensioner"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W#p-questions",
+    "text": "Frågor"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W#p-specs",
+    "text": "Specifikationer"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402308-ASUS-VivoBook-S14-S5406SAL-SF312W#p-info",
+    "text": "Produktinfo"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/374061-Andersson-LPC-C2000-Laptopladdare-65W",
+    "text": "Andersson LPC-C2000 - Laptopladdare 65W"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/397262-ASUS-TUF-Gaming-VG27AQE5A",
+    "text": "-1 200 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/368505-ASUS-RT-BE58U-WiFi-7-AiMesh-4K-QAM-MLO-AI-Detection-2-5G-WANLAN-port",
+    "text": "-1 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/376318-ASUS-ZenWiFi-BD4-1-pack-White",
+    "text": "-800 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/402595-ASUS-RT-BE90U-Router-WiFi-7",
+    "text": "-1 400 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/403190-ASUS-Vivobook-16-Ryzen-5-16GB-512GB-16-AMD-Ryzen-5-150-Win-11-D1605NAQ-SH165W",
+    "text": "-1 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/384996-ASUS-Vivobook-S-D5406KA-QD179W-14-AI-5-340-24GB-512GB",
+    "text": "-3 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396344-ASUS-Vivobook-14-F1404VA",
+    "text": "-2 009 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394561-ASUS-Vivobook-Go-15-L1504FA",
+    "text": "-3 000 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/399464-Acer-Aspire-14-AI-A14-A71M",
+    "text": "Acer Aspire 14 AI A14-A71M"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/396346-ASUS-Vivobook-16-D1607GA-MB044W-16-Ryzen-AI-7-445-AMD-Radeon-Graphics-16GB-512GB",
+    "text": "-1 509 kr"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/394557-ASUS-VS14-D3407GA-SF034W-14-Ryzen-AI-7-445-32GB-1TB",
+    "text": "ASUS VS14 D3407GA-SF034W"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062",
+  "checkedAt": "2026-12-01T06:47:51.117Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062",
+  "title": "Asus ExpertBook P3 R5 16/512 14\" bärbar dator - Elgiganten",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Asus ExpertBook P3 R5 16/512 14\" bärbar dator",
+    "brand": "Asus",
+    "sku": "1055062",
+    "mpn": "PM3406CKA-LY0674XWEW",
+    "gtin": "4711636537827",
+    "offers": [
+     {
+      "price": "12995",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Elgiganten"
+     },
+     {
+      "price": "10396",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Elgiganten"
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "ogTitle": "Asus ExpertBook P3 R5 16/512 14\" bärbar dator"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn",
+   "...\nVisa mer\nStörre inköpsbehov? Be om offert här!"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "1 599 kr",
+   "1 799 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord och muspaket (grafit)",
+    "tangentbordet och den integrerade Full HD-webbkameran bidrar till datorns funktionalitet fö"
+   ],
+   "ram": [
+    "16 GB RAM och 512 GB SSD",
+    "16 GB DDR5 RAM, 512 GB SSD-lagring",
+    "16 GB DDR5 RAM",
+    "64 GB DDR5-minne med dubbla kanaler och upp till 3 TB lagringsutrymme",
+    "16 GB DDR5-minne och en 512 GB PCIe NVMe SSD",
+    "16 GB DDR5 RAM på 5600 MT/s och en 512 GB M",
+    "64 GB RAM"
+   ],
+   "os": [
+    "Windows 11 Secured-core-teknik",
+    "Windows 11 Pro erbjuder enhete"
+   ],
+   "warranty": [
+    "Garantikort"
+   ],
+   "returns": [
+    "öppet köp",
+    "öppet köp för klubbmedlemmar"
+   ],
+   "battery": [
+    "batteritid, stöd för snabbladdning via USB‑C samt avancerade anslutningsmöjligheter, in",
+    "batteri",
+    "batteriet ger upp till 19 timmars driftstid och stöder snabbladdning via USB‑C med en l"
+   ],
+   "condition": [
+    "Outlet"
+   ],
+   "delivery": [
+    "Leverans",
+    "leveransinformation",
+    "I lager online",
+    "i lager online",
+    "i lager online | Finns i lager i 1 butik(er)",
+    "leverans",
+    "Leverans- och installationsavtal"
+   ],
+   "charger": [
+    "Laddare ingår ej",
+    "laddare inte ingår i förpackningen"
+   ]
+  },
+  "text": "Hoppa över navigation\nKundtjänst\nPrivatkundFöretagskund\nMina Favoriter\nMeny\nHitta butik\nLogga in\nKundvagn\nAsus ExpertBook P3 R5 16/512 14\" bärbar dator\nDenna produkt har ännu inte blivit bedömd.\n0\n12 995.-\nLägg i kundvagn\nDatorer & Kontor\nDatorer\nLaptop\nAsus ExpertBook P3 R5 16/512 14\" bärbar dator\nVarukod 1055062\nDenna produkt har ännu inte blivit bedömd.\n0\nKort om produkten\nAsus ExpertBook P3 (PM3406) R5 16/512 är en 14-tums bärbar dator med AMD Ryzen 5-processor, 16 GB RAM och 512 GB SSD. Den har biometrisk inloggning och ett aluminiumchassi med en vikt på 1,48 kg, anpassat för yrkesverksamma på språng.\nLäs mer om produkten\nTeknisk specifikation\nAMD Ryzen AI R5-330 processor\n14\" LED-skärm\n16 GB DDR5 RAM, 512 GB SSD-lagring\nSe alla specifikationer\nLevereras med Windows Pro-licens\nDenna dator kommer med Windows Pro-licens, som är särskilt anpassat för företag. Med större fokus på säkerhet och flera anpassade funktioner är det ett självklart val för ditt företag.\n...\nVisa mer\nLevereras med Windows Pro-licens\nLäs mer\nStörre inköpsbehov? Be om offert här!\nHar du behov av ett större antal datorer här och nu, eller över tid? Kontakta oss så återkommer en av våra företagssäljare, med offert för bästa pris!\n...\nVisa mer\nStörre inköpsbehov? Be om offert här!\nLäs mer\nSe pris utan moms?\nGå till Elgiganten företag.\n12 995.-\nOutlet-pris från 9097.-\nSe alternativ för delbetalning\nLaddare ingår ej\n55-65\nUSB PD\nLevereras med Windows Pro-licens\n+1 kampanjer och information\nTrade-in:\nUppgradera för mindre\nByt in din enhet och använd dess värde som delbetalning mot en ny enhet.\nBeräkna ditt inbytesvärde\nRekommenderade tillbehör:\nMicrosoft 365 Business Standard - PC Windows, Mac OSX (12 months)\n1599.-\nLogitech MX Keys S trådlöst tangentbord och muspaket (grafit)\n1799.-\nLeverans\nHämta i butik\nAnge postnummer för leveransinformation\nI lager online\nTillgänglig i 9 butik(er)\nLägg i kundvagn\nJämför\nSpara\n30 dagars öppet köp\n50 dagars öppet köp för klubbmedlemmar\nFåtal kvar!Bara 9 st kvar i lager online.\nProduktbeskrivning\n1:00\nAMD Ryzen™ AI 5 330 processor \n16 GB DDR5 RAM\n512 GB NVMe™ PCIe® 4.0 SSD \nCoPilot+ PC \nAluminum chassis \nASUS ExpertBook P3\nASUS ExpertBook P3 är byggd för dagens flexibla företag och levererar prestanda i affärsklass i ett bärbart, säkert paket. Med AMD Ryzen™ AI 5 processor klarar den vardagens arbetsbelastning och AI-applikationer med säkerhet. Den skarpa WUXGA-skärmen med antireflexbehandling och utbyggbarhet med dubbla SSD-enheter gör den idealisk för mobil produktivitet. För säkerhet har ASUS ExpertBook P3 ASUS ExpertGuardian, inklusive ett NIST SP 800-155-kompatibelt BIOS, en inbyggd fingeravtryckssensor och ett TPM 2.0-chip – vilket säkerställer att dina känsliga data förblir skyddade oavsett var du arbetar.\nDen snabbaste AMD-drivna ExpertBook\nASUS ExpertBook P3 är ASUS kraftfullaste ExpertBook Copilot+ PC, byggd med en AMD Ryzen™ AI 5 processor och upp till 50 NPU TOPS för att hantera intensiva uppgifter med lätthet. Den är utformad för affärsanvändare som behöver prestanda utan kompromisser och levereras förinstallerad med ASUS AI ExpertMeet för att effektivisera möten och optimera dagliga arbetsflöden – så att proffs kan vara produktiva och fokuserade var de än befinner sig.\nAI för alla uppgifter\nASUS ExpertBook P3 är utformad för professionella användare som kräver mer och kombinerar en AMD Ryzen™ AI 5 processor med upp till 64 GB DDR5-minne med dubbla kanaler och upp till 3 TB lagringsutrymme på dubbla SSD-enheter. Denna konfiguration garanterar hög hastighet, smidig multitasking och snabb åtkomst till data, vilket gör den idealisk för AI-förbättrad produktivitet.\nASUS ExpertGuardian. Alltid på.\nASUS ExpertGuardian är utvecklad för att ge växande företag trygghet med säkerhetsfunktioner i företagsklass, inklusive ett NIST SP 800-155-kompatibelt BIOS, Windows 11 Secured-core-teknik, biometrisk inloggning med FIDO2-autentisering och fem års uppdateringssupport. Den levereras också med ett 1-årigt McAfee+™ Premium-medlemskap, med AI-driven hot- och deepfake-detektering samt förbättrat skydd mot e-postbedrägerier – så att dina känsliga data förblir säkra från alla håll.\nASUS har fullt förtroende för kvaliteten på våra produkter, och därför har vi lanserat ASUS ZenCare – en unik tjänst som endast erbjuds för ExpertBook-serien.\nMed ZenCare kan du känna dig trygg med att om din ExpertBook får ett tekniskt fel inom det första året av ägande, kommer ASUS inte bara att reparera den utan också återbetala köpesumman. \nFör att utnyttja ZenCare behöver du bara registrera din ExpertBook på ZenCare-webbplatsen inom 15 dagar efter köpet. Få extra skydd utan extra kostnad och njut av total sinnesro.\nLäs mer om ASUS ZenCare på: https://zencare.asus.com/\nAsus ExpertBook P3 R5 16/512 14\" bärbar dator är utrustad med en AMD Ryzen AI5-processor, 16 GB DDR5-minne och en 512 GB PCIe NVMe SSD. Säkerheten förstärks med ansiktsigenkänning och fingeravtrycksläsare, medan aluminiumchassit ger en robust och samtidigt lätt konstruktion med en vikt på endast 1,48 kg. Enheten erbjuder upp till 19 timmars batteritid, stöd för snabbladdning via USB‑C samt avancerade anslutningsmöjligheter, inklusive Wi‑Fi 7 och Bluetooth 5.4.\nPrestanda\nAMD Ryzen AI5-processorn har fyra kärnor och en maximal turbofrekvens på 4,5 GHz för responsiv databehandling. Tillsammans med 16 GB DDR5 RAM på 5600 MT/s och en 512 GB M.2 PCIe NVMe Gen 4 SSD ger denna Copilot+ PC stöd för effektiv multitasking och snabb dataåtkomst.\nSkärm\nDen 14-tums LED-bakbelysta skärmen har en upplösning på 1920 × 1200 och bildförhållandet 16:10, vilket ger en tydlig bildåtergivning. Skärmen erbjuder 300 nits ljusstyrka och en uppdateringsfrekvens på 60 Hz.\nUppgraderingsmöjligheter\nDatorn har två M.2-platser för lagring och stöd för upp till 64 GB RAM. Två RAM-platser finns tillgängliga för framtida uppgraderingar, vilket möjliggör flexibel expansion för förändrade verksamhetsbehov.\nSäkerhet\nDe biometriska säkerhetsfunktionerna inkluderar ansiktsigenkänning och fingeravtrycksläsare. Tillsammans med Windows 11 Pro erbjuder enheten avancerade säkerhets- och hanteringsfunktioner för företagsmiljöer.\nKonstruktion och batteri\nAluminiumchassit bidrar till en hållbar konstruktion och en låg vikt på 1,48 kg. Det 70 Wh stora litiumjonbatteriet ger upp till 19 timmars driftstid och stöder snabbladdning via USB‑C med en lägsta erforderlig effekt på 60 W. Observera att laddare inte ingår i förpackningen. Det bakbelysta tangentbordet och den integrerade Full HD-webbkameran bidrar till datorns funktionalitet för professionell användning.\nAnslutningar\nEnheten erbjuder omfattande anslutningsmöjligheter med Wi‑Fi 7, Bluetooth 5.4, Ethernet (RJ45), två USB‑A 3.2 Gen 1-portar och två USB‑C 3.2 Gen 2-portar med stöd för Power Delivery. HDMI och ett kombinerat 3,5 mm ljuduttag finns också för anslutning av extern utrustning.\nFörpackningen innehåller\nBärbar dator\nGarantikort\nTeknisk specifikation\nMiljö- och säkerhetsinformation\nTjänster\nRecensioner (0)\nDenna produkt har ännu inte blivit bedömd.\n0\nLiknande produkter\nAsus ExpertBook P3 R7 32/512 14\" bärbar dator\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1055058\nAsus ExpertBook B1 Core 5 16/256 14\" bärbar dator\nDenna produkt har blivit bedömd som 3 av 5 möjliga stjärnor.\n3\n1\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1055059\nLenovo ThinkPad E14 Gen 7 14\" laptop 21T0004VMX (svart)\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1047390\nHP ProBook 4 G1q Snap-8C/16/256 14\" bärbar dator\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n946745\nLenovo ThinkPad L14 G5 Core Ultra 5 125U/16GB/256GB 14\" bärbar dator\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1100195\nTillbehör\nMicrosoft 365 Business Standard - PC Windows, Mac OSX (12 months)\nDenna produkt har blivit bedömd som 1.5 av 5 möjliga stjärnor.\n1.5\n2\n1 599.-\nPris 1 599 kr\nI lager online\nLägg i kundvagn\nJämför\n363466\nLogitech MX Keys S trådlöst tangentbord och muspaket (grafit)\nDenna produkt har blivit bedömd som 4.8 av 5 möjliga stjärnor.\n4.8\n954\nLogitech MX Master 3S mus\nMinimalistisk design\nSmart Actions, Smart belysning\n1 799.-\nPris 1 799 kr\nI lager online\nLägg i kundvagn\nJämför\n623530\nBoka & Hämta inom 60 min\n50 dagars öppet köp för klubbmedlemmar\nPrismatch\nKundtjänst\nKundtjänst\nHitta butik/varuhus\nSpåra din leverans\nSupport via fjärrhjälp\nBluffmail m.m.\nKontakta oss\nÅngra din beställning\nInformation\nLeverans- och installationsavtal\nCookies på Elgiganten\nMarketplace\nPersonuppgiftspolicy\nVisselblåsning\nInspiration\nKampanjer\nGuider & inspiration\nJulklappstips 2026\nBlack Friday / Black Week 2026\nMellandagsrea 2026\nOm Elgiganten\nOm oss\nOm Elkjøp Nordic\nLedningsgrupp\nJobba hos oss\nElgigantenfonden\nElgiganten Företag\nKundklubb\nPressrum\nHållbarhet\nKöpvillkor\nProduktkategorier\nVarumärken\nTillgänglighetsredogörelse\nReklamationsrätt\nCookieinställningar\n©2026 Elgiganten AB. All rights reserved. Organisationsnummer: 556471-4474.\nProdukter valda för jämförelse: 0.",
+  "links": [
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062#main-content",
+    "text": "Hoppa över navigation"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062",
+    "text": "Privatkund"
+   },
+   {
+    "href": "https://www.elgiganten.se/foretag/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062",
+    "text": "Företagskund"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062#reviews",
+    "text": "Denna produkt har ännu inte blivit bedömd. 0"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062#description",
+    "text": "Läs mer om produkten"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062#specifications",
+    "text": "Se alla specifikationer"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/asus-expertbook-p3-r5-16512-14-barbar-dator/1184395",
+    "text": "från 9097.-"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/mjukvara/microsoft-office/microsoft-365-business-standard-pc-windows-mac-osx-12-months/363466",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datortillbehor/mus-tangentbord/set-med-tangentbord-mus/logitech-mx-keys-s-tradlost-tangentbord-och-muspaket-grafit/623530",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/LAPINSR01",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/LAPINSTHER01",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/LAPINS12",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/EWNBPC60",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/LAPINSTHE12",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/SUPPORT06COMP",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/SUPPORT12COMP",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/SUPPORT24COMP",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/SUPPORT36COMP",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r7-32512-14-barbar-dator/1055058",
+    "text": "Asus ExpertBook P3 R7 32/512 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-b1-core-5-16256-14-barbar-dator/1055059",
+    "text": "Asus ExpertBook B1 Core 5 16/256 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-thinkpad-e14-gen-7-14-laptop-21t0004vmx-svart/1047390",
+    "text": "Lenovo ThinkPad E14 Gen 7 14\" laptop 21T0004VMX (svart)"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/hp-probook-4-g1q-snap-8c16256-14-barbar-dator/946745",
+    "text": "HP ProBook 4 G1q Snap-8C/16/256 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-thinkpad-l14-g5-core-ultra-5-125u16gb256gb-14-barbar-dator/1100195",
+    "text": "Lenovo ThinkPad L14 G5 Core Ultra 5 125U/16GB/256GB 14\" bärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/asus-expertbook-p3-r5-16512-14-barbar-dator/1055062#tillbehor",
+    "text": "Tillbehör"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1",
+  "checkedAt": "2026-12-01T06:47:59.639Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1",
+  "title": "MSI Stealth 15M A11UEK-079NE / 15.6\" / FHD / 144Hz / i7-11375H / 16GB / 512GB / RTX 3060 / Win 10 (Fyndvara klass 1) - Datorer & Tillbehör | Webhallen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "MSI Stealth 15M A11UEK-079NE / 15.6\" / FHD / 144Hz / i7-11375H / 16GB / 512GB / RTX 3060 / Win 10 (Fyndvara klass 1)"
+  },
+  "buyButtons": [
+   "Lägg i varukorg"
+  ],
+  "buyable": true,
+  "oosText": [
+   "Ej i lager"
+  ],
+  "priceTexts": [
+   "18 990 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "Tangentbord"
+   ],
+   "ram": [],
+   "os": [
+    "Windows 10 / Artikelnr: 344390",
+    "Windows 11",
+    "Windows 10"
+   ],
+   "warranty": [
+    "garantitid kan skilja sig från denna originaltext",
+    "garanti",
+    "Garantivillkor"
+   ],
+   "returns": [
+    "öppet köp (60 dagar för medlemmar) och täcks av samma skydd som konsu",
+    "Ångerrätt och öppet köp"
+   ],
+   "battery": [],
+   "condition": [
+    "Fyndvara",
+    "FYNDVARA",
+    "skick",
+    "skickar beställda varor som finns i vårt webblager inom 24 timmar"
+   ],
+   "delivery": [
+    "frakt över 800 kr",
+    "Frakt från: 0 kr",
+    "Lagerstatus",
+    "i lager",
+    "frakt",
+    "Leveransvillkor"
+   ],
+   "charger": []
+  },
+  "text": " \n \nLogga in\nSkapa konto\nLogga in\n Samla XP till ditt konto\n Spara kvitton digitalt\nInte medlem? Skapa konto\n \nSpel\nGaming\nDatorer & Tillbehör\nDatorkomponenter\nNätverk & Smarta Hem\nTV, Ljud & Bild\nApple\nMobil\nHem & Hälsa\nLeksaker & Hobby\nFyndvaror\nKampanjer\nFri frakt över 800 kr.\nKundservice\nButiker\nFöretag\nCardboard\nFyndvaror\nDatorer & Tillbehör\nDatorer\nBärbara\nMSI Stealth 15M A11UEK-079NE (Fyndvara klass 1)\nGaming laptop / 15.6\" / 1920 x 1080 / 144 Hz / Core i7 / I7-11375H / 16 GB / 512 GB / NVIDIA GeForce RTX 3060 / Windows 10 / Artikelnr: 344390 (X1016464)\nSpara\n FYNDVARA\nFYNDVARA KLASS 1\n \n18 990 kr\n Fyndvarupris!\nLägg i varukorg\nFrakt från: 0 kr. Eller hämta gratis i butik.\nLagerstatus \nWebblager \n1 st\nButiker\nBredden (InfraCity) \n1 st\nHötorget, Sveavägen \nEj i lager\nFridhemsplan \nEj i lager\nRingen \nEj i lager\nVisa alla butiker\nÖversikt\nRecensioner\nFrågor\nSpecifikationer\nProduktinfo\nÖversikt\nFyndvara\nFYNDVARA KLASS 1: Nyskick\nProdukten kan vara öppnad och testad. Komplett med alla tillbehör. I viss mån kan det saknas ej väsentlig plast- eller pappersskydd på produkten. I vissa fall kan det förekomma skador på kartongen. Produkten kan då ha packats upp för kontroll. Samtliga fyndvaror kommer med 30 dagars öppet köp (60 dagar för medlemmar) och täcks av samma skydd som konsumentköplagen ger övriga produkter.\nFyndvaror Klass 2: Bärbara datorer i denna klass kan sakna manual och yttre skyddsplast. Pixelfel på skärmen kan även förekomma.\nFyndvaror Klass 3: Bärbara datorer i denna klass kan även sakna extra adaptrar (t.ex. USB-C till HDMI-adapter) eller datorsleeve om dessa ingår i originalprodukten. Pixelfel på skärmen kan även förekomma.\nFör mer information om klassystemet se Fyndvaror\nOriginalbeskrivning\nNedan följer originalproduktens specifikation. Observera att kartong, tillbehör och garantitid kan skilja sig från denna originaltext.\nUppgradera kostnadsfritt till Windows 11\nLäs mer på: https://www.msi.com/Landing/windows11\nRecensioner\n(0)\nBetygsätt produkt\nDenna produkt har ännu inte blivit recenserad!\nFrågor & svar\n(0)\nStäll en fråga\nInga frågor har ännu ställts på denna produkt\nTekniska specifikationer\nVideominneInstallerad storlek: 6 GB\nRAMRAM storlek: 16 GB\nAntal kortplatser: 2\nTomma kortplatser: 0\nMinneshastighet: 3200 MHz\nRAM Teknik: DDR4 SDRAM\nGränssnittssammanfattningAntal USB-C-portar: 2\nAntal HDMI-portar: 1\nAntal USB 3.0-portar: 2\nInmatningsenhetBakgrundsbelysning: Ja (RGB)\nTyp: Pekplatta, Tangentbord\nHårddiskSSD-formfaktor: M.2\nTyp: SSD\nEgenskaper för hårddisk: NVM Express (NVMe)\nHårddiskutrymme: 512 GB\nVideoutgångGrafikprocessorserie: GeForce RTX\nDedikerat grafikkort: Ja\nGrafikkort: NVIDIA GeForce RTX 3060\nSystemPlattform: Windows\nHårddiskkapacitet: 512 GB\nNotebook-typ: Notebook\nProcessorGeneration: 11\nAntal processorkärnor: 4-kärnor\nProcessor: I7-11375H\nTillverkare: Intel\nProcessorfamilj: Core i7\nOptisk lagringEnhetstyp: Ingen optisk drivenhet\nTyp: Ingen\nDiverseFärgkategori: Grå\nFärg: Grå\nBildskärmTyp: LED\nDiagonal storlek (metrisk): 39.6 cm\nBredbildsskärm: Ja\nUppdateringsfrekvens: 144 Hz\nUpplösning: 1920 x 1080\nSkärmstorlek: 15.6 tum\nMedföljande OSUtgåva: Windows 10\nFamilj: Windows 10\nOperativsystem: Windows 10\nNätverkTrådlöst protokoll: Bluetooth 5.1, 802.11a/b/g/n/ac/ax\nDatalänkprotokoll: Bluetooth 5.1, 802.11ax, IEEE 802.11ac, IEEE 802.11n, IEEE 802.11g, IEEE 802.11a, IEEE 802.11b\nKortläsareFlashminne som stöds: microSD\nHeaderFörpackad kvantitet: 1\nTillverkare: MSI\nMärke: MSI\nModell: A11UEK-079NE\nProduktlinje: MSI Stealth 15M\nService och supportTyp: 2 års garanti\nMått och viktVikt: 1.78 kg\nHöjd: 1.595 cm\nLängd: 24.8 cm\nBredd: 35.83 cm\nProgramvaraTyp: MSI APP Player, NVIDIA GeForce Experience, Nahimic Audio Enhancer 3, Nahimic VR, MSI True Color 2.0, Microsoft Office 2016 (30 dagars provperiod), Killer Network Manager, MSI Dragon Gaming Center, SteelSeries Engine 3, Norton Internet Security (60 dagars prov), WinZip\nVisa fler specifikationer\nProduktinfo\nProduktspecifikationer\nRelease 2021-04-16\nVårt artikelnr 344390\nTillverkarens artikelnr 9S7-156311-079\nTillverkare MSI\nWebhallen skickar beställda varor som finns i vårt webblager inom 24 timmar om du väljer expressfrakt. Alla priser är i svenska kronor inklusive moms och gäller även i butik.\nVisa priser inklusive moms\nInformation\nKöpvillkor\nLeveransvillkor\nGarantivillkor\nÅngerrätt och öppet köp\nReklamation\nPersonuppgifter\nIntegritetspolicy\nCookieinställningar\nBlack Friday\nOm Webhallen\nVåra butiker\nOm Webhallen\nMiljöpolicy\nLediga tjänster\nTillverkare\nWebhallen Företag\nKöp presentkort\nMedlemsförmåner\nKontakta oss\nWebhallens nyhetsbrev\nEmail\nSkriv upp mig!\n© 1999-2026 Webhallen Sverige AB, Org.Nr: 556558-8224",
+  "links": [
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1#p-overview",
+    "text": "Översikt"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1#p-reviews",
+    "text": "Recensioner"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1#p-questions",
+    "text": "Frågor"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1#p-specs",
+    "text": "Specifikationer"
+   },
+   {
+    "href": "https://www.webhallen.com/se/product/344390-MSI-Stealth-15M-A11UEK-079NE-15-6-FHD-144Hz-i7-11375H-16GB-512GB-RTX-3060-Win-10-Fyndvara-klass-1#p-info",
+    "text": "Produktinfo"
+   }
+  ],
+  "status": "OK"
+ },
+ {
+  "url": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397",
+  "checkedAt": "2026-12-01T06:48:06.933Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397",
+  "title": "Lenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator - Elgiganten",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Lenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator",
+    "brand": "Lenovo",
+    "sku": "1013397",
+    "mpn": "83S0008CMX",
+    "gtin": "0199273936045",
+    "offers": [
+     {
+      "price": "12990",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Elgiganten"
+     },
+     {
+      "price": "10392",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Elgiganten"
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "ogTitle": "Lenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator"
+  },
+  "buyButtons": [
+   "Lägg i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "16GB DDR5 RAM, 512 GB M",
+    "16GB RAM / 512 / RTX 4050",
+    "16GB RAM / 512 / RTX 3050"
+   ],
+   "os": [],
+   "warranty": [],
+   "returns": [
+    "öppet köp",
+    "öppet köp för klubbmedlemmar"
+   ],
+   "battery": [
+    "Batteri"
+   ],
+   "condition": [
+    "Outlet"
+   ],
+   "delivery": [
+    "Leverans",
+    "leveransinformation",
+    "I lager online (100+)",
+    "i lager online | Finns i lager i 1 butik(er)",
+    "i lager online",
+    "I lager online",
+    "leverans",
+    "Leverans- och installationsavtal"
+   ],
+   "charger": [
+    "Laddare ingår!",
+    "nätadaptern ger tillräckligt med effekt för din dator",
+    "nätadapter med rätt effekt ingår",
+    "Laddare ingår"
+   ]
+  },
+  "text": "Hoppa över navigation\nKundtjänst\nPrivatkundFöretagskund\nMina Favoriter\nMeny\nHitta butik\nLogga in\nKundvagn\nLenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator\nDenna produkt har ännu inte blivit bedömd.\n0\n12 990.-\nSPARA 3 500\nTidigare pris 16 490.-\nLägg i kundvagn\nDatorer & Kontor\nDatorer\nLaptop\nLenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator\nVarukod 1013397\nDenna produkt har ännu inte blivit bedömd.\n0\nKort om produkten\nLenovo LOQ Essential R7-170/16/512/4050 15,6\" bärbar gamingdator erbjuder kraftfull prestanda med AMD Ryzen™ 7, NVIDIA RTX 4050-grafik, en 144Hz Full HD-skärm och avancerad kylning för smidigt gaming och kreativa uppgifter.\nLäs mer om produkten\nLeverantörens EcoVadis score\nLäs mer om EcoVadis\nTeknisk specifikation\nAMD Ryzen™ 7 1700-processor\nNvidia GeForce RTX 4050 graphics\n16GB DDR5 RAM, 512 GB M.2 SSD\nSe alla specifikationer\nLaddare ingår!\nEn gamingdator kräver vanligtvis mer ström än vad som kan levereras via USB-C. Det är viktigt att säkerställa att nätadaptern ger tillräckligt med effekt för din dator. Annars kan du uppleva försämrad prestanda under användning. Med den här produkten behöver du inte fundera på vilken lösning som är rätt, eftersom en nätadapter med rätt effekt ingår.\n...\nVisa mer\nLaddare ingår!\nSPARA 3 500\n12 990.-\nTidigare pris 16 490.-\nOutlet-pris från 10392.-\nSe alternativ för delbetalning\nLaddare ingår\nUSB PD\nLaddare ingår!\nSpecifikationer: R7 170 / 16GB RAM / 512 / RTX 4050\nR5 150 / 16GB RAM / 512 / RTX 3050\nR7 170 / 16GB RAM / 512 / RTX 4050\nTrade-in:\nUppgradera för mindre\nByt in din enhet och använd dess värde som delbetalning mot en ny enhet.\nBeräkna ditt inbytesvärde\nRekommenderade tillbehör:\nNOS musmatta gaming (XXL)\n149.-\n259.-\nNOS H-800 trådlöst gamingheadset\n799.-\nVisa fler\nLeverans\nHämta i butik\nAnge postnummer för leveransinformation\nI lager online (100+)\nTillgänglig i 58 butik(er)\nLägg i kundvagn\nSuper deal! Gäller t.o.m. torsdag 24 dec med reservation för slutförsäljning\nJämför\nSpara\n30 dagars öppet köp\n50 dagars öppet köp för klubbmedlemmar\nUL Benchmark\nMer\nPC\nDenna dator uppfyller inte kraven för att vara en Mer PCinfo2\nDu kan hitta vårt stora utbud avMer PC här:\nMer Prestanda\nLEVEL 1\nLEVEL 2\nLEVEL 3\nMer Batteri\nLEVEL 1\nLEVEL 2\nLEVEL 3\nMer Frihet\nLEVEL 1\nLEVEL 2\nLEVEL 3\nMer Kreativ\nLEVEL 1\nLEVEL 2\nLEVEL 3\nJobba hemmifrån 1/5\nGrundläggande spel 5/5\nFotoredigering 3/5\nBärbarhet 2/5\nTemperatur (tomgång) 5/5\nTemperatur (belastning) 5/5\nLjudnivå 2/5\nBatteri\n6h 19m\nBatteri\nSe mer information\nProduktbeskrivning\nLenovo LOQ Essential R7-170/16/512/4050 är en gaming-laptop som är designad för att leverera robust prestanda och mångsidighet. Med kraften från AMD Ryzen 7 och NVIDIA GeForce RTX 4050-grafik hanterar den krävande spel och kreativa uppgifter effektivt. Laptopens avancerade kylsystem och skärm med hög uppdateringsfrekvens förbättrar din spelupplevelse, vilket gör den till ett pålitligt val för gamers.\nKraftfull prestanda\nDriven av AMD Ryzen 7-processorn erbjuder denna laptop sömlös multitasking och smidigt spelande, vilket passar både spelentusiaster och kreativa yrkesverksamma.\nAvancerad grafik\nNVIDIA GeForce RTX 4050-grafikkortet ger fantastisk bildkvalitet med AI-driven DLSS 3 och ray tracing, vilket möjliggör realistiska virtuella miljöer och förbättrad spelgrafik.\nEffektiv kylning\nDet avancerade kylsystemet inkluderar en stor fläkt med precis bladdesign som upprätthåller optimalt luftflöde och temperatur under intensiva spelsessioner för pålitlig drift.\nSkärm\nDen 15,6\" Full HD-skärmen har en uppdateringsfrekvens på 144Hz och 100% sRGB-färgnoggrannhet, vilket ger levande och skarpa bilder för spel och kreativa uppgifter.\nAnslutningar\nUtrustad med olika anslutningsmöjligheter, inklusive USB-A 3.2 Gen 1 och Ethernet, tillsammans med USB-C Power Delivery för snabb laddning, vilket säkerställer mångsidig användning.\nRikt ljud\nNjut av omslutande ljud med stereohögtalare förbättrade av Nahimic Audio-teknologi, vilket ger högkvalitativt ljud för både spel och multimediaupplevelser.\nTeknisk specifikation\nMiljö- och säkerhetsinformation\nTjänster\nRecensioner (0)\nDenna produkt har ännu inte blivit bedömd.\n0\nLiknande produkter\nLenovo LOQ i7-13645HX/16/512/5050 bärbar gamingdator\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1054213\nLenovo LOQ Essential R5-150/16/512/3050 15.6\" bärbar gamingdator\nDenna produkt har blivit bedömd som 4.8 av 5 möjliga stjärnor.\n4.8\n4\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1013396\nLenovo LOQ 15AHP9 R7-7445HS/4050/16GB/512GB 15.6\" bärbar gamingdator (grå)\n1 i lager online\nLägg i kundvagn\nJämför\n1112382\nHP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming\nDenna produkt har blivit bedömd som 5 av 5 möjliga stjärnor.\n5\n2\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n916293\nMSI Cyborg 15 Max 5060/16 GB/ 512 GB 15.6\" bärbar dator för gaming\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1104084\nMSI Cyborg 15 i5-13/5050/16/512GB 15.6\" bärbar dator för gaming\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1104085\nHP Victus i5-14450HX/12/512/RTX3050 15.6\" spelbärbar dator\n1 i lager online | Finns i lager i 1 butik(er)\nLägg i kundvagn\nJämför\n1048100\nTillbehör\nFinns i andra varianter\nNOS musmatta gaming (XXL)\nDenna produkt har blivit bedömd som 4.5 av 5 möjliga stjärnor.\n4.5\n32\nSlät yta\nStygn som förhindrar fransning\nHalkfri gummibas, 90x36 cm\nSPARA 110\nSPARA 110 KR\n149.-\nPris 149 kr\nTidigare pris 259.-\nTidigare pris 259 kr\n100+ i lager online\nLägg i kundvagn\nJämför\n176898\nFinns i andra varianter\nNOS H-800 trådlöst gamingheadset\nDenna produkt har blivit bedömd som 3.5 av 5 möjliga stjärnor.\n3.5\n2\n40 mm drivelement\nRundstrålande mikrofon\n2.4 GHz trådlöst, Bluetooth, trådbundet\n799.-\nPris 799 kr\n100+ i lager online\nLägg i kundvagn\nJämför\n819550\nMcAfee LiveSafe Plus 1 år - PC Windows,Mac OSX,iOS,Android\nDenna produkt har blivit bedömd som 4.4 av 5 möjliga stjärnor.\n4.4\n1230\n12månaders Säkerhetspaket\nInklusive VPN skydd\nSkydda alla dina enheter\nSPARA 450\nSPARA 450 KR\n450.-\nPris 450 kr\nTidigare pris 899.-\nTidigare pris 899 kr\nI lager online\nLägg i kundvagn\nJämför\n68963\nBoka & Hämta inom 60 min\n50 dagars öppet köp för klubbmedlemmar\nPrismatch\nKundtjänst\nKundtjänst\nHitta butik/varuhus\nSpåra din leverans\nSupport via fjärrhjälp\nBluffmail m.m.\nKontakta oss\nÅngra din beställning\nInformation\nLeverans- och installationsavtal\nCookies på Elgiganten\nMarketplace\nPersonuppgiftspolicy\nVisselblåsning\nInspiration\nKampanjer\nGuider & inspiration\nJulklappstips 2026\nBlack Friday / Black Week 2026\nMellandagsrea 2026\nOm Elgiganten\nOm oss\nOm Elkjøp Nordic\nLedningsgrupp\nJobba hos oss\nElgigantenfonden\nElgiganten Företag\nKundklubb\nPressrum\nHållbarhet\nKöpvillkor\nProduktkategorier\nVarumärken\nTillgänglighetsredogörelse\nReklamationsrätt\nCookieinställningar\n©2026 Elgiganten AB. All rights reserved. Organisationsnummer: 556471-4474.\nProdukter valda för jämförelse: 0.",
+  "links": [
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397#main-content",
+    "text": "Hoppa över navigation"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397",
+    "text": "Privatkund"
+   },
+   {
+    "href": "https://www.elgiganten.se/foretag/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397",
+    "text": "Företagskund"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397#reviews",
+    "text": "Denna produkt har ännu inte blivit bedömd. 0"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397#description",
+    "text": "Läs mer om produkten"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397#specifications",
+    "text": "Se alla specifikationer"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/outlet/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1127815",
+    "text": "från 10392.-"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datortillbehor/mus-tangentbord/musmatta/nos-musmatta-gaming-xxl/176898",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/gaming/gamingtillbehor/gaming-headset/nos-h-800-tradlost-gamingheadset/819550",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/GLAPINSR01",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/GLAPINTHER01",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/GLAPINS12",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/EWGAMENBPC60",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/GLAPINSTHE12",
+    "text": ""
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-i7-13645hx165125050-barbar-gamingdator/1054213",
+    "text": "Lenovo LOQ i7-13645HX/16/512/5050 bärbar gamingdator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r5-150165123050-156-barbar-gamingdator/1013396",
+    "text": "Lenovo LOQ Essential R5-150/16/512/3050 15.6\" bärbar gamingdator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-15ahp9-r7-7445hs405016gb512gb-156-barbar-gamingdator-gra/1112382",
+    "text": "Lenovo LOQ 15AHP9 R7-7445HS/4050/16GB/512GB 15.6\" bärbar gamingdator (grå)"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/hp-victus-15-r5-24085125050-156-barbar-dator-for-gaming/916293",
+    "text": "HP VICTUS 15 R5-240/8/512/5050 15.6\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/msi-cyborg-15-max-506016-gb-512-gb-156-barbar-dator-for-gaming/1104084",
+    "text": "MSI Cyborg 15 Max 5060/16 GB/ 512 GB 15.6\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/msi-cyborg-15-i5-13505016512gb-156-barbar-dator-for-gaming/1104085",
+    "text": "MSI Cyborg 15 i5-13/5050/16/512GB 15.6\" bärbar dator för gaming"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/hp-victus-i5-14450hx12512rtx3050-156-spelbarbar-dator/1048100",
+    "text": "HP Victus i5-14450HX/12/512/RTX3050 15.6\" spelbärbar dator"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/datorer/laptop/lenovo-loq-essential-r7-170165124050-156-barbar-gamingdator/1013397#tillbehor",
+    "text": "Tillbehör"
+   },
+   {
+    "href": "https://www.elgiganten.se/product/datorer-kontor/mjukvara/antivirus/mcafee-livesafe-plus-1-ar-pc-windowsmac-osxiosandroid/68963",
+    "text": "McAfee LiveSafe Plus 1 år - PC Windows,Mac OSX,iOS,Android"
+   }
+  ],
+  "status": "OK"
+ }
+]

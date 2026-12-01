@@ -1,0 +1,1363 @@
+[
+ {
+  "url": "https://www.lenovo.com/se/sv/d/deals/laptops/",
+  "checkedAt": "2026-12-01T06:48:00.145Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.lenovo.com/se/sv/laptops/?cid=flash_redirect_2p3o1i",
+  "title": "Utforska högpresterande bärbara datorer och 2-i-1-datorer | Lenovo Sverige",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "Yoga 7i 2-in-1 Gen 11 Aura Edition (16\" Intel)",
+    "brand": "yoga",
+    "sku": "83TECTO1WWSE3",
+    "mpn": "LEN101Y0072",
+    "offers": [
+     {
+      "price": "16630.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T14s Gen 6 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21TBCTO1WWSE1",
+    "mpn": "LEN101T0109",
+    "offers": [
+     {
+      "price": "38549.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad L14 Gen 6 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21S8CTO1WWSE1",
+    "mpn": "LEN101T0131",
+    "offers": [
+     {
+      "price": "25744.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad P1 Gen 8",
+    "brand": "thinkpad",
+    "sku": "21Q8004BMX",
+    "mpn": "LEN101T0149",
+    "offers": [
+     {
+      "price": "57199.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 2-in-1 Gen 10",
+    "brand": "thinkpad",
+    "sku": "21NUCTO1WWSE1",
+    "mpn": "LEN101T0112",
+    "offers": [
+     {
+      "price": "27479.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (16\" AMD)",
+    "brand": "yoga",
+    "sku": "83TFCTO1WWSE1",
+    "mpn": "LEN101Y0070",
+    "offers": [
+     {
+      "price": "16999.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (16\" AMD)",
+    "brand": "yoga",
+    "sku": "83TFCTO1WWSE2",
+    "mpn": "LEN101Y0070",
+    "offers": [
+     {
+      "price": "25089.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (14\" AMD)",
+    "brand": "yoga",
+    "sku": "83TDCTO1WWSE1",
+    "mpn": "LEN101Y0067",
+    "offers": [
+     {
+      "price": "17775.20",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7a 2-in-1 Gen 11 (14\" AMD)",
+    "brand": "yoga",
+    "sku": "83TDCTO1WWSE2",
+    "mpn": "LEN101Y0067",
+    "offers": [
+     {
+      "price": "26019.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5i Gen 11 (16\" Intel)",
+    "brand": "ideapad",
+    "sku": "83S6CTO1WWSE1",
+    "mpn": "LEN101I0132",
+    "offers": [
+     {
+      "price": "13609.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 5i Gen 11 (16\" Intel)",
+    "brand": "ideapad",
+    "sku": "83S6CTO1WWSE2",
+    "mpn": "LEN101I0132",
+    "offers": [
+     {
+      "price": "16069.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)",
+    "brand": "yoga",
+    "sku": "83TCCTO1WWSE1",
+    "mpn": "LEN101Y0071",
+    "offers": [
+     {
+      "price": "14520.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 11 Aura Edition (14\" Intel)",
+    "brand": "yoga",
+    "sku": "83TCCTO1WWSE2",
+    "mpn": "LEN101Y0071",
+    "offers": [
+     {
+      "price": "28840.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "LOQ 15i Gen 11 (15\" Intel)",
+    "brand": "loq-laptops",
+    "sku": "83SLCTO1WWSE1",
+    "mpn": "LEN101Q0017",
+    "offers": [
+     {
+      "price": "21784.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "LOQ 15i Gen 11 (15\" Intel)",
+    "brand": "loq-laptops",
+    "sku": "83SLCTO1WWSE2",
+    "mpn": "LEN101Q0017",
+    "offers": [
+     {
+      "price": "25201.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 10 (16\" Intel)",
+    "brand": "yoga",
+    "sku": "83JTCTO1WWSE6",
+    "mpn": "LEN101Y0057",
+    "offers": [
+     {
+      "price": "14313.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 Gen 10 (16\" Intel)",
+    "brand": "yoga",
+    "sku": "83JTCTO1WWSE5",
+    "mpn": "LEN101Y0057",
+    "offers": [
+     {
+      "price": "14719.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo LOQ 15 Gen 11 (15\" AMD)",
+    "brand": "loq-laptops",
+    "sku": "83TNCTO1WWSE1",
+    "mpn": "LEN101Q0016",
+    "offers": [
+     {
+      "price": "17109.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo LOQ 15 Gen 11 (15\" AMD)",
+    "brand": "loq-laptops",
+    "sku": "83TNCTO1WWSE2",
+    "mpn": "LEN101Q0016",
+    "offers": [
+     {
+      "price": "22541.15",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 5i Gen 11 (15″ Intel)",
+    "brand": "legion-laptops",
+    "sku": "83VKCTO1WWSE1",
+    "mpn": "LEN101G0053",
+    "offers": [
+     {
+      "price": "25745.65",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   }
+  ],
+  "meta": {},
+  "buyButtons": [
+   "Lägg till i kundvagn",
+   "Kan jag anpassa konfigurationen av min bärbara Lenovo-dator innan jag köper den?"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "30 000 kr",
+   "23 000 kr",
+   "29 999 kr",
+   "17 000 kr",
+   "22 999 kr",
+   "16 630,00 kr",
+   "38 549,00 kr",
+   "25 744,00 kr",
+   "57 199,00 kr",
+   "27 479,00 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord, avancerade säkerhetsfunktioner och varaktiga batteritid är dessa bärbara dator",
+    "tangentbords- och pekskärmslägen, vilket ger en flexibel användarupplevelse",
+    "tangentbord för frekvent skrivande och är byggda för att vara hållbara för resor",
+    "tangentbord och styrplatta göra stor skillnad när du navigerar i nya världar eller står i k",
+    "tangentbordet",
+    "tangentbord och möss samt skyddsfodral – är utformade med precision och kompletterar din te"
+   ],
+   "ram": [
+    "16 GB LPDDR5X - 7 467MT/s (lött)",
+    "64 GB LPDDR5X - 8 533MT/s (lött)",
+    "32 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 16 GB)",
+    "8GB GDDR7",
+    "64 GB LPDDR5X - 8 533MT/s (CAMM2)",
+    "16 GB LPDDR5X - 8 533MT/s (Memory On-paket)",
+    "16 GB LPDDR5X - 8 000MT/s (lött)",
+    "32 GB LPDDR5X - 8 00MT/s (lött)",
+    "16 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 8 GB)",
+    "8 GB RAM stöder de flesta applikationer, program och moderna spel för att fungera smidigt"
+   ],
+   "os": [
+    "Windows 10 har upphört Uppgrad",
+    "Windows 11 Uppgradera nu >",
+    "Windows 11 Home",
+    "Windows 11 Pro för företag",
+    "Windows 11 Pro 64",
+    "Windows 10, Windows 8, Windows"
+   ],
+   "warranty": [
+    "garantirättigheter",
+    "garanti",
+    "garantierbjudanden, allt en del av vårt pålitliga skyddsnät för din nya tekniska följes",
+    "garantier och mer på lenovo",
+    "garantier för fel eller skador som uppstår på grund av att de används",
+    "garantier för produkter eller tjänster från tredje part"
+   ],
+   "returns": [
+    "Ångerrätt"
+   ],
+   "battery": [
+    "batteritid, överlägsen säkerhet och sömlös anslutning",
+    "batteritid",
+    "batteritiden för Lenovos bärbara datorer?",
+    "batteritiden på min bärbara Lenovo-dator?",
+    "batteritid och bärbarhet, vilket gör dem lämpliga för en bred demografi av användare",
+    "batteritid är dessa bärbara datorer en motståndskraftig och pålitlig partner under hela",
+    "batteritiden gör också Ultrabooks mycket portabla",
+    "batteritid för att undvika strömpanik mitt i föreläsningen",
+    "batteritid och bärbarhet till två av de mest kritiska faktorerna när du väljer en ny bä",
+    "batteritid som kan ta dig igenom en hel dags arbete eller en lång pendling så att du in",
+    "batteritid med snabbladdningsmöjligheter",
+    "batteritid kompletterad med Rapid Charge-teknik – att koppla in den i bara några minute"
+   ],
+   "condition": [
+    "Skickas",
+    "demo"
+   ],
+   "delivery": [
+    "Leveransklara Datorer (75)",
+    "leverans mellan 05/01 och 07/01Leveransalternativ för 164+28",
+    "leverans mellan 11/12 och 15/12Leveransalternativ för 164+28",
+    "leverans mellan 14/12 och 16/12Leveransalternativ för 164+28",
+    "leverans mellan 18/12 och 22/12Leveransalternativ för 164+28",
+    "leverans mellan 15/12 och 17/12Leveransalternativ för 164+28",
+    "LEVERANS",
+    "leverans mellan 10/12 och 14/12Leveransalternativ för 164+28",
+    "Frakt"
+   ],
+   "charger": [
+    "laddare"
+   ]
+  },
+  "text": "Handla bärbara datorer, 2-i-1-datorer och mycket mer\nKontrollera här dina lagstadgade garantirättigheter\n×\nSupporten för Windows 10 har upphört Uppgradera till Windows 11 Uppgradera nu >\nLenovo Pro Business Store\nLenovo Education Store\nhoppa vidare till huvudinnehållet\nLogga in/skapa konto\nPRODUKTER\nLÖSNINGAR\nTJÄNSTER\nSUPPORT\nOM LENOVO\nERBJUDANDEN\nFöretag\nEducation\nGaming\nKreatör\nERBJUDANDEN\nBärbara datorer\nStationära datorer\nWorkstations\nBildskärmar\nSurfplattor\nTillbehör\nProgramvara\nMobiltelefoner\nServrar och lagring\nAI (Artificiell intelligens)\nLenovo Pro för företagskunder | Exklusiva B2B-priser, personlig rådgivare och mycket mer. Ring: +46 858 006 201. Registrera dig GRATIS nu.\nCurrently displaying item 1 of 1\n    \nBärbara datorer\nThinkPad\nPålitlig kvalitet för företag. Förbättrad säkerhet och beprövad hållbarhet.\nThinkBook\nKraftfulla, mångsidiga och portabla för alla arbetsstilar.\nYoga\nFlera lägen. Anpassad för arbete, spel och avkoppling.\nIdeaPad\nDesign, stil och funktion med prestanda du kan lita på.\nLegion\nEn trimmad dataspelsupplevelse som med lätthet hanterar de senaste spelen.\nLOQ\nBärbara speldatorer som överträffar alla förväntningar – nu till budgetpris.\nLenovo\nFrån lätta bärbara datorer till Chromebooks för arbete, hem och skola.\nGooglebook\nKraftfull prestanda. Gemini Intelligence. Sömlös Android™-synkronisering.\nskip to product list\nFilter\nVisa färre\nRea\nrea (117)\nMärke\nThinkPad (153)\nThinkBook (19)\nYoga (71)\nIdeaPad (114)\nLegion (55)\nVisa mer\nProdukt typ\nBygg Din Egen Dator (365)\nLeveransklara Datorer (75)\nAI (artificiell intelligens)\nCopilot+ PC (245)\nVisa mer\nProcessor\nAlla Intel®-processorer (232)\nAlla AMD-processorer (176)\nAlla Snapdragon®-processorer (28)\nAlla NVIDIA-processorer (4)\nNVIDIA RTX Spark™ (4)\nVisa mer\nMinne (GB)\n64 GB (18)\n96 GB (1)\n32 GB (179)\nVisa mer\nSkärmstorlek\n13\" - 13.9\" (27)\n14\" - 14.9\" (183)\n15\" - 16.9\" (220)\nVisa mer\nGrafik\nQualcomm™ Adreno (28)\nNVIDIA RTX™ (105)\nIntel® UHD (5)\nVisa mer\nHårddisk\n2 TB (9)\n1 TB (179)\n512 GB (157)\nVisa mer\nAnvändning\nArbete (239)\nSpel (81)\nStudent (389)\nVisa mer\nPris\nÖver 30 000 kr (109)\n23 000 kr - 29 999 kr (94)\n17 000 kr - 22 999 kr (90)\nVisa mer\nFunktioner\nSerien\nBy Type\nSkärmupplösning\nFärg\nTouch Screen\nVikt\nSkickas\nBetyg\n& Upp\nVisa mer\n440 träffar\nSortera efter : Senaste\nJämför\nYoga 7i 2-in-1 Gen 11 Aura Edition (16\" Intel)\nCopilot+ PC\n4.8\n(23)\n45W-65W USB PD\n16 630,00 kr\ninkl. moms\nIntel® Core™ Ultra 5 322-processor (LPE-kärnor upp till 3,30 GHz P-kärnor upp till 4,40 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd grafik\n16 GB LPDDR5X - 7 467MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), IPS, reflex, pekskärm, 45 % NTSC, 400 cd/m² (nit), 60 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig 16 tums konvertibel bärbar dator\nDrivs av Intel® Core™ Ultra-processorer\nCopilot+-dator med avancerade AI-funktioner\nBygg Din Dator\nBeräknad leverans mellan 05/01 och 07/01Leveransalternativ för 164+28\nArtikelnummer: 83TECTO1WWSE3\nVisa färre\nJämför\nBESTSELLER\nThinkPad T14s Gen 6 (AMD)\nCopilot+ PC\n4.7\n(36)\n65W-65W USB PD\n38 549,00 kr\ninkl. moms\nAMD Ryzen™ AI 7 PRO 350-processor (2,00 GHz upp till 5,00 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 840M / 860M / 880M\n64 GB LPDDR5X - 8 533MT/s (lött)\n256 GB SSD M.2 2280 PCIe Gen4 TLC Opal\n14\" WUXGA (1 920 × 1 200), IPS, antireflex, ingen pekskärm, 100 % sRGB, 500 cd/m² (nit), 60 Hz, låg energiförbrukning\nVisa fler specifikationer\nFunktioner\nFörhöjd produktivitet med nästa generations Ryzen™ AI PRO-processor\nOtrolig prestanda med 50 TOPS och avancerade AI-funktioner\nLång batteritid, överlägsen säkerhet och sömlös anslutning\nBygg Din Dator\nBeräknad leverans mellan 11/12 och 15/12Leveransalternativ för 164+28\nTillägg\nLägg till ThinkPad Bluetooth Silent Mouse i ditt system 359,00 kr\nLägg till ThinkPad 14-tum fodral i ditt system 334,00 kr\nArtikelnummer: 21TBCTO1WWSE1\nVisa färre\nJämför\nThinkPad L14 Gen 6 (AMD)\n4.7\n(16)\n65W-65W USB PD\n25 744,00 kr\ninkl. moms\nAMD Ryzen™ 5 PRO 215-processor (3,20 GHz upp till 4,70 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 740M / 760M / 780M / 820M / 840M / 860M\n32 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 16 GB)\n1 TB SSD M.2 2280 PCIe Gen4 TLC Opal\n14\" WUXGA (1 920 × 1 200), IPS, antireflex, ingen pekskärm, 45 % NTSC, 400 cd/m² (nit), 60 Hz, DBEF5\nVisa fler specifikationer\nFunktioner\n14″ bärbar AI-dator\nAMD Ryzen™ PRO-prestanda\nProduktivitet på företagsnivå\nBygg Din Dator\nBeräknad leverans mellan 14/12 och 16/12Leveransalternativ för 164+28\nArtikelnummer: 21S8CTO1WWSE1\nVisa färre\nJämför\nThinkPad P1 Gen 8\n4.2\n(27)\nUSB PD\n57 199,00 kr\ninkl. moms\nIntel® Core™ Ultra 9 285H vPro® Processor (E-kärnor upp till 4,50 GHz P-kärnor upp till 5,40 GHz)\nWindows 11 Pro 64\nNVIDIA RTX PRO™ 1000 Blackwell grafikkort för bärbar dator 8GB GDDR7\n64 GB LPDDR5X - 8 533MT/s (CAMM2)\n1 TB SSD M.2 2280 PCIe Gen4 TLC Opal\n16\" WUXGA (1 920 x 1 200), IPS, antireflex, ingen pekskärm, 100 % sRGB, 500 cd/m² (nit), 60 Hz, låg energiförbrukning\nVisa fler specifikationer\nFunktioner\n16\" kraftpaket med Intel® Core™ Ultra (Series 2)-processorer\nSmarta AI-funktioner, effektiv kylning och T-OLED-displayalternativ\nAccelererade AI-arbetsflöden via upp till NVIDIA RTX PRO™ 2000 Blackwell-grafik\nLägg till i kundvagn\nBegränsat lager, köp nu!\nBeräknad leverans mellan 18/12 och 22/12Leveransalternativ för 164+28\nArtikelnummer: 21Q8004BMX\nVisa färre\nJämför\nThinkPad X1 2-in-1 Gen 10\nCopilot+ PC\n4.6\n(52)\n65W-65W USB PD\n27 479,00 kr\ninkl. moms\nIntel® Core™ Ultra 5 226V-processor (LPE-kärnor upp till 3,50 GHz P-kärnor upp till 4,50 GHz/16 GB MOP)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® ARC™-grafik\n16 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n512 GB SSD M.2 2280 PCIe Gen4 TLC Opal\n14\" 2,8K (2 880 × 1 800), OLED, antireflex, pekskärm, HDR 500 True Black, 100 % DCI-P3, 500 cd/m² (nit), VRR 30-120 Hz, låg avgivning av blått ljus\nVisa fler specifikationer\nFunktioner\n14\" Lenovo Aura Edition bärbar dator för en förstklassig upplevelse och support\nNeuralprocessor (NPU) med upp till 48 TOPS AI-prestanda\nCopilot+-dator för ökad kraft, effektivitet och AI-stöd\nBygg Din Dator\nBeräknad leverans mellan 15/12 och 17/12Leveransalternativ för 164+28\nArtikelnummer: 21NUCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (16\" AMD)\nCopilot+ PC\n4.4\n(28)\n45W-65W USB PD\nWebbpris\n19 999,00 kr\n16 999,15 kr\n15% rabatt\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nAMD Radeon™ 840M / 880M\n16 GB LPDDR5X - 8 000MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), OLED, reflex, pekskärm, 100 % DCI-P3, 300 cd/m² (nit), 60 Hz, glas\nVisa fler specifikationer\nFunktioner\nCopilot+ PC med AMD Ryzen™ AI 400 Series-processorer\n360° konvertibel design för mångsidig användning\n2-månaders Adobe Creative Cloud medlemskap\nAnvänd e-kupongXMAX\nBygg Din Dator\nBeräknad leverans mellan 10/12 och 14/12Leveransalternativ för 164+28\nArtikelnummer: 83TFCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (16\" AMD)\nCopilot+ PC\n4.4\n(28)\n45W-65W USB PD\n25 089,00 kr\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 840M / 880M\n32 GB LPDDR5X - 8 00MT/s (lött)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n16\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1 000 True Black, 100 % DCI-P3, 500 cd/m² (nit), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nCopilot+ PC med AMD Ryzen™ AI 400 Series-processorer\n360° konvertibel design för mångsidig användning\n2-månaders Adobe Creative Cloud medlemskap\nBygg Din Dator\nBeräknad leverans mellan 10/12 och 14/12Leveransalternativ för 164+28\nArtikelnummer: 83TFCTO1WWSE2\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (14\" AMD)\nCopilot+ PC\n4.3\n(32)\n45W-65W USB PD\nWebbpris\n22 219,00 kr\n17 775,20 kr\n20% rabatt\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nAMD Radeon™ 840M\n32 GB LPDDR5X - 8 00MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n14\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1000 True Black, 100 % DCI-P3, 1 100 cd/m² (nit) (HDR Peak)/500 cd/m² (nit) (SDR Typical), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig 14\" konvertibel bärbar dator\nDrivs av AMD Ryzen™ AI 400 Series-processorer\nCopilot+-dator med avancerade AI-funktioner\nAnvänd e-kupongXMAX\nBygg Din Dator\nBeräknad leverans mellan 10/12 och 14/12Leveransalternativ för 164+28\nArtikelnummer: 83TDCTO1WWSE1\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nYoga 7a 2-in-1 Gen 11 (14\" AMD)\nCopilot+ PC\n4.3\n(32)\n45W-65W USB PD\n26 019,00 kr\ninkl. moms\nAMD Ryzen™ AI 7 445-processor (2,00 GHz upp till 4,60 GHz)\nWindows 11 Pro 64\nAMD Radeon™ 840M\n32 GB LPDDR5X - 8 00MT/s (lött)\n1 TB SSD M.2 2242 PCIe Gen4 QLC\n14\" 2,8K (2 880 × 1 800), OLED, reflex, pekskärm, HDR 1000 True Black, 100 % DCI-P3, 1 100 cd/m² (nit) (HDR Peak)/500 cd/m² (nit) (SDR Typical), 120 Hz, glas\nVisa fler specifikationer\nFunktioner\nMångsidig 14\" konvertibel bärbar dator\nDrivs av AMD Ryzen™ AI 400 Series-processorer\nCopilot+-dator med avancerade AI-funktioner\nBygg Din Dator\nBeräknad leverans mellan 10/12 och 14/12Leveransalternativ för 164+28\nArtikelnummer: 83TDCTO1WWSE2\nVisa färre\nJämför\nKONFIGURERBAR + SNABB LEVERANS\nIdeaPad Slim 5i Gen 11 (16\" Intel)\nCopilot+ PC\n4.5\n(6)\n65W-100W USB PD\n13 609,00 kr\ninkl. moms\nIntel® Core™ Ultra 5 322-processor (LPE-kärnor upp till 3,30 GHz P-kärnor upp till 4,40 GHz)\nWindows 11 Home\nLenovo rekommenderar Windows 11 Pro för företag\nInbyggd Intel® grafik\n16 GB DDR5 - 5 600MT/s (SODIMM) - (2 × 8 GB)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\n16\" WUXGA (1 920 × 1 200), IPS, antireflex, ingen pekskärm, 100 % sRGB, 400 cd/m² (nit), 120 Hz\nVisa fler specifikationer\nFunktioner\n16\" tunn och lätt Copilot+-dator med Intel® Core™ Ultra-processorer\nFantastisk grafik med olika OLED-skärmalternativ\nUppgraderingsbar lagring och minne samt lång batteritid\nBygg Din Dator\nBeräknad leverans mellan 10/12 och 14/12Leveransalternativ för 164+28\nArtikelnummer: 83S6CTO1WWSE1\nVisa färre\nVisar 1 - 10 av 440 Resultat\nKan jag anpassa konfigurationen av min bärbara Lenovo-dator innan jag köper den?\nVad är batteritiden för Lenovos bärbara datorer?\nHur kan jag förlänga batteritiden på min bärbara Lenovo-dator?\nKommer Lenovos bärbara datorer med Windows förinstallerat?\nKan jag använda en bärbar dator från Lenovo för spel?\nÄr Lenovos bärbara datorer hållbara?\nHur uppdaterar jag drivrutiner och programvara för min bärbara Lenovo-dator?\nHur mycket kostar en bärbar dator från Lenovo?\nVad är vikten på Lenovos bärbara datorer? \nHur ansluter jag min bärbara Lenovo-dator till ett trådlöst nätverk?\nKan jag använda en bärbar dator från Lenovo för videoredigering?\nVad är skärmupplösningen på Lenovos bärbara datorer?\nHur mycket lagringsutrymme har Lenovos bärbara datorer? \nHur säkerhetskopierar jag min bärbara Lenovo-dator?\nKan jag använda en bärbar dator från Lenovo för grafisk design?\nHur tar jag en skärmdump på min bärbara Lenovo-dator?\nÄr Lenovos bärbara datorer bra för företag?\nHur ansluter jag min bärbara Lenovo-dator till en extern bildskärm?\nHur kan jag välja rätt storlek på den bärbara datorn för mina behov?\nVad är skillnaden mellan en traditionell hårddisk (HDD) och en solid state-enhet (SSD)?\nKomma igång – En guidad tur i Lenovos bärbara datorer\nAtt köpa en ny bärbar dator kan vara överväldigande. Från att navigera i tekniska specifikationer till att jämföra modeller och priser är det ingen liten bedrift att hitta rätt bärbar dator. Men frukta inte, vi är här för att hjälpa till på Lenovo.\nAtt köpa en ny bärbar dator kan vara överväldigande. Från att navigera i tekniska specifikationer till att jämföra modeller och priser är det ingen liten bedrift att hitta rätt bärbar dator. Men frukta inte, vi är här för att hjälpa till på Lenovo.\nMed vår guide hjälper vi dig att förstå det väsentliga och ser till att du är utrustad med kunskapen för att välja den perfekta bärbara datorn från vår mångsidiga samling. Nu sätter vi igång!\nFörstå specifikationer för bärbara datorer\nÄven om varje del av en bärbar dator är viktig, är det kärntekniken som gör att din enhet snabbt kan hantera vardagliga uppgifter. Tänk på att högre specifikationer vanligtvis leder till förbättrad prestanda, men också bidrar till ett högre pris. Det är klokt att sikta på de bästa specifikationerna inom din budget.\nProcessor\nHjärtat i varje bärbar dator är processorn eller CPU:n (Central Processing Unit). Processorn, som ofta betraktas som den bärbara datorns hjärna, ansvarar för att utföra instruktioner och bearbeta information. Processorns prestanda har en direkt inverkan på hur smidigt och snabbt din bärbara dator kan köra program, svara på kommandon och hantera de uppgifter du vill utföra.\nEn snabb och effektiv processor är avgörande för en sömlös datorupplevelse. Oavsett om du arbetar med affärsprojekt, organiserar ditt fotobibliotek eller ägnar dig åt de senaste speläventyren, säkerställer processorns kapacitet att din bärbara dator kan hålla jämna steg med ditt tempo utan att släpa efter eller frysa.\nProcessorns prestanda\nNär det gäller att förstå processorns prestanda är hastigheten avgörande. Mätt i gigahertz (GHz) indikerar ett högre tal vanligtvis att en processor kan hantera fler uppgifter. Hastigheten är dock inte den enda faktorn som bidrar till prestanda; Processorer med flera kärnor ökar också den totala prestandan avsevärt.\nMed processorer med flera kärnor kan din bärbara dator effektivt dela upp och erövra och tilldela olika uppgifter till olika kärnor. Denna multitasking-funktion är avgörande för prestanda, särskilt när det handlar om krävande applikationer som kräver mycket beräkningskraft. Oavsett om du renderar video, kompilerar kod eller spelar grafikintensiva spel kan det göra stor skillnad att ha en processor med gott om kärnor.\nHur mycket processorkraft behöver jag?\nDen processorkraft som krävs är skräddarsydd för din bärbara dators avsedda användning. För rutinuppgifter som webbsurfning och kontorsprogram kommer en grundläggande processor att säkerställa smidig daglig drift.\nMen om du gillar kreativa sysselsättningar, krävande spel eller dataintensiva program, kommer ditt arbetsflöde att vara flytande och lyhört om du väljer en processor på högre nivå med ökad hastighet och kärnor.\nBAGGE\nRAM-minnet, eller RAM-minnet, fungerar som din bärbara dators omedelbara minneslagring, vilket är viktigt för att hantera de uppgifter du aktivt arbetar med. Till skillnad från långtidslagring lagrar RAM-minnet tillfälligt data för snabb åtkomst av processorn. Detta snabbåtkomstutrymme är avgörande för driften av din bärbara dator eftersom det direkt interagerar med de applikationer du har öppna. Oavsett om du redigerar ett dokument eller surfar på webben arbetar RAM-minnet hårt och ser till att allt fungerar smidigt.\nVikten av RAM kan inte underskattas, särskilt när det gäller multitasking. Tillräckligt med RAM-minne gör att du kan växla mellan program och köra flera applikationer samtidigt utan att uppleva fördröjning. Om du någonsin har haft för många webbläsarflikar öppna och känt att din bärbara dator är långsam att krypa, beror det troligen på otillräckligt RAM-minne.\nHur mycket RAM-minne behöver jag?\nRAM-kapaciteten, mätt i gigabyte (GB), finns i en mängd olika konfigurationer för att tillgodose dina datorbehov. Mängden RAM-minne i din bärbara dator är som bredden på en motorväg – den avgör hur mycket trafik, eller data, som snabbt kan färdas till och från processorn. En riklig mängd RAM-minne säkerställer att ditt system bibehåller sin lyhördhet och enkelt kan hantera flera processer samtidigt. Här är några vanliga RAM-konfigurationer för bärbara datorer:\n4GB\nDetta är lämpligt för dem som ägnar sig åt grundläggande uppgifter, som ordbehandling och internetsurfning, och är idealiskt för lättare, vardagligt bruk.\n8GB\n8 GB RAM stöder de flesta applikationer, program och moderna spel för att fungera smidigt.\n16GB\n16 GB är utformat för krävande datoruppgifter som videoredigering och spel och  ger snabb och konsekvent prestanda som uppfyller höga krav.\nMed Lenovos bärbara datorer kan du hitta skräddarsydda lösningar med olika RAM-kapacitet, vilket ger ett balanserat system som tillgodoser både dina prestandabehov och budgetöverväganden.\nLagringskapacitet\nLagringen i din bärbara dator fungerar som ett valv för alla dina data – det är där dina program, dokument och mediefiler finns. Det finns två huvudtyper av lagring att överväga: HDD (hårddiskar) och SSD (Solid State Drives).\nHårddiskar är den traditionella lagringstekniken, känd för att erbjuda stor lagringskapacitet till en lägre kostnad. SSD-enheter är dock nyare och snabbare, vilket ger snabbare dataåtkomst och starttider, vilket förbättrar den övergripande responsen på bärbara datorer, om än vanligtvis till ett högre pris.\nKraven på lagringskapacitet varierar beroende på vilka typer av uppgifter du utför. Grundläggande datoraktiviteter som att skapa dokument och surfa på webben tar inte upp för mycket lagringsutrymme, men om du är någon som hanterar stora filer, till exempel högupplösta foton, videor eller komplexa applikationer, behöver du mer omfattande lagringsutrymme.\nHur kan jag välja rätt lagringskapacitet för min bärbara dator?\nNär det gäller att välja rätt lagringsstorlek är det en balans mellan dina nuvarande behov och framtida krav. Även om en mindre kapacitet kan vara tillräcklig för lätta användare och visa sig vara kostnadseffektiv, erbjuder större lagringskapacitet utrymme för omfattande samlingar av filer och applikationer, samt bekvämligheten med att inte behöva hantera lagringsutrymme så ofta.\nFörutom lagringsstorleken spelar typen av lagring också en avgörande roll. Solid State Drives (SSD) har blivit allt populärare på grund av deras snabba starttider och snabba datahämtningsmöjligheter som avsevärt påskyndar ditt arbetsflöde.\nGrafiska funktioner\nGrafikkort, även kända som GPU:er (Graphics Processing Units), är viktiga komponenter i bärbara datorer som återger bilder, videor och animationer på din skärm.\nDe finns i två huvudtyper: integrerad grafik, som är inbyggd i processorn och delar minne med CPU:n, och dedikerad grafik, som är separata hårdvarukomponenter med eget minne.\nMedan integrerad grafik är tillräcklig för allmän användning och kan hantera grundläggande uppgifter som strömmande video och enkel fotoredigering, erbjuder dedikerade grafikkort förbättrad prestanda för mer grafiskt intensiva uppgifter, vilket ger jämnare bilder och snabbare rendering.\nEn bärbar dators grafikkapacitet blir avgörande när man tar itu med uppgifter som kräver överlägsen visuell kvalitet och flytande prestanda. För spelare kan en bärbar dator med kraftfull grafik betyda skillnaden mellan en hackig och uppslukande spelupplevelse. För kreatörer som arbetar med videoredigering, animering eller grafisk design säkerställer dessa funktioner att renderingstiderna förkortas och att slutprodukterna återges med högsta återgivning.\nAtt välja rätt bärbar dator för dina behov\nPå Lenovo är vi glada över att kunna matcha den perfekta bärbara datorn med din livsstil. Utforska vår samling där varje bärbar dator är mer än bara ett verktyg, den är en katalysator för din kreativitet, spelförmåga och produktivitet.\nTyper av bärbara datorer\nTraditionella bärbara datorer\nTraditionella bärbara datorer, som IdeaPad-serien som erbjuds av Lenovo, utmärker sig för sin mångsidighet. De är datorvärldens allrounder, utformade för att hantera ett brett spektrum av uppgifter från webbsurfning och ordbehandling till mer krävande arbete som grafisk design och lätt spel. De erbjuder i allmänhet en balans mellan prestanda, batteritid och bärbarhet, vilket gör dem lämpliga för en bred demografi av användare.\nBärbara datorer för företag\nFör bärbara företagsdatorer där prestanda och tillförlitlighet är avgörande  kombinerar Lenovo ThinkPad-serien innovation med tradition för att tillhandahålla pålitliga enheter som är skräddarsydda för proffsens krav. Med sina ergonomiska tangentbord, avancerade säkerhetsfunktioner och varaktiga batteritid är dessa bärbara datorer en motståndskraftig och pålitlig partner under hela arbetsdagen.\nMobila arbetsstationer\nMobila arbetsstationer som erbjuds av Lenovo är utformade för professionella användare som behöver ström på stationär nivå när de är på språng.\nThinkPad-  och ThinkBook-serier erbjuder toppmoderna specifikationer, utmärkt byggkvalitet och är konstruerade för att hantera resurskrävande uppgifter som 3D-rendering, komplex dataanalys och innehållsskapande av professionell kvalitet.\nThinkBook P-serien bygger vidare på detta arv genom att erbjuda en balans mellan form och funktion. Med en tunn aluminiumexteriör och flerkärniga processorer är den utformad för att hålla jämna steg med det rigorösa tempot hos kreativa proffs överallt.\nUltrabooks\nUltrabooks, som Lenovo Slim och ThinkPad-serien, sticker ut på grund av sin tunna, lätta design och effektiva prestanda. Dessa bärbara datorer kännetecknas av sin användning av högeffektiva processorer och solid-state-enheter (SSD), vilket ger snabba uppstarter och snabba programstarter. Den eleganta formfaktorn och den förlängda batteritiden gör också Ultrabooks mycket portabla.\nBärbara datorer för spel\nBärbara speldatorer är byggda för prestanda. Lenovos Legion-serie har avancerade processorer, grafikkort i toppklass och gott om RAM-minne för att hantera de mest grafiskt krävande spelen. De kommer ofta med förbättrade kylsystem för att hålla saker och ting igång smidigt under intensiva spelsessioner. När du köper en bärbar dator för spel ska du leta efter en skärm med hög uppdateringsfrekvens och anpassningsbara spelfunktioner. För en optimal spelupplevelse kan du överväga att utforska Lenovos Legion-serie, som erbjuder ett sortiment som är särskilt utformat för att möta spelarnas behov.\n2-i-1 bärbara datorer eller konvertibla bärbara datorer\n2-i-1 eller konvertibla bärbara datorer kombinerar funktionaliteten hos en traditionell bärbar dator med bärbarheten hos en surfplatta. Tack vare sin konvertibla eller löstagbara design kan dessa mångsidiga enheter växla mellan tangentbords- och pekskärmslägen, vilket ger en flexibel användarupplevelse. De är särskilt användbara för dem som värdesätter pekfunktioner för uppgifter som att anteckna, rita eller surfa på webben. Upptäck mångsidigheten hos Lenovos ThinkPad-, IdeaPad- och Yoga-serier för att hitta en bärbar 2-i-1-dator som enkelt anpassar sig till dina pekbaserade uppgifter och kreativa sysselsättningar.\nChromebooks\nChromebooks körs på ett molnbaserat operativsystem och är optimerade för internetanvändning och appar från Chrome Web Store. De är kända för sitt användarvänliga gränssnitt och säkerhetsfunktioner. Dessa enheter är optimala för användare som är starkt beroende av molntjänster och webbaserade program. På grund av deras prisvärdhet och säkra operativsystem fungerar Chromebooks som utmärkta bärbara datorer på nybörjarnivå, särskilt för barn.\nBudgetvänliga bärbara datorer\nPå Lenovo förstår vi behovet av kostnadseffektiva datorlösningar utan att kompromissa med kvaliteten. Oavsett om du är student, en ny entreprenör eller helt enkelt behöver en pålitlig bärbar dator för dagligt bruk, ser Lenovo till att du kan hitta en modell som passar din budget.\nNär du har hittat en bärbar dator som passar din livsstil kan du utforska de budgetvänliga versionerna i våra mest populära serier, inklusive Yoga, IdeaPad, ThinkPad och ThinkBook. Med Lenovo får du tillgång till en värld där premiumprestanda möter prisvärdhet, vilket säkerställer att du inte behöver kompromissa.\nTyper av användningsområden\nFör arbete\nFör alla som jobbar där ute måste din bärbara dator vara ett kraftpaket för multitasking som kan hålla jämna steg med ditt tempo. Överväg en bärbar dator i ThinkPad- eller ThinkBook-serien som är utrustad med en robust processor, gott om RAM-minne och stort lagringsutrymme för att enkelt köra flera program. De är också utrustade med ett bekvämt tangentbord för frekvent skrivande och är byggda för att vara hållbara för resor. När allt kommer omkring är din bärbara dator inte bara en pryl; Det är ditt kontor borta från kontoret.\nFör skolan\nFör studenter bör din bärbara dator vara lika anpassningsbar som dina studievanor. Se till att din bärbara dator är lätt så att du enkelt kan flytta mellan lektionerna. Sök efter maskiner med lång batteritid för att undvika strömpanik mitt i föreläsningen. Anständiga prestationer för forskning, uppsatsskrivning och enstaka studieuppehåll (vi kommer inte att berätta) är ett måste. Tänk på Lenovos IdeaPad- eller Yoga-serie som erbjuder en kombination av prestanda och värde.\nFör underhållning\nFör underhållningsentusiaster kan en bärbar dator i Lenovo Legion- eller ThinkPad-serien även fungera som en personlig biograf och spelstation. Låt dig uppslukas av skarpa, högupplösta skärmar och fylligt ljud för binge-watching-sessioner. Om spel är din favorit, snåla inte med grafikkortet. Solid state-enheter kan också erbjuda snabbare laddningstider för media och spel. Och när du ändå håller på kan ett bekvämt tangentbord och styrplatta göra stor skillnad när du navigerar i nya världar eller står i kö till nästa show.\nFör den ständiga anslutningen\nI dagens snabba värld är förmågan att arbeta, vara kreativ och leka på resande fot inte förhandlingsbar. Detta gör batteritid och bärbarhet till två av de mest kritiska faktorerna när du väljer en ny bärbar dator. Välj en enhet som lovar en batteritid som kan ta dig igenom en hel dags arbete eller en lång pendling så att du inte ständigt är bunden till ett eluttag.\nUtforska Lenovos samling av bärbara datorer\nLenovos flaggskeppsmodeller för bärbara datorer\nLenovos flaggskeppsmodeller av bärbara datorer är utformade med variation och mångsidighet i åtanke, vilket säkerställer att det finns en perfekt passform för varje livsstil och användningsområde. Oavsett om du är professionell, student eller spelare har Lenovo en bärbar dator som är redo att överträffa dina förväntningar.\nYoga: Den flexibla artisten\nFör dem som kräver mångsidighet utan kompromisser  är Yoga-serien din målarduk. Dess karakteristiska 360-graders gångjärns- och pekskärmsfunktioner innebär att du kan växla mellan lägen – bärbar dator, surfplatta, tält eller stativ – för att matcha dina nuvarande behov och blanda produktivitet med kreativitet.\nLenovo Slim: Den eleganta resenären\nFör dem som prioriterar bärbarhet utan att kompromissa med kraften är Lenovo Slim-serien en match. Dessa ultraportabla bärbara datorer har en snygg och lätt design i kombination med prestanda som uppfyller kraven på produktivitet och underhållning på resande fot.\nThinkPad: Följeslagaren till företaget\nThinkPad är synonymt med prestanda i företagsklass och den senaste tekniken. Gynnad av proffs för sina kraftfulla funktioner och robusta säkerhet, det är arbetshästen som definierar branschstandarder och överträffar dem.\nThinkBook: Det moderna proffsets val\nMed ThinkBook  hittar moderna proffs den perfekta balansen mellan prestanda på företagsnivå och konsumentvänlig estetik. Den här serien levererar effektivitet med stil, vilket gör den lämplig för dynamiska affärsmiljöer.\nLegion: Perfekt för spelare\nFör spelare är Legion-serien ditt slagfält. Den är konstruerad för den ultimata spelupplevelsen och har skärmar med hög uppdateringsfrekvens, banbrytande GPU:er och processorer som kan hantera även de mest resurskrävande spelen.\nIdeaPad: Det viktigaste i vardagen\nIdeaPad betjänar den vanliga användaren som söker tillförlitlighet och värde. Det är den bästa serien för dem som vill ha en bärbar dator som täcker alla baser från arbete till spel utan att hoppa över ett slag.\nVäxla enkelt från arbete till fritid med IdeaPad Flex, en bärbar dator som är utformad för mångsidighet och som gör att du kan växla mellan traditionellt läge, stativ, tält och surfplatta för att passa din uppgift, var du än är.\nChromebooks\nLenovos Chromebooks ger en strömlinjeformad, molncentrerad datorupplevelse, perfekt för dem som är integrerade i Googles ekosystem. Lenovos Chromebooks är lätta, säkra och användarvänliga  och  passar utmärkt för utbildning, avslappnad webbsurfning och för alla som anammar effektiviteten i molnlagring och applikationer.\nInnovativa funktioner och tekniker\nVälkommen till den uppfinningsrika sfären av Lenovos tekniska framsteg, där varje detalj är konstruerad för att inspirera. Med en pionjäranda följer Lenovo inte bara trender, de sätter dem. Upptäck funktionerna som sätter Lenovos bärbara datorer i en klass för sig.\nHögupplösta, färgexakta skärmar\nLenovos bärbara datorer har högupplösta skärmar som ger liv åt den digitala världen med fantastisk skärpa. Färgnoggrannhet är av största vikt, vilket ger kreativa proffs förtroende för att deras arbete återspeglar verklighetstrogna nyanser och oklanderliga detaljer.\nLång batteritid med snabbladdningsmöjligheter\nDin tid är viktig, och Lenovo vet det. Det är därför utvalda bärbara datorer har lång batteritid kompletterad med Rapid Charge-teknik – att koppla in den i bara några minuter ger dig timmar av produktivitet och underhållning.\nIntegrerade säkerhetsfunktioner\nMed fler hot än någonsin som lurar i den digitala världen fördubblar Lenovo säkerheten. Funktioner som TPM-chip (Trusted Platform Module) skapar en fästning för dina data och lagrar lösenord, certifikat och krypteringsnycklar på ett säkert sätt borta från hackares nyfikna ögon och programvarubaserade attacker. Vissa modeller kan också ha Kensington-låsplatser som fungerar som den första försvarslinjen och skyddar dina data på hårdvarunivå.\nPekskärm med pennstöd\nFörändra ditt sätt att arbeta och spela med pekskärmar med pennstöd. Lenovo gör det möjligt att skriva ner anteckningar, skissa idéer och interagera med din enhet på ett mer naturligt och intuitivt sätt.\nBranschledande TrackPoint\nNavigera med exakt precision med Lenovos signatur TrackPoint. Denna distinkta röda prick har blivit synonym med Lenovos engagemang för användarupplevelse och erbjuder ett alternativt och exakt sätt att interagera med din bärbara dator utan att lyfta fingrarna från tangentbordet.\nAnpassningsalternativ och tillbehör\nAnpassa din datorupplevelse med Lenovos utbud av signaturtillbehör. Dessa tillbehör är utformade för att komplettera och förbättra din enhet och säkerställer sömlös kompatibilitet och prestanda.\nLenovo-specifika tillbehör\nMed Lenovo-specifika tillbehör är de utformade för att matcha tillförlitligheten och byggkvaliteten hos din bärbara dator. Från eleganta dockningsstationer till snygga fodral, varje tillbehör är konstruerat för att synkronisera perfekt med din enhet, vilket säkerställer en optimerad användarupplevelse. Lenovos utbud av tillbehör – inklusive dockningsstationer, ergonomiska tangentbord och möss samt skyddsfodral – är utformade med precision och kompletterar din tekniska installation perfekt.\nLenovo digitala pennor\nFör dem med pekaktiverade enheter  förvandlar Lenovo Active Pen din bärbara dator till en digital duk. Skissa, skriv och navigera med precision – precis som med penna och papper – vilket ger dig friheten att uttrycka och skapa var som helst, när som helst.\nStrömförbrukning: Adaptrar och laddare\nHåll din bärbara dator laddad med Lenovos originalströmadaptrar och laddare. De är utformade för att ge en konsekvent och säker strömförsörjning och är byggda enligt högsta standard, vilket garanterar livslängd och tillförlitlighet för din enhet.\nBildskärmar\nFörbättra din arbetsmiljö genom att integrera en extern Lenovo-skärm för en konfiguration med dubbla skärmar. Förbättra din produktivitet när du utökar din digitala arbetsyta och lägg enkelt till skärmyta för multitasking och detaljerade projekt.\nLösningar för kabelhantering\nLenovo erbjuder också smarta kabelhanteringslösningar för att hålla din arbetsplats snygg och organiserad. Minska röran med dessa praktiska tillbehör, vilket ger dig en ren och effektiv miljö som kompletterar din produktiva livsstil.\nMed Lenovos tillbehör och anpassningsalternativ kan du skräddarsy din arbetsplats så att den passar dina behov, samtidigt som du behåller en elegant, effektiv och högkvalitativ design. Oavsett om du är hemma, på kontoret eller på språng gör dessa personliga detaljer hela skillnaden när du skapar ett utrymme som är unikt för dig.\nVarför du bör överväga Lenovos bärbara datorer\nLenovos rykte för hållbarhet och tillförlitlighet\nLenovos bärbara datorer som den berömda ThinkPad- och Yoga-serien är byggda för att hålla. De är hyllade för en robust design som möter slitaget från både professionell och tillfällig användning, vilket säkerställer att din investering håller genom otaliga klick, tryck och resor.\nKonkurrenskraftiga priser\nLenovo erbjuder något för alla och har ett utbud av bärbara datorer som balanserar överlägsen kvalitet med plånboksvänliga priser. Få tillgång till teknikspäckade enheter utan den höga startkostnaden – från mångsidiga Chromebooks till kraftfulla arbetsstationer.\nKundsupport och garanti\nNjut av enkel åtkomst till Lenovos mycket lovordade kundservice och solida garantierbjudanden, allt en del av vårt pålitliga skyddsnät för din nya tekniska följeslagare.\nFri Frakt\nHoppa över extra kostnader och få din valda enhet levererad gratis, direkt till din dörr. Problemfri och redo att öka din produktivitet.\nNu när du har fått en bättre förståelse för komponenterna i en bärbar dator och de faktorer som bör vägleda ditt köpbeslut, är vi övertygade om att du kommer att göra ett välgrundat val. Vi ser fram emot din nya Lenovo-teknikkompis som är precis rätt för dig, utvald från vårt omfattande och mångsidiga utbud av modeller.\nMer information\nKlicka för att se all viktig information avseende priser, begränsningar, garantier och mer på lenovo.com.\nBegränsningar: Beställningar är begränsade till 5 datorer per kund. För större kvantiteter gå till avsnittet \"Var kan man handla\" på webbsidan för uppgifter om återförsäljare av Lenovo-produkter\nDigital River Ireland Ltd är auktoriserad återförsäljare och säljare av de produkter och tjänster som erbjuds i denna butik.\nErbjudanden och tillgänglighet: Alla erbjudanden är villkorade av tillgänglighet. Erbjudanden, priser, specifikationer och tillgänglighet kan ändras när som helst utan förvarning. Digital River kommer att kontakta dig och annullera din beställning om produkten inte längre finns tillgänglig eller om det var fel pris eller ett fel i typografin. Produkterbjudanden och specifikationer som beskrivs på denna webbplats kan ändras när som helst utan förvarning. Modellerna visas enbart i illustrationssyfte. Lenovo ansvarar inte för fotografiska eller typografiska fel. Datorer som visas här levereras med ett operativsystem.\nPriser: De webbpriser som visas inkluderar moms. Priser och erbjudanden i vagnen kan ändras tills ordern läggs. *Priser – de besparingar som visas är jämfört med Lenovos standardpriser på webben. Återförsäljarpriser kan variera och de kan vara högre än de som visas här.\nAlla priser är i svenska kronor och inkluderar moms\nBatteri: Dessa system har inte stöd för batterier som inte är äkta Lenovo-tillverkade eller godkända. Systemen kommer att starta upp men laddar eventuellt inte icke godkända batterier. Lenovo har inget ansvar för prestanda eller säkerhet för icke godkända batterier och ger inga garantier för fel eller skador som uppstår på grund av att de används. **Batteritid baseras på MobileMark® 2014-metodiken och är ett uppskattat maxvärde. Faktisk batteritid kan variera beroende på många faktorer, som ljusstyrka, aktiva program, funktioner, inställningar för energihantering, batteriets ålder och tillstånd samt kundens övriga inställningar Allmänt: Gå igenom viktig information från Microsoft® som kan gälla för ditt köp, inklusive detaljer om Windows 10, Windows 8, Windows 7 samt potentiella upp- eller nedgraderingar. Lenovo varken representerar eller utfäster garantier för produkter eller tjänster från tredje part.\nVarumärken: Lenovo, ThinkPad, IdeaPad, ThinkCentre, ThinkStation och Lenovos logotyp är varumärken som tillhör Lenovo. Microsoft, Windows, Windows NT och Windows logotyp är varumärken som tillhör Microsoft Corporation. Ultrabook, Celeron, Celeron Inside, Core Inside, Intel, Intel logotyp, Intel Atom, Intel Atom Inside, Intel Core, Intel Inside, Intel Inside logotyp, Intel vPro, Itanium, Itanium Inside, Pentium, Pentium Inside, vPro Inside, Xeon, Xeon Phi, Xeon Inside och Intel Optane är varumärken som tillhör Intel Corporation eller dess dotterbolag i USA och/eller andra länder. Andra namn på företag, produkter eller tjänster kan vara varumärken eller servicemärken som tillhör andra.\n*Köp hos Lenovo och få garanterat lägsta pris – gäller alla reor till och med den 31/12/2026 | Läs mer\nCurrently displaying item 1 of 1\nAnge din e-postadress om du vill ta emot viktiga uppdateringar\nE-post\nVälj land/region:\nOM LENOVO\nOm Lenovo\nNyheter\nInvesterarrelationer\nWebbtillgänglighet (på engelska)\nCompliance\nESG\nAvtalsvillkor\nJobba hos Lenovo\nLenovo Affiliate Program\nLÖSNINGAR\nPRODUKTER OCH TJÄNSTER\nBärbara datorer och Ultrabooks\nSmartare AI för dig\nSpelmaskinen\nSurfplatta\nStationära datorer\nArbetsstationer\nData Center Solutions\nTillbehör och program\nTjänster och garanti\nProduktåterkallningar\nUtbytesdelar\nRESURSER\nLenovo Creator Community\nLenovo Pro Community\nLegion Community\nE-postprenumeration\nForum\nBloggar\nÅterförsäljare\nProduktvillkor\nAffiliate Program\nKöpprogram för medarbetare\nLenovo Partner Hub\nOrdlista\nKunskapsbas\nCUSTOMER SUPPORT\nKontakta oss\nOrderstatus\nSupport\nVanliga frågor om produkter\nVanliga frågor om köp\nFörsäljningsvillkor\nPORTFOLIO\nT-serien\nX-serien\nThinkPad\nIdeaPad\nYoga\nSmartphone & Watches\nM-seriens stationära datorer\nThinkCentre\nIdeaCentre\nSurfplatta\nThinkStation\nData Center Solutions\n© 2026 Lenovo. Med ensamrätt.\nSekretessverktyg för samtycke till cookiesAnvändningsvillkorÖversiktExtern inlämningspolicyUttalande mot slaveri och människohandelÅngerrätt\nBehöver du hjälp? Tis-tor: 08-18. Ring: \n08 580 062 01\nVi använder cookies för att förstärka din upplevelse, förbättra kvaliteten på vår webbplats och hjälpa oss att visa dig saker som är mer sannolika att vara relevanta för dig. Vi respekterar din integritet och strävar efter att ge dig den bästa Lenovo.com-upplevelsen i enlighet med GDPR. Du kan hantera dina inställningar i vårt verktyg för samtycke till cookies. Läs mer om vårt sekretessmeddelande.\nCookie-inställningar\nNej tack, bara nödvändiga kakor\nGodta cookies",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.lenovo.com/se/sv/d/sale/?sortBy=Recommended",
+  "checkedAt": "2026-12-01T06:48:09.235Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.lenovo.com/se/sv/d/sale/?sortBy=Recommended",
+  "title": "Erbjudanden på bärbara datorer | Rea på Lenovos bästa bärbara datorer | Lenovo Sverige",
+  "blocked": false,
+  "jsonld": [
+   {
+    "name": "ThinkBook 14 G9 AHP",
+    "brand": "thinkbook",
+    "sku": "21V0002BMX",
+    "mpn": "LEN101B0061",
+    "offers": [
+     {
+      "price": "12999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad X1 Carbon Gen 13 Aura Edition",
+    "brand": "thinkpad",
+    "sku": "21NS0171MX",
+    "mpn": "LEN101T0108",
+    "offers": [
+     {
+      "price": "26999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad L13 Gen 6 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21RB001HMX",
+    "mpn": "LEN101T0141",
+    "offers": [
+     {
+      "price": "13999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad E16 Gen 3 (Intel)",
+    "brand": "thinkpad",
+    "sku": "21TF0031MX",
+    "mpn": "LEN101T0125",
+    "offers": [
+     {
+      "price": "16699.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Slim 7 14 (AI-R5-Windows 11 Home-16GB-512GB)",
+    "brand": "yoga",
+    "sku": "83QS003QMX",
+    "mpn": "LEN101Y0065",
+    "offers": [
+     {
+      "price": "10990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "IdeaPad Slim 3i 15 (i3-Windows 11 Home-8GB-128GB)",
+    "brand": "ideapad",
+    "sku": "82X700KHMX",
+    "mpn": "LEN101I0069",
+    "offers": [
+     {
+      "price": "4090.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 5i 15 (Ultra 7-Windows 11 Home-32GB-1TB-RTX 5060)",
+    "brand": "legion-laptops",
+    "sku": "83F000B1MX",
+    "mpn": "LEN101G0042",
+    "offers": [
+     {
+      "price": "22190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7i 2-in-1 14 (Ultra 7-Windows 11 Home-16GB-512GB)",
+    "brand": "yoga",
+    "sku": "83JQ00JPMX",
+    "mpn": "LEN101Y0056",
+    "offers": [
+     {
+      "price": "11790.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T16 AMD G4",
+    "brand": "thinkpad",
+    "sku": "21QN008HMX",
+    "mpn": "LEN101T0121",
+    "offers": [
+     {
+      "price": "14199.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkCentre M70q Gen 6",
+    "brand": "thinkcentre",
+    "sku": "13A4007LEZ",
+    "mpn": "LEN102C0064",
+    "offers": [
+     {
+      "price": "13999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga 7 2-in-1 14\" (R7-32GB-1TB) + Mouse",
+    "brand": "yoga",
+    "sku": "83TD005KMXMS",
+    "mpn": "83TD005KMXMS",
+    "offers": [
+     {
+      "price": "16190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad T14s AMD G6",
+    "brand": "thinkpad",
+    "sku": "21TB0056MX",
+    "mpn": "LEN101T0109",
+    "offers": [
+     {
+      "price": "24299.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion Pro 7i (16\"-U9-5080-64GB-2TB) + Mouse",
+    "brand": "legion-laptops",
+    "sku": "83F500NUMXMS",
+    "mpn": "83F500NUMXMS",
+    "offers": [
+     {
+      "price": "44290.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion 27Q-18 27\" 240 Hz QHD-gamingmonitor",
+    "brand": "Monitors",
+    "sku": "68ABGAC4EU",
+    "mpn": "68ABGAC4EU",
+    "offers": [
+     {
+      "price": "2190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad L16 Gen 2 (AMD)",
+    "brand": "thinkpad",
+    "sku": "21RH001PMX",
+    "mpn": "LEN101T0142",
+    "offers": [
+     {
+      "price": "13499.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "ThinkPad P14s Gen 5 (Intel)",
+    "brand": "thinkpad",
+    "sku": "21G20065MX",
+    "mpn": "LEN101T0106",
+    "offers": [
+     {
+      "price": "24999.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Tab M11 11\" (4GB 128GB) - Luna Grey",
+    "brand": "android-tablets",
+    "sku": "ZADA0397SE",
+    "mpn": "LEN103L0022",
+    "offers": [
+     {
+      "price": "1899.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Tab M11 Green Core Bundle (4GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "M11BUNDLE010",
+    "mpn": "M11BUNDLE010",
+    "offers": [
+     {
+      "price": "1990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Tab M11 Grey Core Bundle (4GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "M11BUNDLE09",
+    "mpn": "M11BUNDLE09",
+    "offers": [
+     {
+      "price": "1990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Idea Tab 11\" (8GB 128GB) (5G) - Polar Blue + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0483SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "3690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab 11\" (8GB 128GB) (5G) - Luna Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0112SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "3690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Core Bundle (8GB 128GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA1",
+    "mpn": "EUBNDLIDEA1",
+    "offers": [
+     {
+      "price": "3890.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Core Bundle (8GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA12",
+    "mpn": "EUBNDLIDEA12",
+    "offers": [
+     {
+      "price": "4390.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Plus 12.1\" (8GB 256GB) - Sand Rose + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG70187SE",
+    "mpn": "LEN103L0033",
+    "offers": [
+     {
+      "price": "4590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Plus 12.1\" (8GB 256GB) - Cloud Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG70060SE",
+    "mpn": "LEN103L0033",
+    "offers": [
+     {
+      "price": "4590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Idea Tab 11\" (8GB 256GB) (5G) - Polar Blue + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAFM0591SE",
+    "mpn": "LEN103L0028",
+    "offers": [
+     {
+      "price": "4690.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Pro Flex Bundle (8GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLIDEA21",
+    "mpn": "EUBNDLIDEA21",
+    "offers": [
+     {
+      "price": "4990.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Tab Plus Gen 2 (8GB 128GB) - Celestial White + Clear Case",
+    "brand": "android-tablets",
+    "sku": "ZAHT0032SE",
+    "mpn": "LEN103L0038",
+    "offers": [
+     {
+      "price": "5190.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab 11.1\" (12GB 256GB) - Seashell + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG60208SE",
+    "mpn": "LEN103L0031",
+    "offers": [
+     {
+      "price": "5490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab 11.1\" (12GB 256GB) - Luna Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG60076SE",
+    "mpn": "LEN103L0031",
+    "offers": [
+     {
+      "price": "5490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Idea Tab Plus 12.1\" (12GB 256GB) - Luna Grey + Pen",
+    "brand": "android-tablets",
+    "sku": "ZAG70004SE",
+    "mpn": "LEN103L0033",
+    "offers": [
+     {
+      "price": "5490.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Lenovo Tab Plus Gen 2 (8GB 256GB) - Celestial White + Clear Case",
+    "brand": "android-tablets",
+    "sku": "ZAHT0002SE",
+    "mpn": "LEN103L0038",
+    "offers": [
+     {
+      "price": "5590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Core Bundle (12GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA34",
+    "mpn": "EUBNDLYOGA34",
+    "offers": [
+     {
+      "price": "5590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Flex Bundle (12GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA52",
+    "mpn": "EUBNDLYOGA52",
+    "offers": [
+     {
+      "price": "5890.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Flex Bundle (12GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA51",
+    "mpn": "EUBNDLYOGA51",
+    "offers": [
+     {
+      "price": "5890.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Plus Complete Bundle (16GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA2",
+    "mpn": "EUBNDLYOGA2",
+    "offers": [
+     {
+      "price": "7390.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Plus Complete Bundle (16GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA10",
+    "mpn": "EUBNDLYOGA10",
+    "offers": [
+     {
+      "price": "7390.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Yoga Tab Plus Complete Bundle (16GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLYOGA18",
+    "mpn": "EUBNDLYOGA18",
+    "offers": [
+     {
+      "price": "7590.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion Tab 5th Gen 8.8\" (12GB 256GB) - Eclipse Black",
+    "brand": "android-tablets",
+    "sku": "ZAH20009SE",
+    "mpn": "LEN103G0003",
+    "offers": [
+     {
+      "price": "8290.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   },
+   {
+    "name": "Legion Tab 5th Gen Core Bundle (12GB 256GB)",
+    "brand": "android-tablets",
+    "sku": "EUBNDLLEGION8",
+    "mpn": "EUBNDLLEGION8",
+    "offers": [
+     {
+      "price": "8390.00",
+      "currency": "SEK",
+      "availability": "https://schema.org/InStock",
+      "condition": "https://schema.org/NewCondition",
+      "seller": "Lenovo"
+     }
+    ]
+   }
+  ],
+  "meta": {},
+  "buyButtons": [
+   "Lägg till i kundvagn"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "21 449,00 kr",
+   "12 999,00 kr",
+   "28 599,00 kr",
+   "26 999,00 kr",
+   "17 299,00 kr",
+   "13 999,00 kr",
+   "21 499,00 kr",
+   "16 699,00 kr",
+   "14 999,00 kr",
+   "10 990,00 kr"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [
+    "16 GB DDR5 - 5 600MT/s (SODIMM)",
+    "32 GB LPDDR5X - 8 533MT/s (Memory On-paket)",
+    "16 GB LPDDR5X - 8 533MT/s (lött)",
+    "16 GB LPDDR5X - 8 000MT/s (lött)",
+    "8 GB LPDDR5 - 4 800MT/s (lött)",
+    "8GB GDDR7",
+    "32 GB DDR5 - 5 600MT/s (SODIMM)(2 x 16 GB)",
+    "16 GB LPDDR5X - 8 533MT/s (Memory On-paket)"
+   ],
+   "os": [
+    "Windows 10 har upphört Uppgrad",
+    "Windows 11 Uppgradera nu >",
+    "Windows 11 IoT (11)",
+    "Windows 11 Pro 64 (28)",
+    "Windows 11 Home 64 (114)",
+    "Windows 11 Pro 64",
+    "Windows 11 Home-16GB-512GB)",
+    "Windows 11 Home 64",
+    "Windows 11 Home-8GB-128GB)",
+    "Windows 11 Home in S mode 64",
+    "Windows 11 Home-32GB-1TB-RTX 5"
+   ],
+   "warranty": [
+    "garantirättigheter",
+    "garanti | Fri frakt",
+    "garanti"
+   ],
+   "returns": [
+    "retur på alla produkter",
+    "Ångerrätt"
+   ],
+   "battery": [
+    "batteritid (14)"
+   ],
+   "condition": [
+    "Skickas",
+    "SKICKA"
+   ],
+   "delivery": [
+    "frakt och enkel retur på alla produkter",
+    "frakt",
+    "Leveransklara Datorer (78)",
+    "leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28"
+   ],
+   "charger": []
+  },
+  "text": "Erbjudanden på bärbara datorer | Rea på Lenovos bästa bärbara datorer\nKontrollera här dina lagstadgade garantirättigheter\n×\nSupporten för Windows 10 har upphört Uppgradera till Windows 11 Uppgradera nu >\nLenovo Pro Business Store\nLenovo Education Store\nhoppa vidare till huvudinnehållet\nLogga in/skapa konto\nPRODUKTER\nLÖSNINGAR\nTJÄNSTER\nSUPPORT\nOM LENOVO\nERBJUDANDEN\nFöretag\nEducation\nGaming\nKreatör\nERBJUDANDEN\nBärbara datorer\nStationära datorer\nWorkstations\nBildskärmar\nSurfplattor\nTillbehör\nProgramvara\nMobiltelefoner\nServrar och lagring\nAI (Artificiell intelligens)\nDen perfekta gåvan\nSpara upp till 59% på rätt dator för just dig!\nLenovo erbjuder fri frakt och enkel retur på alla produkter. Behöver du hjälp? 08 580 062 01\nStudentrabatt | B2B-priser | Prisgaranti | Fri frakt\nAlle Dator Deals\nBusiness-datorer\nHem & Underhållning\nGaming\nWorkstation\nSurfplattor\nStationära datorer\nBildskärmar\nTillbehör\nskip to product list\nFilter\nVisa färre\nPris\nkr\nkr\nMärke\nThinkPad (12)\nYoga (46)\nIdeaPad (32)\nLegion (34)\nLOQ (16)\nVisa mer\nProcessor\nAlla Intel®-processorer (102)\nAlla AMD-processorer (63)\nAlla Snapdragon®-processorer (14)\nIntel® U300 (1)\nIntel® Core™ Ultra 9 vPro® (1)\nVisa mer\nSkärmstorlek\n8\" - 8.9\" (3)\n10\" - 12.9\" (25)\n13\" - 13.9\" (3)\nVisa mer\nProduct Category\nLaptops (117)\nDesktops (32)\nTablets (25)\nVisa mer\nMinne (GB)\n64 GB (5)\n96 GB (1)\n32 GB (59)\nVisa mer\nGrafik\nQualcomm™ Adreno (3)\nNVIDIA RTX™ (52)\nIntel® UHD (3)\nIntel® Arc™ (33)\nIntegrated (91)\nVisa mer\nSerien\nYoga Tab Serie (5)\nThinkEdge Series (11)\nThinkCentre Neo Series (4)\nTab Series (20)\nLenovo LOQ (16)\nVisa mer\nProdukt typ\nBygg Din Egen Dator (115)\nLeveransklara Datorer (78)\nAccessories (15)\nHårddisk\n2 TB (4)\n1 TB (65)\n512 GB (79)\nVisa mer\nOperativsystem\nWindows 11 IoT (11)\nWindows 11 Pro 64 (28)\nWindows 11 Home 64 (114)\nVisa mer\nAI (artificiell intelligens)\nCopilot+ PC (78)\nLenovo Aura Edition (17)\nAI-drivna speldatorer (26)\nVisa mer\nFunktioner\nLång batteritid (14)\nTouch Screen (38)\nNon-Touch (121)\nVisa mer\nSkärmupplösning\n2.2K (2240 x 1400) (1)\n2.8K (16)\nWQUXGA (3840 x 2400) (1)\nVisa mer\nTouch Screen\nBetyg\nAnvändning\nBesparingar (%)\nSkickas\nFärg\neCoupon Code\nBLACK (20)\nBLACKFRIDAY (15)\nBLACKMONITOR (1)\nVisa mer\n208 träffar\nSortera efter : Populära produkter\nJämför\nKLARA ATT SKICKA\nThinkBook 14 G9 AHP\n4.2\n(14)\n65W-65W USB PD\nWebbpris\n21 449,00 kr\n12 999,00 kr\n39% rabatt\ninkl. moms\nAMD Ryzen™ 5 220 Processor (3,20 GHz upp till 4,90 GHz)\nEj operativsystem\nInbyggd AMD Radeon™ 740M\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nThinkPad X1 Carbon Gen 13 Aura Edition\nCopilot+ PC\n4.6\n(404)\n65W-65W USB PD\nWebbpris\n28 599,00 kr\n26 999,00 kr\n5% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 268V vPro®-processor (LPE-kärnor upp till 3,70 GHz P-kärnor upp till 5,00 GHz/32 GB MOP)\nWindows 11 Pro 64\nInbyggd Intel® Arc™ 140V-grafikkort\n32 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n1 TB SSD M.2 2280 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nThinkPad L13 Gen 6 (AMD)\n65W-65W USB PD\nWebbpris\n17 299,00 kr\n13 999,00 kr\n19% rabatt\ninkl. moms\nAMD Ryzen™ 5 PRO 215-processor (3,20 GHz upp till 4,70 GHz)\nEj operativsystem\nInbyggd AMD Radeon™ 740M\n16 GB LPDDR5X - 8 533MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nThinkPad E16 Gen 3 (Intel)\n4.5\n(141)\n15W-65W USB PD\nWebbpris\n21 499,00 kr\n16 699,00 kr\n22% rabatt\ninkl. moms\nIntel® Core™ 5 210H-processor (E-kärnor upp till 3,60 GHz P-kärnor upp till 4,80 GHz)\nWindows 11 Pro 64\nInbyggd Intel®-grafik\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2242 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACKFRIDAY\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nYoga Slim 7 14 (AI-R5-Windows 11 Home-16GB-512GB)\nCopilot+ PC\n4.6\n(9)\n45W-65W USB PD\nWebbpris\n14 999,00 kr\n10 990,00 kr\n26% rabatt\ninkl. moms\nAMD Ryzen™ AI 5 430 Processor (2,00 GHz upp till 4,50 GHz)\nWindows 11 Home 64\nInbyggd AMD Radeon™ 840M\n16 GB LPDDR5X - 8 000MT/s (lött)\n512 GB SSD M.2 2242 PCIe Gen4 QLC\nVisa fler specifikationer\nAnvänd e-kupongXMAX\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nIdeaPad Slim 3i 15 (i3-Windows 11 Home-8GB-128GB)\n4.1\n(58)\n45W-65W USB PD\nWebbpris\n8 999,00 kr\n4 090,00 kr\n54% rabatt\ninkl. moms\nTrettonde generationens Intel® Core™ i3-1315U-processor (E-kärnor upp till 3,30 GHz P-kärnor upp till 4,50 GHz)\nWindows 11 Home in S mode 64\nInbyggd Intel® UHD-grafik\n8 GB LPDDR5 - 4 800MT/s (lött)\n128 GB UFS 3.1\nVisa fler specifikationer\nAnvänd e-kupongXMAX\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nLegion 5i 15 (Ultra 7-Windows 11 Home-32GB-1TB-RTX 5060)\n4.5\n(143)\n95W-100W USB PD\nWebbpris\n26 990,00 kr\n22 190,00 kr\n17% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 255HX-processor (E-kärnor upp till 4,50 GHz P-kärnor upp till 5,20 GHz)\nWindows 11 Home 64\nNVIDIA® GeForce RTX™ 5060 grafikkort för bärbar dator 8GB GDDR7\n32 GB DDR5 - 5 600MT/s (SODIMM)(2 x 16 GB)\n1 TB SSD M.2 2242 PCIe Gen4 TLC\nVisa fler specifikationer\nAnvänd e-kupongXMAX\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nYoga 7i 2-in-1 14 (Ultra 7-Windows 11 Home-16GB-512GB)\nCopilot+ PC\n4.5\n(286)\n45W-65W USB PD\nWebbpris\n16 999,00 kr\n11 790,00 kr\n30% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 256V-processor (LPE-kärnor upp till 3,70 GHz P-kärnor upp till 4,80 GHz/16 GB MOP)\nWindows 11 Home 64\nInbyggd Intel® Arc™ 140V-grafikkort\n16 GB LPDDR5X - 8 533MT/s (Memory On-paket)\n512 GB SSD M.2 2242 PCIe Gen4 TLC\nVisa fler specifikationer\nAnvänd e-kupongXMAX\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nThinkPad T16 AMD G4\nCopilot+ PC\n4.6\n(25)\n15W USB PD\nWebbpris\n21 449,00 kr\n14 199,00 kr\n33% rabatt\ninkl. moms\nAMD Ryzen™ AI 7 PRO 350-processor (2,00 GHz upp till 5,00 GHz)\nEj operativsystem\nInbyggd AMD Radeon™ 860M\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2280 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACKFRIDAY\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nJämför\nKLARA ATT SKICKA\nThinkCentre M70q Gen 6\n4.3\n(21)\nWebbpris\n21 499,00 kr\n13 999,00 kr\n34% rabatt\ninkl. moms\nIntel® Core™ Ultra 7 265T vPro®-processor (E-kärnor upp till 4,60 GHz P-kärnor upp till 5,20 GHz)\nWindows 11 Pro 64\nInbyggd Intel®-grafik\n16 GB DDR5 - 5 600MT/s (SODIMM)\n512 GB SSD M.2 2280 PCIe Gen4 TLC Opal\nVisa fler specifikationer\nAnvänd e-kupongBLACK\nLägg till i kundvagn\nBeräknad leverans 03/12 om beställning sker före 12:00 idagLeveransalternativ för 164+28\nVisa mer\nVisar 1 - 10 av 208 Resultat\n*Köp hos Lenovo och få garanterat lägsta pris – gäller alla reor till och med den 31/12/2026 | Läs mer\nCurrently displaying item 1 of 1\nAnge din e-postadress om du vill ta emot viktiga uppdateringar\nE-post\nVälj land/region:\nOM LENOVO\nOm Lenovo\nNyheter\nInvesterarrelationer\nWebbtillgänglighet (på engelska)\nCompliance\nESG\nAvtalsvillkor\nJobba hos Lenovo\nLenovo Affiliate Program\nLÖSNINGAR\nPRODUKTER OCH TJÄNSTER\nBärbara datorer och Ultrabooks\nSmartare AI för dig\nSpelmaskinen\nSurfplatta\nStationära datorer\nArbetsstationer\nData Center Solutions\nTillbehör och program\nTjänster och garanti\nProduktåterkallningar\nUtbytesdelar\nRESURSER\nLenovo Creator Community\nLenovo Pro Community\nLegion Community\nE-postprenumeration\nForum\nBloggar\nÅterförsäljare\nProduktvillkor\nAffiliate Program\nKöpprogram för medarbetare\nLenovo Partner Hub\nOrdlista\nKunskapsbas\nCUSTOMER SUPPORT\nKontakta oss\nOrderstatus\nSupport\nVanliga frågor om produkter\nVanliga frågor om köp\nFörsäljningsvillkor\nPORTFOLIO\nT-serien\nX-serien\nThinkPad\nIdeaPad\nYoga\nSmartphone & Watches\nM-seriens stationära datorer\nThinkCentre\nIdeaCentre\nSurfplatta\nThinkStation\nData Center Solutions\n© 2026 Lenovo. Med ensamrätt.\nSekretessverktyg för samtycke till cookiesAnvändningsvillkorÖversiktExtern inlämningspolicyUttalande mot slaveri och människohandelÅngerrätt\n系統將會開啟新視窗。\n☺\nFyll I Undersökningen.\nBehöver du hjälp? Tis-tor: 08-18. Ring: \n08 580 062 01\nVi använder cookies för att förstärka din upplevelse, förbättra kvaliteten på vår webbplats och hjälpa oss att visa dig saker som är mer sannolika att vara relevanta för dig. Vi respekterar din integritet och strävar efter att ge dig den bästa Lenovo.com-upplevelsen i enlighet med GDPR. Du kan hantera dina inställningar i vårt verktyg för samtycke till cookies. Läs mer om vårt sekretessmeddelande.\nCookie-inställningar\nNej tack, bara nödvändiga kakor\nGodta cookies",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.dell.com/sv-se/shop/deals/laptop-deals",
+  "checkedAt": "2026-12-01T06:48:17.261Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.dell.com/sv-se/shop/deals/dc/laptop-deals",
+  "title": "Bärbara erbjudande | Dell Sverige",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Bärbara erbjudande"
+  },
+  "buyButtons": [
+   "Spara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC"
+  ],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "20 000 kr",
+   "20 001 kr",
+   "20 490,64 kr",
+   "15 367,98 kr",
+   "5 122,66 kr",
+   "12 294,37 kr",
+   "39 906,89 kr",
+   "29 930,16 kr",
+   "9 976,73 kr",
+   "23 944,12 kr"
+  ],
+  "hits": {
+   "keyboard": [
+    "Tangentbord med bakgrundsbelysning (10)"
+   ],
+   "ram": [
+    "16 GB LPDDR5X",
+    "32 GB LPDDR5X",
+    "16 GB DDR5",
+    "8 GB DDR5"
+   ],
+   "os": [
+    "Windows 11 Pro (4)",
+    "Windows 11 Home (6)",
+    "Windows 11 Home",
+    "Windows 11 Pro"
+   ],
+   "warranty": [
+    "garanti",
+    "garantin",
+    "garantin och inte kan lösas på distans skickas en tekniker eller reservdel ut, vanligen"
+   ],
+   "returns": [
+    "Retur- och Ångerrätt"
+   ],
+   "battery": [
+    "Battery Boost, Reflex, DLSS, CUDA, FXAA, GameStream, G-SYNC, G-SYNC Ultimate, NVLINK, S"
+   ],
+   "condition": [
+    "Skickas inom 5 dagar (4)",
+    "Skickas inom 10 dagar (4)",
+    "skickas en tekniker eller reservdel ut, vanligen inom 1–2 arbetsd",
+    "skickas separat och således anlända efter systemet"
+   ],
+   "delivery": [
+    "Frakt och leverans",
+    "leverans (4)",
+    "Leveransvillkor:",
+    "Leveransen är den snabbast tillgängliga och inom 3-6 dagar, beroende på var kunden befin",
+    "leveransdatum är inte garanterat"
+   ],
+   "charger": []
+  },
+  "text": "Gå vidare till huvudinnehållet\nLogga in\nKontakta oss\nSE/SV\nVarukorg\nArtificiell intelligens\nIT-infrastruktur\nDatorer och tillbehör\nTjänster\nSupport\nErbjudanden\nDell Premier för företag\nVirtuell assistent\nBETA\nMeddelande om transparens\nHej! Jag är en virtuell assistent som använder AI för att generera svar som kanske inte alltid är korrekta.\nNär du använder den här tjänsten ska viktig information verifieras och kontrollerad oklassificerad information (CUI) ska aldrig delas.\nInteraktioner och all information du tillhandahåller kan loggas, behållas och granskas för kvalitets-, säkerhets- och serviceförbättringsändamål i enlighet med Dells sekretesspolicy.\nService- och produkttillgänglighet kan variera i olika regioner.\nFortsätt\nVirtuell assistent\nKontakta oss\nErbjudanden\nErbjudanden på bärbara datorer\nIntel® Core™ Ultra processorer\nMer information om Intel\nBlack Friday\nUpp till 25 % rabatt\nDags att hitta den perfekta presenten.\nErbjudanden på bärbara datorer\nStationära datorer erbjudanden\nErbjudanden på bildskärmar\nErbjudanden på PC-tillbehör\nErbjudanden på bärbara datorer\nSpara upp till 25 % på bärbara datorer.\nBerättigade studenter kan spara upp till 10 % extra genom att gå med i Dell Advantage. Lära sig mer\nFå 20 % extra rabatt på Dell-tillbehör och skärmar vid köp av en PC. Använd rabattkoden PROMO20 i kassan\nFilter\nOm du väljer ett filter uppdateras den här sidan. Valet kan även påverka tillgängligheten för andra filter.\nProduktlinje\nPersonligt\nXPS (3)\nDell (3)\nProfessionell\nDell Pro (1)\nDell Pro Essential (3)\nAI (artificiell intelligens)\nAI-datorer (4)\nCopilot+ PC (3)\nSkärmstorlek\n16 tum (2)\n15 tum (2)\n14 tum (5)\n13 tum (1)\nFormfaktor\n2-i-1 eller löstagbar (1)\nBärbar dator (9)\nProcessormärke\nAlla processorer från Intel (8)\nAlla AMD-processorer (2)\nProcessor\nSeries 3 Intel Core Ultra 7 (1)\nIntel Core Ultra 7 (1)\nIntel Core Ultra 5 (1)\nIntel Core 7 (1)\nIntel Core 5 (1)\nVisa fler\nProcessor\nOperativsystem\nWindows 11 Pro (4)\nWindows 11 Home (6)\nMinne\n32 GB (1)\n16 GB (8)\n8 GB (1)\nGrafikvarumärke\nAll NVIDIA-grafik (1)\nAll AMD-grafik (2)\nAllt inom Intel grafik (5)\nGrafikkort\nIntel Arc (1)\nIntel UMA (3)\nVikt på den bärbara datorn\nMindre än 1,5 kg (2)\n1,5 kg - 2 kg (6)\nMer än 2 kg (2)\nHårddiskstorlek\n1 TB (1)\n512 GB (9)\nFunktioner\nTangentbord med bakgrundsbelysning (10)\nFingeravtrycksläsare (2)\nLättvikt (mindre än 2 kg) (8)\nNumerisk knappsats (5)\nGrafikkort (8)\nVisa fler\nFunktioner\nPekskärm\nSkärm utan pekfunktion (9)\nPekskärm (1)\nFrakt och leverans\n﻿\n Tillgänglig för leverans (4)\nSkickas inom 5 dagar (4)\nSkickas inom 10 dagar (4)\nPris\nMindre än 20 000 kr (8)\nÖver 20 001 kr (2)\nMin kr\nMax kr\nKundbetyg\n4 stjärnor och mer (6)\n3 stjärnor och mer (3)\n10 Resultat\nSortera efter:\nRelevans\nLägsta pris\nHögsta pris\nBlack Friday\nSpara\nJämför\nVisa produktsidan\n \nXPS 13 bärbar dator\nErbjudande-ID 9350_reg_01\n 4.1 (754)\n4.1 out of 5 stars. 754 reviews\nFrån\n20 490,64 kr\n15 367,98 kr Spara 5 122,66 kr (25%)\n12 294,37 kr exklusive moms\nIntel® Core™ Ultra 7 256V, 8 kärnor\nWindows 11 Home\nIntel® Arc™ Graphics\n16 GB LPDDR5X\n512 GB SSD\n13,4-tums QHD+-pekskärm (2 560 × 1 600)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nXPS 13 bärbar dator\nBlack Friday\nSpara\nJämför\nVisa produktsidan\nXPS 16 bärbar dator\nErbjudande-ID da16250_reg_01\n 4.0 (439)\n4.0 out of 5 stars. 439 reviews\nFrån\n39 906,89 kr\n29 930,16 kr Spara 9 976,73 kr (25%)\n23 944,12 kr exklusive moms\nIntel® Core™ Ultra 7 255H, 16 kärnor\nWindows 11 Home\nNVIDIA® GeForce RTX™ 5050\n32 GB LPDDR5X\n1 TB SSD\n16.3\" Non Touch FHD+ (1920x1200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nXPS 16 bärbar dator\nBlack Friday\nSpara\nJämför\nVisa produktsidan\nXPS 14 bärbar dator\nErbjudande-ID da14260_reg_01\n 4.0 (218)\n4.0 out of 5 stars. 218 reviews\nFrån\n28 343,14 kr\n26 359,12 kr Spara 1 984,02 kr (7%)\n21 087,29 kr exklusive moms\nIntel® Core™ Ultra 7 355, 8 kärnor\nWindows 11 Home\nIntel® UMA Graphics\n16 GB LPDDR5X\n512 GB SSD\n14-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nXPS 14 bärbar dator\nSpara\nJämför\nVisa produktsidan\nDell Pro 14 Essential bärbar dator\nErbjudande-ID pv14250_so_1\n 3.9 (24)\n3.9 out of 5 stars. 24 reviews\nFrån\n16 576,25 kr\n14 451,25 kr Spara 2 125,00 kr (12,82%)\n11 561,01 kr exklusive moms\nIntel® Core™ 7 150U, 10 kärnor\nWindows 11 Pro\nIntel® UMA Graphics\n16 GB DDR5\n512 GB SSD\n14-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nAnpassa och köp\nDell Pro 14 Essential bärbar dator\nSpara\nJämför\nVisa produktsidan\n \nDell Pro 15 Essential bärbar dator\nErbjudande-ID pv15250_so_6\n 3.8 (48)\n3.8 out of 5 stars. 48 reviews\nFrån\n16 735,00 kr\n14 610,00 kr Spara 2 125,00 kr (12,7%)\n11 688,00 kr exklusive moms\nIntel® Core™ i7-1355U, 10 kärnor\nWindows 11 Pro\nIntel® Arc™ Graphics\n16 GB DDR5\n512 GB SSD\n15,6-tums FHD-skärm utan pekfunktion (1 920 × 1 080)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nAnpassa och köp\nDell Pro 15 Essential bärbar dator\nSpara\nJämför\nVisa produktsidan\n \nDell 15 bärbar dator\nErbjudande-ID d15261_cto_01\n10 158,14 kr\n8 126,51 kr exklusive moms\nIntel® Core™ 3, 5 kärnor\nWindows 11 Home\nIntel-grafik®\n8 GB DDR5\n512 GB SSD\n15,3 tum, utan touch-funktion, FHD+ (1920x1200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nDell 15 bärbar dator\nSpara\nJämför\nVisa produktsidan\n \nDell 14 Laptop​ DC14255\nErbjudande-ID dc14255_reg_01\n 4.6 (12)\n4.6 out of 5 stars. 12 reviews\n12 324,39 kr\n9 859,51 kr exklusive moms\nAMD Ryzen™ 5 220, 6 kärnor\nWindows 11 Home\nAMD Radeon™ 540\n16 GB DDR5\n512 GB SSD\n14-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nDell 14 Laptop​ DC14255\nSpara\nJämför\nVisa produktsidan\nDell 16 bärbar dator\nErbjudande-ID dc16256_reg_01\n 4.4 (177)\n4.4 out of 5 stars. 177 reviews\n14 383,14 kr\n11 506,51 kr exklusive moms\nAMD Ryzen™ R7 250, 8 kärnor\nWindows 11 Home\nAMD Radeon™ Graphics\n16 GB DDR5\n512 GB SSD\n16-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nDell 16 bärbar dator\nSpara\nJämför\nVisa produktsidan\nDell Pro 14 Essential bärbar dator\nErbjudande-ID pv14250_fixed_01\n 3.9 (24)\n3.9 out of 5 stars. 24 reviews\n13 580,00 kr\n10 864,00 kr exklusive moms\nIntel® Core™ 5 120U, 10 kärnor\nWindows 11 Pro\nIntel® UMA Graphics\n16 GB DDR5\n512 GB SSD\n14-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nAnpassa och köp\nDell Pro 14 Essential bärbar dator\nSpara\nJämför\nVisa produktsidan\nDell Pro 14 Plus bärbar dator eller 2-i-1\nErbjudande-ID pb14250_fixed_69\n 4.3 (584)\n4.3 out of 5 stars. 584 reviews\nFrån\n27 510,00 kr\n19 675,00 kr Spara 7 835,00 kr (28,48%)\n15 740,01 kr exklusive moms\nIntel® Core™ Ultra 5 236 V, 8 kärnor\nWindows 11 Pro\n16 GB LPDDR5X\n512 GB SSD\n14-tums FHD+-skärm utan pekfunktion (1 920 × 1 200)\nSpecialerbjudanden\nSpara 20 % med rabattkoden PROMO20 när du köper skärmar eller tillbehör tillsammans med en ny PC\nBlack Friday-erbjudande: 50 % rabatt på utvalda supporttjänster.\nAnpassa och köp\nDell Pro 14 Plus bärbar dator eller 2-i-1\nDell Advantage\nSpara ännu mer med exklusiva rabatter från Dell Advantage, undantag gäller.\nLära sig mer\nDärför ska du handla direkt från Dell\nSmartare inköp börjar här.\nLära sig mer\nEU-garanti\nDin reklamationsrätt enligt konsumentgarantin\nSE/SV\nWebbplatsöversikt\nKonto\nMitt konto\nBeställningsstatus\nProfilinställningar\nMina produkter\nSupport\nSupport – Hem\nKontakta den tekniska supporten\nRetur- och Ångerrätt\nKontakta oss\nCommunity\nKontakta oss\nVåra erbjudanden\nArtificiell intelligens\nprodukter\nLösningar\nTjänster\nErbjudanden\nVårt företag\nVilka vi är\nUppförandekod och Speak Up\nJobbtillfällen\nDell Technologies Capital\nInvesterare\nPressrum\nÅTERVINNING\nPåverkan på företaget\nKundberättelser\nVåra partner\nHitta en partner\nHitta en återförsäljare\nOEM-lösningar\nPartner Program\nResurser\nBlogg\nEvenemang\nRegistrering för e-postmeddelanden\nPrivacy Center\nSäkerhetscenter\nHämtningsbara testversioner av programvara\nDell Technologies\nDell Premier för företag\nCopyright © 2026 Dell Inc.\nFörsäljningsvillkor\nSekretess\nMina sekretessval \nCookies, Annonser och e-postmeddelanden\nJuridiska och Föreskrifter\nTillgänglighet\nInformation/friskrivningar för marknadsföringskampanjer\nRabatterbjudande:\nSpara 20% på Dell-skärmar och tillbehör när du köper en PC och använder rabattkoden PROMO20. Rabatten visas på kvalificerade produkter i kassan. Kupongen kan kombineras med vissa andra erbjudanden, men inte med andra rabattkoder. Max 5 produkter per beställning. Kupongen gäller till och med 31/01/2027.\nService på plats efter fjärrdiagnos och annan viktig information:\nService på plats innebär att en tekniker fastställer orsaken till ett problem. Det kan inbegripa att kunden öppnar datorn och det kan kräva flera eller långa sessioner. Om problemet täcks av garantin och inte kan lösas på distans skickas en tekniker eller reservdel ut, vanligen inom 1–2 arbetsdagar efter att fjärrdiagnostik har genomförts. Service på plats levereras av Dell Marketing L.P. Tillgänglighet och villkor varierar utifrån land och produkt. Fullständig information finns på Dell.com/servicecontracts (på engelska).\nMöjlighet till service på plats varierar beroende på land och vilken tjänst som köpts. Service på plats erbjuds efter fjärrdiagnostik på enheter som kan servas på fältet.\nPrissättning:\nPrissättningen som finns på den här webbplatsen är Dells pris för köp endast via Dells webbutik. Inga rabatter gäller utöver de rabatter som uttryckligen anges, såvida inte en ytterligare kupong används. Om du har avtalsvillkor med Dell som hänvisar till listpriser, kontakta din säljare hos Dell för att få information om Dells listprissättning. Eventuella kampanjrabatter beräknas mot ett tidigare onlinepris för samma produkt eller tjänst. Om det uttryckligen anges kan en tredjepartsprodukt även inkludera tillverkarens föreslagna eller rekommenderade försäljningspris.\nPriser och specifikationer gäller vid publicering, i mån av tillgänglighet, och kan komma att ändras utan meddelande. Bilderna är endast avsedda som illustrationer - verkliga produkter kan skilja sig från bilderna. Dell ansvarar inte för fel som förekommer i text och bilder. Erbjudandena är begränsade till fem system per kund per kampanjperiod. Vid köp över fem enheter finns våra Small Business Technology-rådgivare här för att hjälpa dig. Klicka för att chatta.\nErbjudandet om att spara upp till 5 % ytterligare med Dell Premier och få Dells bästa onlinepris med Dell Premier omfattar inte följande: erbjudanden med begränsat antal, tidsbegränsade erbjudanden, klientkringutrustning, Dell, Dell Premium, XPS och Alienware.\nLeveransvillkor:\nSystemen skeppas nästa arbetsdag (exkl. röda dagar och helger); Gäller för beställningar som görs senast kl. 16 mån-fre, och under förutsättning att beställningen är förbetald eller har kreditgodkänts. Leveransen är den snabbast tillgängliga och inom 3-6 dagar, beroende på var kunden befinner sig. Begränsat antal system att tillgå. Exakt leveransdatum är inte garanterat. Dell är inte ansvarigt för eventuella förluster, utlägg, avgifter, omkostnader eller skador som orsakas av en eventuell försening. Programvara och tillbehör kan skickas separat och således anlända efter systemet.\nVarumärken:\nDell Technologies, Dell och andra varumärken är varumärken som tillhör Dell Inc. eller dess dotterbolag. Microsoft och Windows är registrerade varumärken som tillhör Microsoft Corporation i USA. Ultrabook, Celeron, Celeron Inside, Core Inside, Intel, Intel-logotypen, Intel Atom, Intel Atom Inside, Intel Core, Intel Inside, Intel Inside-logotypen, Intel vPro, Itanium, Itanium Inside, Intel Evo, Intel Optane, Iris, Itanium, MAX, Pentium, Pentium Inside, vPro Inside, Xeon, Xeon Phi och Xeon Inside är varumärken som tillhör Intel Corporation eller dess dotterbolag i USA och/eller andra länder. AMD och AMD Arrow-logotypen, samt kombinationer av dessa, är varumärken som tillhör Advanced Micro Devices, Inc. NVIDIA-logotypen, GeForce, GeForce RTX, GeForce RTX Super, GeForce GTX, GeForce GTX Super, GRID, SHIELD, Battery Boost, Reflex, DLSS, CUDA, FXAA, GameStream, G-SYNC, G-SYNC Ultimate, NVLINK, ShadowPlay, SLI, TXAA, PhysX, GeForce Experience, GeForce NOW, Maxwell, Pascal och Turing är varumärken och/eller registrerade varumärken som tillhör NVIDIA Corporation i USA och andra länder. Snapdragon är ett varumärke eller registrerat varumärke som tillhör Qualcomm Incorporated. Andra varumärken kan vara varumärken som tillhör sina respektive ägare.\nDenna webbplats använder cookies och andra spårningsteknologier för att förbättra användarupplevelsen och för att analysera prestanda och trafik på vår webbplats. Vi delar också information om din användning av vår webbplats med våra partners inom sociala medier, reklam och analys. Om vi har upptäckt en signal för att avstå från spårning kommer detta att respekteras. Mer information finns i vår Cookiepolicy. \nHantera\nAvböj Alla Acceptera Alla",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.asus.com/se/laptops.html",
+  "checkedAt": "2026-12-01T06:48:26.280Z",
+  "method": "playwright-chromium",
+  "httpStatus": 403,
+  "finalUrl": "https://shop.asus.com/se/laptops.html",
+  "title": "asus.com",
+  "blocked": true,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [],
+   "returns": [],
+   "battery": [],
+   "condition": [],
+   "delivery": [],
+   "charger": []
+  },
+  "text": "",
+  "status": "BLOCKED"
+ },
+ {
+  "url": "https://elgreen.se/sv/rekonditionerade-asus/",
+  "checkedAt": "2026-12-01T06:48:33.095Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.elgreen.se/sv/rekonditionerade-asus/?73971949=g-created-d-48-1",
+  "title": "Begagnade Asus Laptops, Rekonditionerade Asus - elgreen",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {
+   "ogTitle": "Begagnade Asus Laptops, Rekonditionerade Asus - elgreen"
+  },
+  "buyButtons": [
+   "KÖP"
+  ],
+  "buyable": true,
+  "oosText": [],
+  "priceTexts": [
+   "11 990 SEK",
+   "6 990 SEK",
+   "15 590 SEK",
+   "25 990 SEK",
+   "17 990 SEK",
+   "10 990 SEK",
+   "35 990 SEK",
+   "9 390 SEK",
+   "8 990 SEK",
+   "12 390 SEK"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [
+    "garanti"
+   ],
+   "returns": [],
+   "battery": [],
+   "condition": [
+    "Rekonditionerad",
+    "Begagnad",
+    "rekonditionerad",
+    "begagnad"
+   ],
+   "delivery": [
+    "leveranser med Schenker",
+    "LeveransVillkor & info"
+   ],
+   "charger": []
+  },
+  "text": "Den här webbsidan använder cookies\nDen här webbplatsen (elgreen) använder cookies till att analysera trafik och till annonsmätning. Läs mer.\nelgreen använder cookies. Dessa cookies raderas när du stänger din webbläsare. Om du öppnar ett nytt webbläsarfönster kommer då nya cookies att skapas. Vi sparar information i cookien såsom ett slumpmässigt värde som används för att skapa anonym statistik i vår webshop. Visa villkor & information\nTillåt alla cookiesTillåt bara nödvändiga cookiesCOOKIE-INSTÄLLNINGAR\nBetala säkert med kort\nFrågor? Ring oss 08-55614880\nSnabba leveranser med Schenker\nLOGGA IN\n0Varukorg\nStartsidaKontaktformulärVad vi görBetalning LeveransVillkor & info\nSORTIMENT\nNya Asus & Toshiba Laptops med full garanti\nFyndhörna\nRekonditionerade Asus\nAsus pris under 2000\nAsus pris 2000-2999:-\nAsus pris 3000-3999:-\nAsus pris 4000-4999:-\nAsus pris från 5000:-\nAsus business modeller\nRekonditionerade Toshiba\nGoogle Chromebook\nNotebook service\nNotebook tillbehör\nSENASTE\n \nAsus VivoBook S 16 D3607HA-RP102W\n11 990 SEK\n \nAsus Expertbook P1 P1503CVA-S72359XW\n6 990 SEK\n \nAsus ZenBook 14 OLED UX3405CA-SU864X\n15 590 SEK\n \nAsus ZenBook Duo Oled UX8407AA-SN169X\n25 990 SEK\n \nAsus ProArt StudioBook PX13 OLED HN7306EA-LX018W\n17 990 SEK\nRekonditionerade Asus\nRekonditionerade / Begagnade Asus Laptops\nRenoverade bärbara datorer från Asus\nVi tillhandahåller ett fantastiskt urval av rekonditionerade / begagnade bärbara datorer från Asus. Samtliga datorer i vårt sortiment är noggrant testade innan de läggs ut för försäljning. Ett gott råd är att du alltid väljer en högt ansedd elektroniksäljare som exempelvis oss på Elgreen för att få maximalt värde för dina pengar. Vi tar även emot större beställningar av begagnade bärbara datorer. Ring gärna oss på 08-556 148 80 så kan vi diskutera fram en lösning.\nFilter\nPris (SEK)\n-\nCpu\nIntel Core i5\nSkärmstorlek\n13\"-14\"\n15\"-16\"\nMinne(GB)\n16GB\n32GB\nminst 4GB\nminst 8GB\nHårddisk (GB)\n1TB SSD\n512GB SSD\nminst 128GB\nminst 256GB\nVisa artiklar\nPris (SEK)\n-\nCpu\nIntel Core i5\nSkärmstorlek\n13\"-14\"\n15\"-16\"\nMinne(GB)\n16GB\n32GB\nminst 4GB\nminst 8GB\nHårddisk (GB)\n1TB SSD\n512GB SSD\nminst 128GB\nminst 256GB\nSenaste\nAsus VivoBook S 16 D3607HA-RP102W\nVivobook S16 WUXGA 144Hz – Ryzen 7, 32GB/1TB – rekonditionerad\n11 990 SEK\nLÄS MER\nAsus Expertbook P1 P1503CVA-S72359XW\nExpertBook P1 15,6\" FHD – Core 5, 16GB/256GB – rekonditionerad\n6 990 SEK\nKÖP\nAsus ZenBook 14 OLED UX3405CA-SU864X\nZenbook 14 3K OLED – Core Ultra 9, 32GB/1TB – rekonditionerad\n15 590 SEK\nKÖP\nAsus ZenBook Duo Oled UX8407AA-SN169X\nZenbook DUO 2× 3K OLED – Core Ultra X9, 32GB/1TB – rekonditionerad\n25 990 SEK\nLÄS MER\nAsus ProArt StudioBook PX13 OLED HN7306EA-LX018W\nProArt PX13 3K OLED – Ryzen AI MAX+ 388, 32GB/1TB – rekonditionerad\n17 990 SEK\nKÖP\nAsus ZenBook 14 OLED UX3407QA-PURE4\nZenbook A14 OLED – Snapdragon X, 16GB/512GB – rekonditionerad\n10 990 SEK\nKÖP\nAsus ZenBook 14 OLED UX3405CA-PZ092X\nZenbook 14 3K OLED – Core Ultra 9, 32GB/1TB – rekonditionerad\n15 590 SEK\nKÖP\nAsus ROG Flow Z13 GZ302EA-RU125X\nROG Flow Z13 – Ryzen AI Max+ 395, 128GB/1TB – rekonditionerad\n35 990 SEK\nKÖP\nAsus VivoBook S 15 S5507QA-MA002W\nVivobook S 15 OLED – Snapdragon X Elite, 16GB/512GB – rekonditionerad\n9 390 SEK\nKÖP\nAsus ZenBook 14 OLED UX3405CA-PURE2\nZenbook 14 OLED – Core Ultra 5, 16GB/512GB – rekonditionerad\n8 990 SEK\nLÄS MER\nAsus VivoBook 16X K3605VU-MX162W\nVivobook 16X OLED – Core i7, RTX 4050, 16GB/1TB – rekonditionerad\n12 390 SEK\nKÖP\nAsus ROG Strix G16 G614FP-S5008W\nROG Strix G16 – Ryzen 9, RTX 5070, 32GB/1TB – rekonditionerad\n22 490 SEK\nKÖP\nAsus ROG Strix G16 G614FR-S5002W\nROG Strix G16 240Hz – Ryzen 9, RTX 5070 Ti, 32GB/1TB – rekonditionerad\n24 590 SEK\nKÖP\nAsus ProArt StudioBook P16 Touch H7606WR-SE009X\nProArt P16 4K OLED – Ryzen AI 9, RTX 5070 Ti, 32GB/2TB – rekonditionerad\n31 990 SEK\nKÖP\nAsus ROG Flow Z13 GZ302EA-RU004W\nROG Flow Z13 WQXGA 180Hz – Ryzen AI Max+, 32GB/1TB – rekonditionerad\n22 390 SEK\nKÖP\nAsus ZenBook A16 UX3607OA-SQ005W\nZenbook A16 3K OLED – Snapdragon X2 Elite, 48GB/1TB – rekonditionerad\n18 990 SEK\nKÖP\nAsus V16 V3607VP-RP046W\nV16 WUXGA 144Hz – Core 5, RTX 5070, 32GB/1TB – rekonditionerad\n13 490 SEK\nKÖP\nAsus ZenBook Duo Oled UX8406CA-QL041W\nZenbook Duo dubbelskärm – Ultra 9, 32GB/1TB – rekonditionerad\n16 490 SEK\nKÖP\nAsus ZenBook 14 OLED UX3407RA-PURE1X\nZenbook A14 – Snapdragon X Elite, 32GB/1TB, 0,98kg – rekonditionerad\n11 990 SEK\nKÖP\nAsus Chromebook Plus CX3402CVA-PQ0621\nChromebook Plus 14\" – i5, 16GB/128GB – rekonditionerad\n4 990 SEK\nKÖP\nASUS E510KA-EJ630W\n15,6\" Celeron-N4500 8GB 128GB share\n2 990 SEK\nKÖP\nAsus Chromebook Plus CX3402CBA-EB0005\nChromebook Plus 14\" FHD – Core i5, 8GB/128GB – rekonditionerad\n3 990 SEK\nKÖP\nAsus ZenBook S 16 UM5606WA-PURE9G\n16\" OLED R9 AI HX370 32GB 1024GB\n16 490 SEK\nLÄS MER\nAsus VivoBook S 15 S5507QA-MA049W\nVivobook S 15 OLED – Snapdragon X Elite, 32GB/1TB – rekonditionerad\n10 490 SEK\nKÖP\nAsus Chromebook Plus CX3402CBA-EB0013\nChromebook Plus 14\" FHD – Core i5, 8GB/128GB – rekonditionerad\n3 990 SEK\nKÖP\n- 14%\nAsus Chromebook Plus CX3402CBA-EB0012\nChromebook Plus 14\" – i3-1215U, 8GB/128GB – rekonditionerad\n3 490 SEK\n2 990 SEK\nKÖP\n- 13%\nAsus ROG Flow X16 GV601RM-M5020W\nROG Flow X16 Mini LED 165Hz – Ryzen 7, RTX 3060, 16GB/1TB – rekonditionerad\n18 290 SEK\n15 990 SEK\nKÖP\nAsus Chromebook CX1400CNA-EK0228\nChromebook 14\" – Celeron N3350, 8GB/64GB – rekonditionerad\n2 290 SEK\nKÖP\nAsus Chromebook CX1400CKA-EK0299\nChromebook 14\" – Celeron N4500, 8GB/64GB – rekonditionerad\n2 790 SEK\nKÖP\nAsus VivoBook Go 14 E1404GA-NK026WS\nVivobook Go 14 FHD – Intel N100, 4GB/128GB – rekonditionerad\n2 290 SEK\nKÖP\nTillbaka till toppen\nElgreen\nLännerstavägen 12\n132 45\nSaltsjö-Boo\ninfo@elgreen.se\n08-556 148 80",
+  "status": "OK"
+ },
+ {
+  "url": "https://shop.inrego.se/barbara?ram=32",
+  "checkedAt": "2026-12-01T06:48:43.549Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "cookieClicked": "Tillåt alla",
+  "finalUrl": "https://shop.inrego.se/barbara?ram=32",
+  "title": "Rekonditionerade bärbara datorer & laptops | Garanti | Inrego",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "2 499:-",
+   "36 875:-",
+   "3 799:-",
+   "4 749:-",
+   "4 999:-",
+   "6 249:-",
+   "4 399:-",
+   "4 374:-",
+   "7 499:-",
+   "4 624:-"
+  ],
+  "hits": {
+   "keyboard": [
+    "tangentbord",
+    "tangentbord, pekplatta (eller annan pekenhet) och inbyggd dator i ett enda paket"
+   ],
+   "ram": [],
+   "os": [],
+   "warranty": [
+    "garanti!",
+    "garantiperioden reparerar vi den, eller byter ut den mot en likvärdig utan kostnad för"
+   ],
+   "returns": [
+    "öppet köp Alltid testat, alltid garanti!",
+    "returrätt som vid köp av nytt"
+   ],
+   "battery": [
+    "batteritid, och imponerande ram minne tillgängliga på marknaden"
+   ],
+   "condition": [
+    "rekonditionerad",
+    "Begagnad",
+    "begagnad",
+    "Skick",
+    "skick",
+    "demoexemplar"
+   ],
+   "delivery": [
+    "leveranstid 30 dagars öppet köp Alltid testat, alltid garanti!",
+    "i lager"
+   ],
+   "charger": []
+  },
+  "text": "Sveriges största E-handel för rekonditionerad IT\n1-3 arbetsdagars leveranstid 30 dagars öppet köp Alltid testat, alltid garanti!\nLogga in\n \nKundtjänst\nhar lagts i din varukorg\nTill kassan\nVårt sortiment\nTillverkare\nInspiration\nPrivat Företag\nHem Bärbara\nBegagnade laptops och bärbara datorer\nKöp en begagnad laptop som är testad, rekonditionerad och redo för arbete, studier eller vardag.\nLetar du efter en begagnad bärbar dator som kombinerar hög prestanda, lång livslängd och ett bättre pris? Hos Inrego i Stockholm hittar du rekonditionerade laptops från välkända märken, perfekta för arbete, studier och vardagsbruk.\nAlla våra datorer genomgår en noggrann certifierad rekonditionsprocess där vi:\n● Testar funktionalitet för att säkerställa att allt fungerar som det ska.\n● Gör en datasäker radering så att ingen information från tidigare användare kvarstår.\n● Byter ut slitna komponenter för att förlänga datorns livslängd.\n● Gör en fullständig kvalitetskontroll av våra certifierade tekniker.\nMax 2 år\nApple\nWorkstations\nDELL\nFilter\nÅterställ\nSkick\nReskin\nMycket bra skick\nBra skick\nMärken\nApple\nAsus\nDell\nHP\nLenovo\nMicrosoft\nMSI\nPris\n2 499:-\n36 875:-\nInternminne\n8 GB\n16 GB\n18 GB\n32 GB\n36 GB\nSkärmstorlek\n13.0\"\n13.3\"\n13.4\"\n14.0\"\n14.2\"\n15.6\"\n16\"\n16.2\"\nSkärmupplösning\n1366 x 768\n1920 x 1080\n1920 x 1200\n2880 x 1800\n2880 x 1920\n3024 x 1964\n3456 x 2234\nTouch-skärm\nJa\nNej\nCPU Gen\n10Th gen (2020-2022)\n11Th gen (2021-2023)\n12Th Gen (2022-2024)\n13Th Gen (2023-)\n14Th Gen (2024-)\n15Th Gen (2025-)\nNumeriskt tangentbord\nJa\nNej\nProcessortyp\nApple M4\nApple M3 Max\nApple M3 Pro\nAMD Ryzen 5\nAMD Ryzen 5 PRO\nIntel Core i3\nIntel Core i5\nIntel Core i7\nIntel Core Ultra 5\nIntel Core Ultra 7\nHårddisk kapacitet\n120 GB\n240 GB\n256 GB\n480 GB\n512 GB\n1 TB\nAntal Nätverksportar\n1 st\nVisar 105 produkter\nSortera efter:\nBästsäljare\nKampanj\n20%\nBra skick\nHP ELITEBOOK X360 830 G8\n13.3\" med touch\nKan vikas ihop som surfplatta\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n3 799:-\n4 749:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 840 G8\n14\"\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n4 999:-\nInkl. moms\nFler än 10 i lager\nBra skick\nHP ELITEBOOK 640 G9\n14.0\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n6 249:-\nInkl. moms\nFler än 10 i lager\nKampanj\n30%\nBra skick\nHP ELITEBOOK 830 G9\n13.3\"\nTOUCH\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n4 399:-\n6 249:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nLENOVO THINKPAD T14 G2\n14.0\"\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n4 999:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nHP ELITEBOOK 840 G7\n14.0\"\nINTEL CORE I5-10210U 1.70 GHz\n16 GB\n240 GB SSD\n4 374:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nHP ELITEBOOK 830 G9\n13.3\"\nTOUCH\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n7 499:-\nInkl. moms\nFärre än 10 kvar i lager\nBra skick\nHP ELITEBOOK 840 G8\n14.0\"\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n4 624:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP PROBOOK 440 G9\n14.0\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n6 249:-\nInkl. moms\nFler än 10 i lager\nKampanj\n38%\nBra skick\nHP ELITEBOOK 830 G8\n13.3\"\nMax 3 per kund!\nINTEL CORE I5-1145G7 2.60 GHz\n16 GB\n240 GB SSD\n2 499:-\n3 999:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 830 G8\n13.3\"\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n4 374:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n33%\nBra skick\nHP PROBOOK 440 G9\n14.0\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n3 999:-\n5 999:-\nInkl. moms\nFler än 10 i lager\nKampanj\n41%\nMycket bra skick\nDELL LATITUDE 5340\n13.3\"\nINTEL CORE I7-1365U 1.8GHz\n16 GB\n480 GB SSD\n5 199:-\n8 749:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n10%\nMycket bra skick\nHP ELITEBOOK 840 G11\n14.0\"\nTOUCH\nINTEL CORE ULTRA 7 155U 1.7 GHz\n16 GB\n512 GB SSD\n12 349:-\n13 749:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 650 G9\n15.6\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n8 124:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n30%\nBra skick\nHP PROBOOK 640 G8\n14.0\"\nINTEL CORE I5-1135G7 2.4 GHz\n8 GB\n240 GB SSD\n2 549:-\n3 624:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n29%\nBra skick\nLENOVO THINKPAD X13 G3\n13.3\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n3 999:-\n5 624:-\nInkl. moms\nFärre än 10 kvar i lager\nKampanj\n43%\nMycket bra skick\nHP ELITEBOOK 630 G9\n13.3\"\nINTEL CORE I5-1235U 3.30GHz\n8 GB\n240 GB SSD\n3 699:-\n6 499:-\nInkl. moms\nFärre än 10 kvar i lager\nBra skick\nHP ELITEBOOK 840 G10\n14.0\"\nINTEL CORE I5-1335U 3.4 GHz\n16 GB\n240 GB SSD\n8 749:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK X360 830 G8\n13.3\"\nTOUCH\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n5 249:-\nInkl. moms\nFler än 10 i lager\nBra skick\nHP ELITEBOOK 840 G7\n14.0\"\nINTEL CORE I5-10210U 1.70 GHz\n16 GB\n240 GB SSD\n3 999:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 830 G8\n13.3\nINTEL CORE I7-1165G7 2.8 GHz\n16 GB\n480 GB SSD\n5 124:-\nInkl. moms\nFärre än 10 kvar i lager\nReskin\nHP ELITEBOOK 840 G8\n14.0\"\nReSkin\nINTEL CORE I5-1135G7 2.4 GHz\n16 GB\n240 GB SSD\n4 499:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nDELL LATITUDE 7430\n14\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n256 GB SSD\n6 874:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 840 G9\n14.0\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n256 GB SSD\n8 124:-\nInkl. moms\nFler än 10 i lager\nKampanj\n43%\nBra skick\nHP ELITEBOOK 1040 G9\n14.0\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n4 999:-\n8 749:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 860 G10\n16\"\nINTEL CORE I5-1335U 3.4 GHz\n16 GB\n240 GB SSD\n9 999:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nHP ELITEBOOK 640 G10\n14.0\"\nINTEL CORE I5-1335U 3.4 GHz\n16 GB\n240 GB SSD\n8 749:-\nInkl. moms\nFler än 10 i lager\nKampanj\n23%\nBra skick\nHP ELITEBOOK 830 G8\n13.3\"\nINTEL CORE I5-1135G7 2.4 GHz\n8 GB\n120 GB SSD\n2 499:-\n3 249:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nHP ELITEBOOK 845 G9\n14.0\"\nAMD RYZEN 5 6600U 2.9 GHz\n16 GB\n240 GB SSD\n7 499:-\nInkl. moms\nFler än 10 i lager\nMycket bra skick\nHP ELITEBOOK 830 G9\n13.3\"\nINTEL CORE I5-1235U 3.30GHz\n16 GB\n240 GB SSD\n7 499:-\nInkl. moms\nFärre än 10 kvar i lager\nMycket bra skick\nHP PROBOOK 440 G10\n14.0\"\nINTEL CORE I5-1335U 3.4 GHz\n16 GB\n240 GB SSD\n7 874:-\nInkl. moms\nFärre än 10 kvar i lager\nVisar 32 av 105 produkter\nVisa fler produkter\nBegagnade bärbara datorer i Sverige\nOavsett om du behöver en laptop för kontorsarbete, gaming eller bildbehandling, har vi på Inrego ett brett sortiment av rekonditionerade bärbara datorer som matchar dina behov. Den bärbara datorn har förändrat hur och var vi arbetar, från ekonomer och webdesigners till musikproducenter och med en återanvänd laptop kan du arbeta eller studera nästan var som helst.\nSäker dataintegritet - trygghet för dig\nAlla våra begagnade laptops testas noggrant och repareras vid behov av våra certifierade tekniker. Vi genomför alltid säker radering av hårddisken, så att ingen känslig information från tidigare användare finns kvar. De flesta datorer vi säljer är mellan 1–6 år gamla, men vi erbjuder även demoexemplar och nästan oanvända laptops. Eftersom många företag byter ut sin IT-utrustning efter 3 år, kan våra begagnade laptops vara moderna och högpresterande med uppgraderad hårdvara och fullständig funktionskontroll. För det mesta ser produkterna nästan nya ut, och fungerar lika bra som en helt ny dator.\nMiljövänligt val, spara resurser och minska koldioxidutsläpp\nAtt köpa en begagnad bärbar dator från Inrego är ett smart val både för budget och för miljön. Nyproduktion av laptops kräver stora mängder råvaror, energi och kemikalier. Genom att återanvända elektronik kan vi minska utsläppen av växthusgaser, varje återanvänd laptop sparar upp till 69 kg koldioxid enligt Technische Universität Berlin. Alla våra produkter är grundligt testade och säljs med samma reklamationsrätt, fri support och returrätt som vid köp av nytt. Vi säljer till privatpersoner, företag, skolor och myndigheter.\nDin partner för begagnad elektronik\nSamtliga produkter som vi säljer har gått igenom och klarat våra tester och bedömts hålla flera års ytterligare användning. Skulle din laptop ändå gå sönder under garantiperioden reparerar vi den, eller byter ut den mot en likvärdig utan kostnad för dig.\nHur mäter man tum på laptop?\nSkärmstorleken på en laptop mäts diagonalt, från ett hörn till det motsatta hörnet. Tum-angivelsen (t.ex. 15,6 tum) refererar till denna diagonala mått.\nVad är en laptop?\nEn laptop är en bärbar dator som kombinerar alla huvudkomponenterna, såsom skärm, tangentbord, pekplatta (eller annan pekenhet) och inbyggd dator i ett enda paket.\nVarför köpa begagnad laptop?\nAtt köpa en begagnad laptop har många fördelar. Förutom att du får en högkvalitativ dator till ett lägre pris än en ny, bidrar du även till en mer hållbar värld. Varje laptop som köps begagnad innebär en mindre enhet som behöver produceras, vilket sparar på naturresurser och minskar koldioxidutsläppen. Genom att stödja begagnatmarknaden förlänger du livslängden på elektronik och minskar behovet av nyproduktion, vilket är gynnsamt för miljön.\nRekonditionering - så fungerar processen\nAtt rekonditionera en laptop är en komplex process som börjar med en noggrann granskning av enheten. Våra tekniker går igenom varje laptop noggrant, rensar bort gammal data, uppgraderar hårdvara vid behov och testar full funktionalitet. Laptops klassificeras som:\n● Nyskick\n● Mycket bra skick\n● Bra skick\nEfter detta är de redo för en ny ägare med hög prestanda och lång livslängd kvar.\nHur mäter man storleken på en laptop?\nFörutom skärmstorleken kan man mäta laptopens dimensioner: bredd, djup och höjd. Men när folk pratar om \"storleken\" på en laptop, syftar de oftast på skärmens storlek, mätt diagonalt i tum.\nVar köpa bärbar dator?\nHos Inrego är vi stolta över att vara det förstahandsvalet för medvetna konsumenter på jakt efter bärbara datorer. Vi erbjuder inte bara ekonomiska fördelar genom att sälja kvalitetskontrollerade begagnade produkter, utan vi tar också ansvar för miljön genom att minska på elektroniskt avfall. När du väljer oss, väljer du kvalitet, prisvärdhet och miljöansvar. Välkommen till Inrego!\nVarför köpa laptop som är begagnad?\nNär du väljer att köpa en laptop som är begagnad från Inrego, får du inte bara en enhet som är skonsam mot både plånboken och miljön, utan du får också tillgång till en dator som har prestanda du kan lita på. Många av de laptops vi säljer, oavsett om de har en Core i5 eller Core i7 processor, har genomgått rigorösa tester och uppgraderingar för att säkerställa att de möter dagens tekniska krav och användares förväntningar.\nDet är viktigt att poängtera att även om dessa enheter är begagnade, behöver de inte sakna den senaste tekniken. Många företag uppgraderar sin IT-utrustning regelbundet, och som en följd finns det många begagnade laptops med hög prestanda, bra batteritid, och imponerande ram minne tillgängliga på marknaden.\nHur begagnade laptops kan leverera topprestanda\nEn begagnad laptop med en stark processor, som till exempel Core i7, och ett kapabelt grafikkort, såsom Nvidia GeForce eller GeForce RTX, kan utan tvekan hantera en mängd olika uppgifter. Dessa kan inkludera allt från grundläggande uppgifter som webbsurfning och textbehandling, till mer resurskrävande aktiviteter som videoredigering eller gaming. Dessutom garanterar en skärm med Full HD-kvalitet en klar och skarp visuell upplevelse, vilket är essentiellt för de som arbetar med grafisk design eller gärna streamar media på sin enhet.\nHur minne och processor påverkar din användarupplevelse\nRam minne och processor spelar kritiska roller i en dators prestanda. En laptop med tillräckligt ram minne kan hantera flera applikationer samtidigt utan att kompromissa med hastighet eller effektivitet. Kombinerat med en robust processor, som en Core i5 eller Core i7, blir din dator inte bara kapabel att utföra flera uppgifter samtidigt (multitasking), utan även att snabbt bearbeta och exekvera kommandon.\nVarför grafikkortet är en viktig faktor\nGrafikkortet, som Nvidia GeForce eller GeForce RTX, är särskilt viktigt för de som använder sin dator för grafikintensiva uppgifter som spel, 3D-modellering eller videoredigering. Ett kraftfullt grafikkort säkerställer inte bara att din dator kan hantera dessa uppgifter smidigt, utan det bidrar även till en bättre övergripande användarupplevelse genom att möjliggöra högupplösta visuella effekter och snabba renderingstider.\nVälj rätt laptop med medvetenhet om framtiden\nAtt köpa en begagnad laptop behöver inte betyda att man kompromissar med kvalitet eller prestanda. Tvärtom, det erbjuder en möjlighet att äga en kraftfull maskin till en bråkdel av kostnaden jämfört med att köpa nytt. Oavsett om du är student, professionell, gamer, eller bara någon som behöver en tillförlitlig dator för vardagsbruk, kan en begagnad laptop med rätt specifikationer vara det bästa valet för dig. Med noggrann research och genom att köpa från en pålitlig säljare som Inrego, investerar du i en enhet som inte bara är prisvärd, men också hållbar och tillförlitlig.\nKundtjänst\nVanliga frågor & svar\nKontakta oss\nWebshop\nKundtjänst\nCookies och Integritetspolicy\nKontaktformulär\nÅngra köp\nHyra eller offert\nKöpvillkor\nOm oss\nKunskapsbank\nLogga in / Skapa konto\nNyhetsbrev\nVill du ta del av tips & råd, nyheter och erbjudanden från oss? Fyll i din e-post nedan.\nOk\nMer information om Inrego\nHar du funderingar kring återanvändning eller hur vi på Inrego arbetar?\nÄr ni skola eller offentlig sektor?\nLäs mer om vårt arbete och hur vi kan hjälpa er!\nBesök vår infosite här\n \nE-handel av \nVälkommen till Inrego!\nÄr du privatperson eller företag?\n(Inkl. moms)\n \n(Exkl. moms)\nChatta med oss",
+  "status": "OK"
+ },
+ {
+  "url": "https://www.refurbed.se/search/?query=thinkpad%2032gb&sort_by=price&sort_order=asc",
+  "checkedAt": "2026-12-01T06:48:53.378Z",
+  "method": "playwright-chromium",
+  "httpStatus": 200,
+  "finalUrl": "https://www.refurbed.se/search/?query=thinkpad%2032gb&sort_by=price&sort_order=asc",
+  "title": "Sök",
+  "blocked": false,
+  "jsonld": [],
+  "meta": {},
+  "buyButtons": [],
+  "buyable": false,
+  "oosText": [],
+  "priceTexts": [
+   "4 375 kr",
+   "16 351,97 kr",
+   "4 429 kr",
+   "10 636,06 kr",
+   "20 162,57 kr",
+   "4 475 kr",
+   "8 506,61 kr",
+   "4 485 kr",
+   "14 558,74 kr",
+   "4 599 kr"
+  ],
+  "hits": {
+   "keyboard": [],
+   "ram": [],
+   "os": [],
+   "warranty": [
+    "garanti",
+    "Garantivillkor"
+   ],
+   "returns": [
+    "Returer"
+   ],
+   "battery": [],
+   "condition": [
+    "skick på…",
+    "skick på telefonen",
+    "skick, ren och fräsch",
+    "skick till ett bra pris…",
+    "skick till ett bra pris fick jag",
+    "REKONDITIONERAD",
+    "skick"
+   ],
+   "delivery": [
+    "leverans",
+    "leverans, ganska bra pris",
+    "leveranser",
+    "leverans samt nyskick på…",
+    "leverans samt nyskick på telefonen",
+    "leverans och bra produkt",
+    "leveranstid och leverantörens meriter när det gäller kvalitet"
+   ],
+   "charger": []
+  },
+  "text": "Cookies inställningar\nVåra produkter och cookies har något gemensamt: båda återanvänds. Genom att återanvända cookies kan vi förse dig med optimerat innehåll som är relevant för dig. För att det ska fungera korrekt och för att kunna anpassa innehåll och reklam åt dig så måste vi analysera ditt surfbeteende – med första och tredje part cookies. Självklart bara med ditt samtycke. Du kan ändra dina cookie-inställningar när som helst. Läs vår integritetspolicy. Läs databehandlarens cookiepolicy.\nBegränsad användning\nCOOKIE-INSTÄLLNINGAR\nACCEPTERA ALLA COOKIES\nOm oss\nSälj\nHjälp\nAlla kategorier\n🧨 Cyber Week\nMobiltelefoner\nBärbara datorer\nSurfplattor\nSmartklockor\nTillbehör\niPhones\nHörlurar\nSamsung\niPads\nMacBooks\niPhone 15\niPhone 14\niPhone 17\n🧨 Spara 5% EXTRA på alla smartphones med koden CYBER5 · Handla HÄR nu\nHem\nProdukter\nSök efter “thinkpad 32gb”:\nrefurbed-produkter med minst 12 månaders garanti\n4300 - 7900 kr\n7900 - 9000 kr\n9000 - 11200 kr\n11200 - 14100 kr\n14100+ kr\nVisa alla filter\nSortera\nLenovo ThinkPad L14 G1 | i5-10210U | 14\"\n \n4 375 kr 16 351,97 kr (Nypris)\nLenovo ThinkPad L490 | i5-8365U | 14\"\n \n4 429 kr 10 636,06 kr (Nypris)\nLenovo ThinkPad T490s | i7-8665U | 14\"\n4,0\n4 429 kr 20 162,57 kr (Nypris)\nLenovo ThinkPad L490 | i5-8265U | 14\"\n \n4 475 kr 8 506,61 kr (Nypris)\nLenovo ThinkPad L380 | i5-8250U | 13.3\"\n \n4 485 kr 14 558,74 kr (Nypris)\nLenovo ThinkPad L14 G1 | i7-10610U | 14\"\n \n4 599 kr 10 972,29 kr (Nypris)\nBara ett fåtal kvar\nLenovo ThinkPad T495 | Ryzen 3 PRO 3300U | 14\"\n5,0\n4 709 kr 15 231,20 kr (Nypris)\nLenovo Thinkpad T14 G1 | i5-10210U | 14\"\n4,0\n4 815 kr 15 567,43 kr (Nypris)\nLenovo Thinkpad T14s G1 | i7-10510U | 14\"\n5,0\n4 865 kr 22 404,10 kr (Nypris)\nBästsäljare\nLenovo Thinkpad T14 G1 | i5-10310U | 14\"\n1,0\n4 909 kr 17 808,96 kr (Nypris)\nLenovo ThinkPad L14 G2 | i5-1135G7 | 14\"\n \n4 925 kr 12 429,29 kr (Nypris)\nBara ett fåtal kvar\nLenovo ThinkPad E590 | i5-8365U | 15.6\"\n \n5 045 kr 8 282,46 kr (Nypris)\nLenovo ThinkPad T580 | i5-8250U | 15.6\"\n4,0\n5 395 kr 16 800,27 kr (Nypris)\nLenovo ThinkPad T580 | i5-8350U | 15.6\"\n \n5 399 kr 16 800,27 kr (Nypris)\nLenovo Thinkpad T14 G1 | i7-10610U | 14\"\n4,9\n5 475 kr 15 679,51 kr (Nypris)\nBara ett fåtal kvar\nLenovo ThinkPad T15 G2 | i7-1165G7 | 15.6\"\n \n5 805 kr 13 998,36 kr (Nypris)\nMer\nOmdömen om refurbed i Sverige\nKlicka igenom våra produkter för att se specifika omdömen.\nSom ny\nBaserat på 222602 omdömen\nverifierad\nSnabb leverans\nSnabb leverans, ganska bra pris\nNamn Stefans Lilja\nverifierad\nBra urval och snabba leveranser.\nBra urval och snabba leveranser.\nNamn PK\nverifierad\nPriserna var rimliga\nPriserna var rimliga. Snabb leverans. mycket bra mobil som ny. Allt funkat mycket bra när man startade mobilen och det funkar utmarkt.\nNamn Ziad Abu-Ali\nverifierad\nBra produkt och snabb leverans\nBra produkt och snabb leverans\nNamn Catharina Åhgren\nverifierad\nStora valmöjligheter\nStora valmöjligheter, snabb leverans. Har köpt de senaste mobilerna via refurbed och är mycket nöjd!\nNamn Linda\nverifierad\nSnabb leverans samt nyskick på…\nSnabb leverans samt nyskick på telefonen.\nNamn kund\nverifierad\nSnabb leverans och bra produkt.\nSnabb leverans och bra produkt.\nNamn Emma Brander\nverifierad\nSmidigt och bra\nSmidigt och bra. Beskrivningen av datorn var tydlig och korrekt. Laptoppen kom i bra skick, ren och fräsch. Packningen kändes säker\nNamn kund\nverifierad\nTelefon köp\nHej! Vi fick en underbar bra service och telefon. Inga anmärkningar. Det kom snabbt fram. Jag köpte fler telefoner av refurb Men jag tyckte att det var lite vågat att lägga paketet i postlådan!!! Visst jag är på landet så inget har hänt. Men skyddsglaset kom separat och det var jag tvungen att hämta ut på affären.😳. MVH Nick\nNamn Nedeljko Vojnic H.\nverifierad\nBra.\nBra. Refurbed är bra.\nNamn Refurbed bot\nverifierad\nAllt fungerade felfritt!\nAllt fungerade felfritt!\nNamn Anna\nverifierad\nMycket nöjd\nSnabbt och enkelt Bra pris\nNamn Eva Hürrah\nverifierad\nBra mobil i bra skick till ett bra pris…\nBra mobil i bra skick till ett bra pris fick jag.\nNamn Arrje Arvid\nverifierad\nSå bra med refubished elektronik!\nSå bra med refubished elektronik!\nNamn Unn Tamber\nverifierad\nBra kvalite på telefonen\nBra kvalite på telefonen\nNamn Lars\nVisar våra 4- och 5-stjärniga omdömen\nHur rankar vi våra produkter?\nVi rankar våra produkter baserat på faktorer som pris, tillgänglighet, bästsäljare, leveranstid och leverantörens meriter när det gäller kvalitet. Denna ranking är konsekvent över alla handlare, vilket uppmuntrar till sund konkurrens på vår plattform, vilket i slutändan leder till bättre priser och högre produktkvalitet för våra kunder.\nAnmäl dig till vårt nyhetsbrev för första gången och spara 200 kr!\nMissa aldrig ett erbjudande igen.\nBegär kupong\nInformation om användningen av personuppgifter finns i vår Integritetspolicy.\nLadda ner refurbed appen\nFör iOS och Android\nREFURBED SVERIGE - RETHINK NEW.\nEUROPAS LEDANDE MARKNADSPLATS FÖR REKONDITIONERADE PRODUKTER\nFÖLJ OSS\nFÖRETAGET\nVarför refurbed\nRekonditioneringsprocess\nHållbarhet\nKvalitet\nOm oss\nJobba hos oss\nBlog\nPress\n↪ Engineering\nHJÄLP\nVanliga frågor\nProduktskick\nReturer\nGarantivillkor\nKontakt\nBli en återförsäljare\nÅngra köp\nGRATIS KUNDTJÄNST\n020 127 000\nMån - Fre\n09:00 - 17:00\nREFURBED I\nSverige\nLADDA NER REFURBED APPEN\nBETALNINGSALTERNATIV\n \n \n \n \nOMDÖMEN\nTrustpilot\nTrustScore 4.6\n222602 Omdömen\n© Refurbed Marketplace GmbH\nTillgänglighet\nAllmänna villkor\nIntegritetspolicy\nImprint\nLegal Notices\nEuropean Data Act\nCookie Policy",
+  "status": "OK"
+ }
+]
