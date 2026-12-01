@@ -6,8 +6,8 @@ BLOCKED = CAPTCHA/Cloudflare/403. Respekteras – kringgås aldrig. Prisjämför
 ## A. Nya – Sverige
 | Källa | URL / ingång | Metod | Status (senast testad) |
 |---|---|---|---|
-| Elgiganten | elgiganten.se/datorer-kontor/datorer/laptop | PW | OK 2026-11-25 |
-| POWER | power.se (laptops) | PW | OK 2026-11-25 |
+| Elgiganten | elgiganten.se/datorer-kontor/datorer/laptop · Outlet: /outlet/outlet-datorer-kontor/outlet-laptop | PW | OK. JSON-LD har två priser: inkl. moms (använd) och exkl. moms (×0,8). |
+| POWER | power.se – kategorisidan ger 404; använd sök "bärbar dator" | PW | OK |
 | NetOnNet | netonnet.se/art/dator-surfplatta/laptop/laptop-12-14-tum | PW | OK 2026-11-25 (JSON-LD m. SKU/MPN/EAN) |
 | Webhallen | webhallen.com/se (bärbara datorer) | PW | OK 2026-11-25 |
 | Dustin | dustin.se (inkl. outlet/Pre-owned) | PW | BLOCKED (403 bot-check) 2026-11-25 (OK tidigare samma dag) |
