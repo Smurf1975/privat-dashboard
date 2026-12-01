@@ -1,1 +1,9 @@
-{"trigger_id":"trig_019Pp33opQ8PMtttUx6Umg2T","name":"Laptop Radar daily","cron":"CRON_TZ=Europe/Stockholm 43 7 * * *","session":"session_01SvhDghRKaPFuf7dsKc43hw","created":"2026-11-25","first_run":"2026-11-26T07:43+01:00"}
+{
+ "trigger_id": "trig_019Pp33opQ8PMtttUx6Umg2T",
+ "name": "Laptop Radar daily",
+ "cron": "CRON_TZ=Europe/Stockholm 43 7 * * *",
+ "session": "session_01SvhDghRKaPFuf7dsKc43hw",
+ "created": "2026-11-25",
+ "first_run": "2026-11-26T07:43+01:00",
+ "status": "PAUSAD 2026-12-01 (användarens begäran) – återstart 2026-12-26 07:43 via engångsuppgift trig_01BQx4hg68gFcTFEmogbJT1A"
+}

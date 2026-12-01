@@ -55,3 +55,4 @@
 - Kampanjer slut: Inet E14 Gen 7 borta; 16 GB-kandidater upp (ThinkBook 14 G9 12 999, Aspire Go 15 11 990, ExpertBook B1 9 995, E14 Gen 7 AMD 12 995, L14 G3 RePOWER 10 499); Elgiganten-priser åter ordinarie.
 - Nya (Looptop): T14 Gen 4 Intel i7/32/512 nordiskt 9 495; XPS 15 9530 i9/32/1 TB 13 995; ZBook Fury 15 G8 i7 10 995.
 - X1 Yoga G6 (Refurbed) 10 125 – lägsta hittills. Inrego Elite x360 830 G11 såld.
+- 2026-12-01: Daglig körning PAUSAD på användarens begäran. Återstart 2026-12-26 07:43 (mellandagsrea) – engångsuppgift aktiverar den dagliga uppgiften igen och kör direkt.

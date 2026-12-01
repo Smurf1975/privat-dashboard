@@ -10,3 +10,4 @@
 | 2026-11-29 07:57 | Schemalagd | OK | 59 omkontrollerade (11 ej) + 4 nya | 3 | 14 | Dustin, Inet, Proshop, Back Market, ASUS | Alla 3 agenter klara. Komplett 502, Begagnad.se 520. Länkkontroll 9/9. |
 | 2026-11-30 07:56 | Schemalagd | OK | 63 omkontrollerade (13 ej) + Prisjakt + 2 nya | 2 | 9 | Back Market, ASUS (Inet/Proshop/Dustin/Komplett via Prisjakt) | 2 agenter (nya butiker; tillverkare+refurb). Länkkontroll 4/4. |
 | 2026-12-01 07:56 | Schemalagd | OK | 64 omkontrollerade (14 ej) + Prisjakt + 3 nya | 3 | 25 | Back Market, ASUS | 2 agenter. Länkkontroll 4/4. |
+| 2026-12-01 | Paus | – | – | – | – | – | Pausad till mellandagsrean, återstart 2026-12-26 07:43 |
